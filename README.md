@@ -40,12 +40,14 @@ Open `target.wav`, `remaining.wav`, and `remix.wav` in the output folder. The in
 
 The table shows median improvement in stereo SI-SDR over the unprocessed mixture. Positive values mean a closer match to the reference vocal. The two speech rows reuse the same 45 source pairs. Panning changes their spatial cues.
 
-| Test input | Voice Hunter RNNoise | Hybrid Demucs (v3), vocals | Voice Hunter five-event speech mode |
-| --- | ---: | ---: | ---: |
-| Sung vowels over accompaniment, 18 constructed mixes | +1.01 dB | +17.41 dB | — |
-| Released songs, 9 excerpts from 3 OnAir masters | −12.87 dB | +4.88 dB | — |
-| Speech and environmental noise, 45 mono-derived mixes | +3.72 dB | +0.82 dB | Abstained on 45/45 |
-| Same speech and noise, 45 simulated fixed-pan mixes | +3.84 dB | +2.00 dB | +45.19 dB, returned 45/45 |
+| Test input | Voice Hunter RNNoise | Hybrid Demucs v3 | HTDemucs v4 | Voice Hunter five-event speech mode |
+| --- | ---: | ---: | ---: | ---: |
+| Sung vowels over accompaniment, 18 constructed mixes | +1.01 dB | +17.41 dB | +18.89 dB | — |
+| Released songs, 9 excerpts from 3 OnAir masters | −12.87 dB | +4.88 dB | — | — |
+| Speech and environmental noise, 45 mono-derived mixes | +3.72 dB | +0.82 dB | +3.01 dB | Abstained on 45/45 |
+| Same speech and noise, 45 simulated fixed-pan mixes | +3.84 dB | +2.00 dB | — | +45.19 dB, returned 45/45 |
+
+Both Demucs models produced a vocal stem. Each was compared to Voice Hunter on its own matched run. In the HTDemucs speech run, Voice Hunter scored higher on 22 of 45 mixes and HTDemucs on 23. A dash marks an untested condition. [Matched runs and per-case scores](benchmarks/separation/README.md)
 
 The fixed-pan simulation gives each source a distinct, constant position and adds no reverberation. The change from 0 to 45 returned stems shows how strongly this mode depends on stereo cues. For the 61 original environmental recordings, the [field checks](benchmarks/data/README.md) report processing, fallback and reconstruction on five-second excerpts. These recordings have no isolated target for measuring separation quality.
 

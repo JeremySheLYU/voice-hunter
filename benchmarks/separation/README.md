@@ -19,10 +19,15 @@ Each value below is the median improvement in stereo SI-SDR over the untreated i
 | 300–3,400 Hz band-pass | +5.15 (12/18) | −4.44 (4/45) |
 | Voice Hunter RNNoise | +1.01 (17/18) | +3.72 (41/45) |
 | Hybrid Demucs, vocal stem | +17.41 (18/18) | +0.82 (31/45) |
+| HTDemucs v4, vocal stem | +18.89 (17/18) | +3.01 (38/45) |
 
 Within matched cases, Voice Hunter exceeded Hybrid Demucs for 1/18 singing mixtures and 32/45 speech mixtures. The median paired difference (Voice Hunter minus Hybrid Demucs) was −15.65 dB for singing and +1.89 dB for speech. The pretrained Hybrid Demucs model was trained for music source separation. RNNoise was designed for speech enhancement.
 
 [All 252 estimates](measured-hybrid-demucs/cases.csv) · [Matched summary and model digest](measured-hybrid-demucs/summary.json) · [Hybrid Demucs model and reproduction details](HYBRID_DEMUCS.md)
+
+We ran HTDemucs v4 on a Linux CPU with Demucs 4.0.1, PyTorch 2.5.1 and FFmpeg 6.1.1. RNNoise scored higher on 1 of 18 singing mixtures and 22 of 45 environmental speech mixtures in that run. The median within-case difference for RNNoise relative to HTDemucs was −17.08 dB for singing and −0.12 dB for speech. Although RNNoise had a higher group median on speech (+3.72 versus +3.01 dB), HTDemucs scored higher in 23 of the 45 individual speech mixtures.
+
+The macOS v3 and Linux v4 runs used the same source files, time windows, recipe and case IDs. Their decoded PCM hashes differed across platforms. Within each run, every estimator received byte-identical input for a given case. The RNNoise and band-pass medians agreed across platforms to the precision displayed above. [HTDemucs per-case scores](measured-htdemucs/cases.csv) · [Summary and weight digest](measured-htdemucs/summary.json) · [Completed GitHub Actions run](https://github.com/JeremySheLYU/voice-hunter/actions/runs/48398933448)
 
 [Listen to two measured examples](listen/README.md)
 
