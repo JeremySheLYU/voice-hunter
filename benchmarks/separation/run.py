@@ -71,6 +71,12 @@ def excerpt(audio, center=False):
     return clip * (0.06 / rms)
 
 
+def constant_pan(audio, angle):
+    mono = audio.mean(axis=1)
+    panned = mono[:, None] * np.array([np.cos(angle), np.sin(angle)])
+    return 0.06 * panned / np.sqrt(np.mean(panned ** 2))
+
+
 def build_cases(args):
     src = json.loads((HERE / "sources.json").read_text())
     waves = {}
@@ -81,9 +87,10 @@ def build_cases(args):
     singers = [r["filename"] for r in src if r["role"] == "singer"]
     music = [r["filename"] for r in src if r["role"] == "accompaniment"]
     readers = [r["filename"] for r in src if r["role"] == "reader"]
-    for s in singers:
-        for m in music:
-            yield "singing_in_music", s, m, "instrumental", waves[s], waves[m]
+    if not args.fixed_pan_speech:
+        for s in singers:
+            for m in music:
+                yield "singing_in_music", s, m, "instrumental", waves[s], waves[m]
     with (HERE.parent / "data/esc10-field.csv").open(newline="") as f:
         eligible = sorted((r for r in csv.DictReader(f) if r["category"] != "crying_baby"),
                           key=lambda r: (r["category"], int(r["fold"]), r["filename"]))
@@ -91,7 +98,19 @@ def build_cases(args):
         name = row["filename"]
         file = asset(args.field_cache / name, row["download_url"], row["sha256"], args.fetch)
         reader = readers[index % len(readers)]
-        yield "speech_in_environment", reader, name, row["category"], waves[reader], excerpt(decode(file))
+        voice, bg = waves[reader], excerpt(decode(file))
+        if args.fixed_pan_speech:
+            # Alternate the speech side so class has no systematic link to direction.
+            angle = np.pi / 8 if index % 2 == 0 else 3 * np.pi / 8
+            yield ("speech_with_fixed_pan", reader, name, row["category"],
+                   constant_pan(voice, angle), constant_pan(bg, np.pi / 2 - angle))
+        else:
+            yield "speech_in_environment", reader, name, row["category"], voice, bg
+
+
+def mix(target, background):
+    peak_scale = max(1.0, np.abs(target + background).max() / 0.90)
+    return ((target + background) / peak_scale).astype(np.float32), (target / peak_scale).astype(np.float32)
 
 
 def stock_demucs(weights, threads):
@@ -151,6 +170,8 @@ def main():
     parser.add_argument("--source-cache", type=Path, default=HERE.parent / "data/cache/separation")
     parser.add_argument("--field-cache", type=Path, default=HERE.parent / "data/cache/esc10")
     parser.add_argument("--checkpoint", type=Path)
+    parser.add_argument("--fixed-pan-speech", action="store_true",
+                        help="Only the additional 45 opposite-pan speech mixtures")
     parser.add_argument("--fetch", action="store_true", help="Fetch absent assets from pinned sources")
     modes = parser.add_mutually_exclusive_group()
     modes.add_argument("--hybrid-demucs", action="store_true", help="Use TorchAudio HDEMUCS_HIGH_MUSDB")
@@ -165,7 +186,8 @@ def main():
     provenance = {"python": platform.python_version(), "numpy": np.__version__,
                   "ffmpeg": subprocess.check_output(["ffmpeg", "-version"], text=True).splitlines()[0],
                   "platform": platform.platform(), "sample_rate": SAMPLE_RATE, "seconds": 5,
-                  "target_to_background_db": 0, "controls_only": args.controls_only}
+                  "target_to_background_db": 0, "fixed_pan_speech": args.fixed_pan_speech,
+                  "controls_only": args.controls_only}
     if not args.controls_only:
         from importlib.metadata import version
         if args.hybrid_demucs:
@@ -184,9 +206,7 @@ def main():
                           checkpoint_sha256=sha(checkpoint), threads=args.threads)
     rows = []
     for suite, voice, bg, category, target, background in build_cases(args):
-        peak_scale = max(1.0, np.abs(target + background).max() / 0.90)
-        reference = (target / peak_scale).astype(np.float32)
-        mixture = ((target + background) / peak_scale).astype(np.float32)
+        mixture, reference = mix(target, background)
         raw_score = sisdr(mixture, reference)
         input_hash = hashlib.sha256(mixture.astype("<f4", copy=False).tobytes()).hexdigest()
         for name, process in measures.items():

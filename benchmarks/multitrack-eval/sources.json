@@ -1,0 +1,45 @@
+{
+  "repository": "https://github.com/sevagh/OnAir-Music-Dataset",
+  "commit": "1cdaae8a8ea1cb512d7d043268b8f8e5d08e3ee2",
+  "archive": "OnAir-Music-Dataset-v4-misc.zip",
+  "archive_bytes": 1655864166,
+  "archive_sha256": "bf2d6b8e460e523134fd9228c9bf3314d0be055bd9f93f4c40cfe92238b64765",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "credit": "Hrag, the Crescent MTL Project, and SevagH (OnAir Music). KXNE features on Ronin.",
+  "songs": [
+    {
+      "name": "Ronin",
+      "mix": {
+        "member": "OnAir-Music-Dataset-v4-misc/Ronin - OnAir Music/Ronin - OnAir Music.wav",
+        "sha256": "22f03a51b4387f2ae028374d8253ec13c5b8a4f7fd5de422fe2080d65d2ec816"
+      },
+      "vocals": {
+        "member": "OnAir-Music-Dataset-v4-misc/Ronin - OnAir Music/Ronin ft. KXNE Stems - Acappella.wav",
+        "sha256": "c257c2c9f2e36dee9755b4db9ced9f52b42a39b07f1373b8298d85475c27d3a0"
+      }
+    },
+    {
+      "name": "Set Me Free",
+      "mix": {
+        "member": "OnAir-Music-Dataset-v4-misc/Set Me Free - OnAir Music/Set Me Free - OnAir Music.wav",
+        "sha256": "c371029ea456e62c127ee446953eee8f39b5a83516484090ba0ac836093eadc1"
+      },
+      "vocals": {
+        "member": "OnAir-Music-Dataset-v4-misc/Set Me Free - OnAir Music/Vox.wav",
+        "sha256": "7dbf1e937f278d4647958a5d771af90fdc9a7a8daf27a392b0472507f8f3d5e0"
+      }
+    },
+    {
+      "name": "Under My Skin",
+      "mix": {
+        "member": "OnAir-Music-Dataset-v4-misc/Under My Skin - OnAir Music/Under My Skin - OnAir Music.wav",
+        "sha256": "2c0d22a036089d8567ca2b362fb98afcb5f43c8e3997648b43182330bd2f4285"
+      },
+      "vocals": {
+        "member": "OnAir-Music-Dataset-v4-misc/Under My Skin - OnAir Music/Vox.wav",
+        "sha256": "7d5ce373377869b9d5ad19fd3fbec75a5135fb81636adca8335cf42c69920353"
+      }
+    }
+  ]
+}

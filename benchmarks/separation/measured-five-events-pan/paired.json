@@ -1,0 +1,61 @@
+{
+  "matched_inputs": 45,
+  "methods": {
+    "unprocessed": {
+      "returned": 45,
+      "abstained": 0,
+      "median_sisdri_db_returned": 0.0,
+      "useful_ge_3db_all_cases": 0
+    },
+    "bandpass_300_3400": {
+      "returned": 45,
+      "abstained": 0,
+      "median_sisdri_db_returned": -4.445578421555811,
+      "useful_ge_3db_all_cases": 1
+    },
+    "voice_hunter_rnnoise": {
+      "returned": 45,
+      "abstained": 0,
+      "median_sisdri_db_returned": 3.837143374983116,
+      "useful_ge_3db_all_cases": 27
+    },
+    "hdemucs_high_musdb_vocals": {
+      "returned": 45,
+      "abstained": 0,
+      "median_sisdri_db_returned": 1.9955835070014512,
+      "useful_ge_3db_all_cases": 22
+    },
+    "voice_hunter_five_events": {
+      "returned": 45,
+      "abstained": 0,
+      "median_sisdri_db_returned": 45.19495955743898,
+      "useful_ge_3db_all_cases": 45
+    }
+  },
+  "paired_on_five_events_returned": {
+    "unprocessed": {
+      "n": 45,
+      "five_events_higher": 45,
+      "ties": 0,
+      "median_five_events_minus_other_db": 45.19495955743898
+    },
+    "bandpass_300_3400": {
+      "n": 45,
+      "five_events_higher": 45,
+      "ties": 0,
+      "median_five_events_minus_other_db": 51.98928130510626
+    },
+    "voice_hunter_rnnoise": {
+      "n": 45,
+      "five_events_higher": 45,
+      "ties": 0,
+      "median_five_events_minus_other_db": 42.45845601879744
+    },
+    "hdemucs_high_musdb_vocals": {
+      "n": 45,
+      "five_events_higher": 45,
+      "ties": 0,
+      "median_five_events_minus_other_db": 44.24065977557789
+    }
+  }
+}

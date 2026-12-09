@@ -1,0 +1,53 @@
+{
+  "environment": {
+    "python": "3.14.3",
+    "numpy": "2.4.2",
+    "ffmpeg": "ffmpeg version 8.0.1 Copyright (c) 2000-2025 the FFmpeg developers",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "sample_rate": 48000,
+    "seconds": 5,
+    "target_to_background_db": 0,
+    "fixed_pan_speech": true,
+    "controls_only": false,
+    "model": "hdemucs_high_musdb_vocals",
+    "torch": "2.10.0",
+    "checkpoint_sha256": "85ce4420e0852344b816487b4c4bb821bd406376b93bf684b2b76aa56404c46a",
+    "threads": 3
+  },
+  "suites": {
+    "speech_with_fixed_pan": {
+      "methods": {
+        "unprocessed": {
+          "n": 45,
+          "median_db": 0.0,
+          "mean_db": 0.0,
+          "positive": 0
+        },
+        "bandpass_300_3400": {
+          "n": 45,
+          "median_db": -4.445578421555811,
+          "mean_db": -4.856856317169887,
+          "positive": 4
+        },
+        "voice_hunter_rnnoise": {
+          "n": 45,
+          "median_db": 3.837143374983116,
+          "mean_db": 4.435296156464851,
+          "positive": 41
+        },
+        "hdemucs_high_musdb_vocals": {
+          "n": 45,
+          "median_db": 1.9955835070014512,
+          "mean_db": -2.1892935286540895,
+          "positive": 26
+        }
+      },
+      "voice_hunter_minus_hdemucs_high_musdb_vocals": {
+        "n": 45,
+        "median_db": 0.45925390345735867,
+        "mean_db": 6.624589685118939,
+        "positive": 24
+      }
+    }
+  }
+}

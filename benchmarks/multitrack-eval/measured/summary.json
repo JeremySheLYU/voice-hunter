@@ -1,0 +1,76 @@
+{
+  "songs": 3,
+  "clips": 9,
+  "seconds_per_clip": 5,
+  "alignment": {
+    "Ronin": {
+      "mix_minus_vocal_samples": -178184,
+      "channel_lags": [
+        -178184,
+        -178184
+      ],
+      "channel_peak_agreement": [
+        0.9820002753560136,
+        0.9838988824588496
+      ],
+      "active_probes": 41
+    },
+    "Set Me Free": {
+      "mix_minus_vocal_samples": 0,
+      "channel_lags": [
+        0,
+        0
+      ],
+      "channel_peak_agreement": [
+        0.7536265725890795,
+        0.7576581376294295
+      ],
+      "active_probes": 36
+    },
+    "Under My Skin": {
+      "mix_minus_vocal_samples": 0,
+      "channel_lags": [
+        0,
+        0
+      ],
+      "channel_peak_agreement": [
+        0.9845365014943209,
+        0.976882582361048
+      ],
+      "active_probes": 33
+    }
+  },
+  "checkpoint_sha256": "85ce4420e0852344b816487b4c4bb821bd406376b93bf684b2b76aa56404c46a",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "python": "3.14.3",
+  "numpy": "2.4.2",
+  "torch": "2.10.0",
+  "threads": 2,
+  "ffmpeg": "ffmpeg version 8.0.1 Copyright (c) 2000-2025 the FFmpeg developers",
+  "improvement": {
+    "unprocessed": {
+      "n": 9,
+      "median_db": 0.0,
+      "mean_db": 0.0,
+      "positive": 0
+    },
+    "bandpass_300_3400": {
+      "n": 9,
+      "median_db": 3.0691583753870066,
+      "mean_db": 2.8711325770579545,
+      "positive": 9
+    },
+    "voice_hunter_rnnoise": {
+      "n": 9,
+      "median_db": -12.87204854803823,
+      "mean_db": -18.57684770466601,
+      "positive": 3
+    },
+    "hdemucs_high_musdb_vocals": {
+      "n": 9,
+      "median_db": 4.883795118179711,
+      "mean_db": 2.6964383500832363,
+      "positive": 7
+    }
+  }
+}

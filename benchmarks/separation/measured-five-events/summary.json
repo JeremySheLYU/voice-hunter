@@ -1,0 +1,12 @@
+{
+  "suite": "speech_in_environment",
+  "model": "fusion",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "n": 45,
+  "returned": 0,
+  "abstained": 45,
+  "useful_threshold_db": 3,
+  "useful": 0,
+  "useful_fraction_all_cases": 0.0,
+  "median_sisdri_db_returned": null
+}

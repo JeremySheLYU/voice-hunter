@@ -1,0 +1,12 @@
+{
+  "suite": "speech_with_fixed_pan",
+  "model": "fusion",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "n": 45,
+  "returned": 45,
+  "abstained": 0,
+  "useful_threshold_db": 3,
+  "useful": 45,
+  "useful_fraction_all_cases": 1.0,
+  "median_sisdri_db_returned": 45.19495955743898
+}
