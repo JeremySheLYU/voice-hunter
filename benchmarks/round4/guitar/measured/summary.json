@@ -1,0 +1,19 @@
+{
+  "recordings_in_archive": 360,
+  "evaluated": 60,
+  "seconds_per_case": 5,
+  "archive_sha256": "237cdc58353d25c3c9683f4565a0f1cf2db30a9051abca545a919f8f1296dc28",
+  "manifest_sha256": "123c03a0e2f3f47f8bdc12c4c2e31811dcc994d9bd6cae8044d2cf277719933c",
+  "gate_sha256": "d900a4d39a8c13299f1e06ad230ed3486fcd6c5610ea4b82bdc68e40d91a72ac",
+  "round4_freeze_sha256": "353d3b57fad483bd9c044bd7e980028cc57c5e3104054f46d2a98637682926de",
+  "five_events_model": "fusion",
+  "python": "3.14.3",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "numpy": "2.5.5",
+  "onnxruntime": "1.32.0",
+  "ffmpeg": "ffmpeg version 8.0.1 Copyright (c) 2000-2025 the FFmpeg developers",
+  "returned": {
+    "five-events": 0,
+    "speech-adaptive": 46
+  }
+}

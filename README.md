@@ -29,6 +29,7 @@ Open `target.wav`, `remaining.wav`, and `remix.wav` in the output folder. The in
 | Goal | Where to start |
 | --- | --- |
 | Extract a sound by example, follow two speakers, or export several named stems | [Separation modes and CLI examples](docs/usage.md#choose-a-separation-mode) |
+| Extract spoken words when both sources are near the same stereo position | [Opt-in adaptive speech mode and held-out results](benchmarks/round4/README.md) |
 | Render a target at a headphone angle or decode an AmbiX recording | [Spatial rendering and AmbiX](docs/usage.md#spatial-rendering-and-ambix) |
 | Compare separation methods on the same inputs | [Separation benchmark](benchmarks/separation/README.md) |
 | Hear the mixture, reference vocal and both separators in sequence | [Matched listening examples](benchmarks/separation/listen/README.md) |
@@ -37,6 +38,10 @@ Open `target.wav`, `remaining.wav`, and `remix.wav` in the output folder. The in
 | Interpret the five-class scores, find per-request results, or rerun the earlier studies | [Research results and protocols](docs/evaluation.md) |
 
 ## Separation results
+
+The opt-in `speech-adaptive` mode detected speech in 45 of 48 held-out mixtures with weak stereo cues and returned zero stems on 48 matched environmental mixtures without added speech (96.9% presence accuracy, F1 0.968). On 33 of the 48 speech mixtures, the output improved SI-SDR over the input by at least 3 dB. Ungated RNNoise reached that threshold on 30, and the original five-event mode on zero. [Round 4 protocol, data and results](benchmarks/round4/README.md)
+
+Two external challenges limit where we recommend this mode. On 60 instrumental guitar excerpts, it returned 46 presumed false speech stems. In rooms simulated with measured booth and stairway responses, it delivered zero useful stems on 32 speech cases. Running RNNoise directly recovered 20 of those 32, but also exported a stem for all 32 inputs without added speech. The adaptive mode remains experimental. [Guitar recordings](benchmarks/round4/guitar/) · [Room responses and diagnostic](benchmarks/round4/rooms/)
 
 The table shows median improvement in stereo SI-SDR over the unprocessed mixture. Positive values mean a closer match to the reference vocal. The two speech rows reuse the same 45 source pairs. Panning changes their spatial cues.
 
@@ -65,7 +70,7 @@ The fixed-pan simulation gives each source a distinct, constant position and add
 
 ## License
 
-Voice Hunter is a Sound Cocoon Limited project. Its original source code is available under the **MIT License**, including for commercial use. Copyright remains with the respective rights holders. Redistributed copies or substantial portions of the software must carry the copyright and permission notices. Third-party recordings, datasets and models carry their own terms. [MIT License](LICENSE) · [Copyright, scope and third-party notices](NOTICE.md)
+Voice Hunter is developed publicly by Sound Cocoon Limited and contributors. Its original source code is available under the **MIT License**, including for commercial use. Copyright remains with the respective rights holders. Redistributed copies or substantial portions of the software must carry the copyright and permission notices. Third-party recordings, datasets and models carry their own terms. [MIT License](LICENSE) · [Copyright, scope and third-party notices](NOTICE.md)
 
 ## 繁體中文簡介
 

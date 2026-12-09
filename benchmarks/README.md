@@ -2,6 +2,7 @@
 
 | Question | Start here |
 | --- | --- |
+| Does adaptive speech detection recover speech that the original spatial mode declined? | [Round 4 speech benchmark](round4/README.md) — held-out recognition, waveform quality and independent room tests. |
 | How do the separation methods perform on the same mixture and target? | [Separation benchmark](separation/README.md) — methods, run instructions and results. |
 | How well do they recover studio vocals from released songs? | [Three OnAir multitracks](multitrack-eval/README.md) — source alignment, vocal-active excerpts and paired scores. |
 | Can I listen to the differences? | [Matched singing and speech examples](separation/listen/README.md) — mixture, reference vocal and the two vocal estimates. |

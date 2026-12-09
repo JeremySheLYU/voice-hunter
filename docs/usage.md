@@ -10,11 +10,14 @@ Start with the [installation steps and studio demo](../README.md#try-the-studio-
 | Two sources at distinct positions | `spatial-example` | Mark a clear example for each. This mode combines spectral and left/right cues. Closely spaced or moving sources can be difficult to distinguish. |
 | Two people speaking | `speakers` or `speakers_moving` | Give each person a clear solo span of at least 0.35 seconds. The fixed mode assumes stable positions. The experimental moving mode also learns timbre cues from the same clip. Reverberation can lead to refusal. |
 | Speech enhancement | `rnnoise` | Extract speech from the mixture using the included RNNoise model and FFmpeg's `arnndn` filter. Speech from multiple talkers is pooled. |
+| Detect and extract spoken words with weak stereo cues | `speech-adaptive` | Select **說話聲 · 自適應分軌（實驗）** in the workbench, or run `python -m voicehunter process input.wav --mode speech-adaptive --target speech --out results/adaptive`. Requires the research dependencies, macOS SoundAnalysis and FFmpeg with `arnndn`. The model can decline a request. [Tested conditions](../benchmarks/round4/README.md) |
 | Identify an example automatically | `auto` | Select a class, such as piano or train. Apple SoundAnalysis locates representative times for the spectral extractor. Weak or continuous sounds can require a manual example. |
 | Extract one of five sound classes | `five-events` | Select `guitar`, `piano`, `speech`, `train`, or `wind`. The fixed-position research model combines Apple and YAMNet scores and can decline a request. |
 | Extract a standard music stem | `demucs` | Select `vocals`, `drums`, `bass`, or `other`. This optional adapter requires a local compatible four-stem checkpoint and Python environment. Follow the [Demucs setup and provenance notes](../voicehunter/models/NOTICE.md). |
 
 For the five-class model, install `python -m pip install -r requirements-research.txt`. Apple-dependent modes require macOS and the Apple command-line developer tools (`xcode-select --install`). The fixed-position separator works best when sources occupy distinct stereo positions. See the [native-stereo and reverberation tests](evaluation.md#five-class-model).
+
+Audition adaptive speech stems when a recording contains music. The mode returned a speech stem on 46 of 60 instrumental guitar excerpts. It also skipped 28 of 32 speech requests rendered with measured room responses. [Guitar examples and decisions](../benchmarks/round4/guitar/) · [Room results](../benchmarks/round4/rooms/)
 
 ### Export stems
 

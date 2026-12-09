@@ -1,0 +1,70 @@
+{
+  "speech_in_environment": {
+    "cases": 45,
+    "five-events": {
+      "returned": 0,
+      "useful_all_positive_cases": 0,
+      "median_sisdri_on_returned_db": null,
+      "worse_than_input": 0
+    },
+    "speech-adaptive": {
+      "returned": 45,
+      "useful_all_positive_cases": 30,
+      "median_sisdri_on_returned_db": 4.854160538231874,
+      "worse_than_input": 3
+    },
+    "both_returned_bit_identical": 0
+  },
+  "speech_with_fixed_pan": {
+    "cases": 45,
+    "five-events": {
+      "returned": 45,
+      "useful_all_positive_cases": 45,
+      "median_sisdri_on_returned_db": 45.19495955743898,
+      "worse_than_input": 0
+    },
+    "speech-adaptive": {
+      "returned": 45,
+      "useful_all_positive_cases": 45,
+      "median_sisdri_on_returned_db": 45.19495955743898,
+      "worse_than_input": 0
+    },
+    "both_returned_bit_identical": 45
+  },
+  "original_ambience": {
+    "cases": 11,
+    "five-events": {
+      "returned": 1
+    },
+    "speech-adaptive": {
+      "returned": 1
+    },
+    "both_returned_bit_identical": 1
+  },
+  "speech_in_ambience": {
+    "cases": 11,
+    "five-events": {
+      "returned": 0,
+      "useful_all_positive_cases": 0,
+      "median_sisdri_on_returned_db": null,
+      "worse_than_input": 0
+    },
+    "speech-adaptive": {
+      "returned": 3,
+      "useful_all_positive_cases": 3,
+      "median_sisdri_on_returned_db": 6.988249357490757,
+      "worse_than_input": 0
+    },
+    "both_returned_bit_identical": 0
+  },
+  "tagged_distractor": {
+    "cases": 30,
+    "five-events": {
+      "returned": 0
+    },
+    "speech-adaptive": {
+      "returned": 1
+    },
+    "both_returned_bit_identical": 0
+  }
+}

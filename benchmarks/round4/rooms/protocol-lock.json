@@ -1,0 +1,11 @@
+{
+  "evaluator_sha256": "e71a4b1eb7cec39ddf87da28e9070ddf37d1d126b143c6f920c750ccb64dacd2",
+  "source_manifests_sha256": {
+    "speech.csv": "0df526c2bd7bb562c20d6c5941b01991cb1c0966d4951d3bd740657e03540039",
+    "environment.csv": "3dca97f22971db063f741ad36e6aafd52ab26f3c3a672cb3441809709f513a13"
+  },
+  "recipe": "Eight held-out speaker and background pairs, four measured propagation conditions, speech-plus-noise and noise-only. Five-second windows, equal source RMS (0 dB), each scene scaled to RMS 0.06 subject to peak cap 0.9.",
+  "cases": 64,
+  "unique_pcm_hashes": 64,
+  "ordered_scene_metadata_sha256": "eafc085d5db6888508729b4228a1916b48500244f19462319eb931ef4d26f23d"
+}

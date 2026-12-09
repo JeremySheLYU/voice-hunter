@@ -39,3 +39,7 @@ cipic_horizontal_v1.json derives from measured CIPIC data. The University of Cal
 phase_retention.json contains one threshold selected with FMA-small excerpts. Each recording, credited artist, source and license URL is identified in round2/stereo/manifest.json. The method creates controlled relative-polarity inversions for calibration. No third-party master recordings are encoded in the scalar parameter.
 
 The earlier RNNoise and optional Demucs interfaces retain their original model provenance.
+
+## Adaptive speech parameters
+
+The Voice Hunter project fitted `speech_gate_v1.npz` and `speech_mask.json` using attributed LibriSpeech readings and ESC-10 environmental recordings. The gate uses features from a pretrained YAMNet encoder. The mask calibration uses the RNNoise model credited above. The linked manifests identify each contributing recording, creator, split and source license. [Training procedure and model hashes](../../benchmarks/round4/README.md) · [LibriSpeech credits](../../benchmarks/round4/data/SPEECH.md) · [ESC-10 credits](../../benchmarks/round4/data/ENVIRONMENT.md) · [YAMNet license](../../round3/transfer/LICENSE.yamnet)

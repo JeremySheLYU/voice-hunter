@@ -1,0 +1,120 @@
+{
+  "five-events": {
+    "all": {
+      "positives": 32,
+      "negatives": 32,
+      "returned_positive": 4,
+      "positive_coverage": 0.125,
+      "false_alarms": 4,
+      "false_alarm_rate": 0.125,
+      "useful_ge3db": 0,
+      "useful_fraction_all_positives": 0.0,
+      "median_sisdri_db_returned": -7.503389271843135
+    },
+    "by_geometry": {
+      "booth_shared": {
+        "positives": 8,
+        "negatives": 8,
+        "returned_positive": 0,
+        "positive_coverage": 0.0,
+        "false_alarms": 2,
+        "false_alarm_rate": 0.25,
+        "useful_ge3db": 0,
+        "useful_fraction_all_positives": 0.0,
+        "median_sisdri_db_returned": null
+      },
+      "stairway_shared": {
+        "positives": 8,
+        "negatives": 8,
+        "returned_positive": 0,
+        "positive_coverage": 0.0,
+        "false_alarms": 0,
+        "false_alarm_rate": 0.0,
+        "useful_ge3db": 0,
+        "useful_fraction_all_positives": 0.0,
+        "median_sisdri_db_returned": null
+      },
+      "stairway_15deg": {
+        "positives": 8,
+        "negatives": 8,
+        "returned_positive": 1,
+        "positive_coverage": 0.125,
+        "false_alarms": 1,
+        "false_alarm_rate": 0.125,
+        "useful_ge3db": 0,
+        "useful_fraction_all_positives": 0.0,
+        "median_sisdri_db_returned": -5.7055838028173955
+      },
+      "stairway_45deg": {
+        "positives": 8,
+        "negatives": 8,
+        "returned_positive": 3,
+        "positive_coverage": 0.375,
+        "false_alarms": 1,
+        "false_alarm_rate": 0.125,
+        "useful_ge3db": 0,
+        "useful_fraction_all_positives": 0.0,
+        "median_sisdri_db_returned": -9.301194740868874
+      }
+    }
+  },
+  "speech-adaptive": {
+    "all": {
+      "positives": 32,
+      "negatives": 32,
+      "returned_positive": 4,
+      "positive_coverage": 0.125,
+      "false_alarms": 4,
+      "false_alarm_rate": 0.125,
+      "useful_ge3db": 0,
+      "useful_fraction_all_positives": 0.0,
+      "median_sisdri_db_returned": -7.503389271843135
+    },
+    "by_geometry": {
+      "booth_shared": {
+        "positives": 8,
+        "negatives": 8,
+        "returned_positive": 0,
+        "positive_coverage": 0.0,
+        "false_alarms": 2,
+        "false_alarm_rate": 0.25,
+        "useful_ge3db": 0,
+        "useful_fraction_all_positives": 0.0,
+        "median_sisdri_db_returned": null
+      },
+      "stairway_shared": {
+        "positives": 8,
+        "negatives": 8,
+        "returned_positive": 0,
+        "positive_coverage": 0.0,
+        "false_alarms": 0,
+        "false_alarm_rate": 0.0,
+        "useful_ge3db": 0,
+        "useful_fraction_all_positives": 0.0,
+        "median_sisdri_db_returned": null
+      },
+      "stairway_15deg": {
+        "positives": 8,
+        "negatives": 8,
+        "returned_positive": 1,
+        "positive_coverage": 0.125,
+        "false_alarms": 1,
+        "false_alarm_rate": 0.125,
+        "useful_ge3db": 0,
+        "useful_fraction_all_positives": 0.0,
+        "median_sisdri_db_returned": -5.7055838028173955
+      },
+      "stairway_45deg": {
+        "positives": 8,
+        "negatives": 8,
+        "returned_positive": 3,
+        "positive_coverage": 0.375,
+        "false_alarms": 1,
+        "false_alarm_rate": 0.125,
+        "useful_ge3db": 0,
+        "useful_fraction_all_positives": 0.0,
+        "median_sisdri_db_returned": -9.301194740868874
+      }
+    }
+  }
+}
