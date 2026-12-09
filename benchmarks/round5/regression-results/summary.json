@@ -1,0 +1,44 @@
+{
+  "speech_in_ambience": {
+    "positive": 11,
+    "negative": 0,
+    "adaptive": {
+      "tp": 3,
+      "fp": 0,
+      "useful": 3
+    },
+    "room_aware": {
+      "tp": 10,
+      "fp": 0,
+      "useful": 8
+    }
+  },
+  "speech_with_fixed_pan": {
+    "positive": 45,
+    "negative": 0,
+    "adaptive": {
+      "tp": 45,
+      "fp": 0,
+      "useful": 45
+    },
+    "room_aware": {
+      "tp": 45,
+      "fp": 0,
+      "useful": 45
+    }
+  },
+  "weak_stereo": {
+    "positive": 48,
+    "negative": 48,
+    "adaptive": {
+      "tp": 45,
+      "fp": 0,
+      "useful": 33
+    },
+    "room_aware": {
+      "tp": 44,
+      "fp": 0,
+      "useful": 33
+    }
+  }
+}

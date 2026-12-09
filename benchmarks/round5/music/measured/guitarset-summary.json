@@ -1,0 +1,40 @@
+{
+  "guitarset": {
+    "speech-adaptive": {
+      "requests": 120,
+      "tp": 60,
+      "fp": 46,
+      "tn": 14,
+      "fn": 0,
+      "returned": 106,
+      "coverage": 0.8833333333333333,
+      "accuracy": 0.6166666666666667,
+      "precision": 0.5660377358490566,
+      "recall": 1.0,
+      "f1": 0.7228915662650602,
+      "false_positive_rate": 0.7666666666666667,
+      "useful_returned": 2,
+      "positives": 60,
+      "useful_fraction_all_positives": 0.03333333333333333,
+      "median_sisdri_db_returned_positive": 0.08340119922564289
+    },
+    "speech-room-aware": {
+      "requests": 120,
+      "tp": 56,
+      "fp": 0,
+      "tn": 60,
+      "fn": 4,
+      "returned": 56,
+      "coverage": 0.4666666666666667,
+      "accuracy": 0.9666666666666667,
+      "precision": 1.0,
+      "recall": 0.9333333333333333,
+      "f1": 0.9655172413793104,
+      "false_positive_rate": 0.0,
+      "useful_returned": 2,
+      "positives": 60,
+      "useful_fraction_all_positives": 0.03333333333333333,
+      "median_sisdri_db_returned_positive": 0.14217134573057466
+    }
+  }
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "filename": "R8002_M8002_MS802.wav",
+    "source_url": "https://huggingface.co/datasets/AudioMarathon/AudioMarathon/resolve/a0ec6ae042bf03c5f07eb68a493e67151dd6e5f6/AliMeeting/Test_Ali/Test_Ali_far/audio_dir/R8002_M8002_MS802.wav",
+    "sha256": "c6f2bb3d87aef622ec3c9b2239d72d0869459f22e5afc713905ced598f1ebb65"
+  },
+  {
+    "filename": "R8002_M8002_N_SPK8005.wav",
+    "source_url": "https://huggingface.co/datasets/AudioMarathon/AudioMarathon/resolve/a0ec6ae042bf03c5f07eb68a493e67151dd6e5f6/AliMeeting/Test_Ali/Test_Ali_near/audio_dir/R8002_M8002_N_SPK8005.wav",
+    "sha256": "9e3c1b53b99164bee8715200625e64c4ac2aa519618f8380c2a5bb0592e8a6d0"
+  },
+  {
+    "filename": "R8002_M8002.TextGrid",
+    "source_url": "https://huggingface.co/datasets/AudioMarathon/AudioMarathon/resolve/a0ec6ae042bf03c5f07eb68a493e67151dd6e5f6/AliMeeting/Test_Ali/Test_Ali_far/textgrid_dir/R8002_M8002.TextGrid",
+    "sha256": "827829ba312c511bd13b7428155faec0bdaf78dd833afffeff0933aab1d77ee3"
+  }
+]

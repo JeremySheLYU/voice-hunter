@@ -1,0 +1,23 @@
+{
+  "locked_utc": "2026-12-09T21:15:34.911104+00:00",
+  "fit_room": "office",
+  "validation_room": "meeting",
+  "held_out_room": "lecture",
+  "regression_rooms": [
+    "booth",
+    "stairway"
+  ],
+  "sha256": {
+    "voicehunter/workbench.py": "43198d7824c1ff9e4c0e5facdf4571cbdbdebec29b5c14d2fd9fe7922c4ab12b",
+    "voicehunter/speech_rooms.py": "60e00b1113a4e21d3c4ef861f4730dee4a910c098e2fbfefab8ed88be54bd1f8",
+    "voicehunter/music_speech.py": "5510d5ed1a57279cb3c6897d29ef6bdffee8bcdf3116ad59e5b575b0370262a3",
+    "voicehunter/models/room_route.json": "2ddfb23adeacec8645fa4e9574720f4f23f336298a3ec47375af6d26c173760e",
+    "voicehunter/models/speech_gate_music_v2.npz": "31b99e1cb9cfd9956c064fe8f23a1b0e89e83cc3f4974fa54e4604b2a1917000",
+    "benchmarks/round5/rooms/experiment.py": "03e06a6349ab7516e5b7bd706ec7d436508c5899d8ccab7a5b529f11000bab26",
+    "benchmarks/round5/rooms/heldout-speech.csv": "af4343162d92a999f03a09d19918c8d38dc0da3140816d85bcbbb55277024d5b",
+    "benchmarks/round5/rooms/prepare_heldout.py": "2f24d06c7b7571bbc0b052fe57339cb63309f4765718209b4450c87bfaa142f7",
+    "benchmarks/round4/data/environment.csv": "3dca97f22971db063f741ad36e6aafd52ab26f3c3a672cb3441809709f513a13",
+    "benchmarks/round4/data/speech.csv": "0df526c2bd7bb562c20d6c5941b01991cb1c0966d4951d3bd740657e03540039",
+    "round2/spatialdata/aachen_index.json": "80896681b5a3d14eb721c6cd2fcacbcfab0d27f2ec5e6bd9cf07620babc16919"
+  }
+}

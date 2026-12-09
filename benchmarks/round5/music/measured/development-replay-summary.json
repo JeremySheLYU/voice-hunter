@@ -1,0 +1,78 @@
+{
+  "environment": {
+    "speech-adaptive": {
+      "requests": 96,
+      "tp": 45,
+      "fp": 0,
+      "tn": 48,
+      "fn": 3,
+      "returned": 45,
+      "coverage": 0.46875,
+      "accuracy": 0.96875,
+      "precision": 1.0,
+      "recall": 0.9375,
+      "f1": 0.967741935483871,
+      "false_positive_rate": 0.0,
+      "useful_returned": 33,
+      "positives": 48,
+      "useful_fraction_all_positives": 0.6875,
+      "median_sisdri_db_returned_positive": 4.652881875026375
+    },
+    "speech-room-aware": {
+      "requests": 96,
+      "tp": 44,
+      "fp": 0,
+      "tn": 48,
+      "fn": 4,
+      "returned": 44,
+      "coverage": 0.4583333333333333,
+      "accuracy": 0.9583333333333334,
+      "precision": 1.0,
+      "recall": 0.9166666666666666,
+      "f1": 0.9565217391304348,
+      "false_positive_rate": 0.0,
+      "useful_returned": 33,
+      "positives": 48,
+      "useful_fraction_all_positives": 0.6875,
+      "median_sisdri_db_returned_positive": 4.729724920617494
+    }
+  },
+  "music": {
+    "speech-adaptive": {
+      "requests": 50,
+      "tp": 22,
+      "fp": 3,
+      "tn": 22,
+      "fn": 3,
+      "returned": 25,
+      "coverage": 0.5,
+      "accuracy": 0.88,
+      "precision": 0.88,
+      "recall": 0.88,
+      "f1": 0.88,
+      "false_positive_rate": 0.12,
+      "useful_returned": 6,
+      "positives": 25,
+      "useful_fraction_all_positives": 0.24,
+      "median_sisdri_db_returned_positive": 1.8008573299731951
+    },
+    "speech-room-aware": {
+      "requests": 50,
+      "tp": 23,
+      "fp": 0,
+      "tn": 25,
+      "fn": 2,
+      "returned": 23,
+      "coverage": 0.46,
+      "accuracy": 0.96,
+      "precision": 1.0,
+      "recall": 0.92,
+      "f1": 0.9583333333333334,
+      "false_positive_rate": 0.0,
+      "useful_returned": 7,
+      "positives": 25,
+      "useful_fraction_all_positives": 0.28,
+      "median_sisdri_db_returned_positive": 2.036678191515886
+    }
+  }
+}

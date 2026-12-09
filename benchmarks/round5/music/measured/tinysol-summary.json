@@ -1,0 +1,40 @@
+{
+  "tinysol": {
+    "speech-adaptive": {
+      "requests": 168,
+      "tp": 79,
+      "fp": 6,
+      "tn": 78,
+      "fn": 5,
+      "returned": 85,
+      "coverage": 0.5059523809523809,
+      "accuracy": 0.9345238095238095,
+      "precision": 0.9294117647058824,
+      "recall": 0.9404761904761905,
+      "f1": 0.9349112426035503,
+      "false_positive_rate": 0.07142857142857142,
+      "useful_returned": 19,
+      "positives": 84,
+      "useful_fraction_all_positives": 0.2261904761904762,
+      "median_sisdri_db_returned_positive": 0.9548915620860665
+    },
+    "speech-room-aware": {
+      "requests": 168,
+      "tp": 78,
+      "fp": 0,
+      "tn": 84,
+      "fn": 6,
+      "returned": 78,
+      "coverage": 0.4642857142857143,
+      "accuracy": 0.9642857142857143,
+      "precision": 1.0,
+      "recall": 0.9285714285714286,
+      "f1": 0.9629629629629629,
+      "false_positive_rate": 0.0,
+      "useful_returned": 19,
+      "positives": 84,
+      "useful_fraction_all_positives": 0.2261904761904762,
+      "median_sisdri_db_returned_positive": 1.0953601368794295
+    }
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "overall": {
+    "speech-adaptive": {
+      "positive": 32,
+      "negative": 32,
+      "returned_positive": 4,
+      "false_returns": 4,
+      "useful_ge3db": 0,
+      "median_sisdri_on_returned": -7.503389271843135
+    },
+    "rnnoise": {
+      "positive": 32,
+      "negative": 32,
+      "returned_positive": 32,
+      "false_returns": 32,
+      "useful_ge3db": 20,
+      "median_sisdri_on_returned": 3.367896044971081
+    },
+    "speech-room-aware": {
+      "positive": 32,
+      "negative": 32,
+      "returned_positive": 32,
+      "false_returns": 0,
+      "useful_ge3db": 20,
+      "median_sisdri_on_returned": 3.367896044971081
+    }
+  },
+  "by_geometry": {
+    "booth_shared": {
+      "speech-adaptive": {
+        "positive": 8,
+        "negative": 8,
+        "returned_positive": 0,
+        "false_returns": 2,
+        "useful_ge3db": 0,
+        "median_sisdri_on_returned": null
+      },
+      "rnnoise": {
+        "positive": 8,
+        "negative": 8,
+        "returned_positive": 8,
+        "false_returns": 8,
+        "useful_ge3db": 5,
+        "median_sisdri_on_returned": 3.5026792536051463
+      },
+      "speech-room-aware": {
+        "positive": 8,
+        "negative": 8,
+        "returned_positive": 8,
+        "false_returns": 0,
+        "useful_ge3db": 5,
+        "median_sisdri_on_returned": 3.5026792536051463
+      }
+    },
+    "stairway_15deg": {
+      "speech-adaptive": {
+        "positive": 8,
+        "negative": 8,
+        "returned_positive": 1,
+        "false_returns": 1,
+        "useful_ge3db": 0,
+        "median_sisdri_on_returned": -5.7055838028173955
+      },
+      "rnnoise": {
+        "positive": 8,
+        "negative": 8,
+        "returned_positive": 8,
+        "false_returns": 8,
+        "useful_ge3db": 5,
+        "median_sisdri_on_returned": 3.691518425559684
+      },
+      "speech-room-aware": {
+        "positive": 8,
+        "negative": 8,
+        "returned_positive": 8,
+        "false_returns": 0,
+        "useful_ge3db": 5,
+        "median_sisdri_on_returned": 3.691518425559684
+      }
+    },
+    "stairway_45deg": {
+      "speech-adaptive": {
+        "positive": 8,
+        "negative": 8,
+        "returned_positive": 3,
+        "false_returns": 1,
+        "useful_ge3db": 0,
+        "median_sisdri_on_returned": -9.301194740868874
+      },
+      "rnnoise": {
+        "positive": 8,
+        "negative": 8,
+        "returned_positive": 8,
+        "false_returns": 8,
+        "useful_ge3db": 6,
+        "median_sisdri_on_returned": 3.4941045296106825
+      },
+      "speech-room-aware": {
+        "positive": 8,
+        "negative": 8,
+        "returned_positive": 8,
+        "false_returns": 0,
+        "useful_ge3db": 6,
+        "median_sisdri_on_returned": 3.4941045296106825
+      }
+    },
+    "stairway_shared": {
+      "speech-adaptive": {
+        "positive": 8,
+        "negative": 8,
+        "returned_positive": 0,
+        "false_returns": 0,
+        "useful_ge3db": 0,
+        "median_sisdri_on_returned": null
+      },
+      "rnnoise": {
+        "positive": 8,
+        "negative": 8,
+        "returned_positive": 8,
+        "false_returns": 8,
+        "useful_ge3db": 4,
+        "median_sisdri_on_returned": 3.009027137926102
+      },
+      "speech-room-aware": {
+        "positive": 8,
+        "negative": 8,
+        "returned_positive": 8,
+        "false_returns": 0,
+        "useful_ge3db": 4,
+        "median_sisdri_on_returned": 3.009027137926102
+      }
+    }
+  }
+}

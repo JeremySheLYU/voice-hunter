@@ -1,0 +1,7 @@
+start_s,duration_s,annotation,headset_offset_ms,abs_input_headset_correlation,mode,decision,route
+33.47,4,solo_target,-62.125,0.2588,speech-adaptive,returned,five-events
+33.47,4,solo_target,-62.125,0.2588,speech-room-aware,returned,room-rnnoise
+723.92,4,solo_target,-83.062,0.3502,speech-adaptive,abstained,
+723.92,4,solo_target,-83.062,0.3502,speech-room-aware,returned,room-rnnoise
+1413.03,4,solo_target,-106.25,0.2328,speech-adaptive,abstained,
+1413.03,4,solo_target,-106.25,0.2328,speech-room-aware,returned,room-rnnoise

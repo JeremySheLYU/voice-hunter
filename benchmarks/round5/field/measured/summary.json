@@ -1,0 +1,34 @@
+{
+  "results": {
+    "yue": {
+      "speech-adaptive": {
+        "returned": 0,
+        "transcript_positive_requests": 5
+      },
+      "speech-room-aware": {
+        "returned": 5,
+        "transcript_positive_requests": 5
+      }
+    },
+    "cmn": {
+      "speech-adaptive": {
+        "returned": 6,
+        "transcript_positive_requests": 6
+      },
+      "speech-room-aware": {
+        "returned": 6,
+        "transcript_positive_requests": 6
+      }
+    }
+  },
+  "sha256": {
+    "voicehunter/workbench.py": "43198d7824c1ff9e4c0e5facdf4571cbdbdebec29b5c14d2fd9fe7922c4ab12b",
+    "voicehunter/music_speech.py": "5510d5ed1a57279cb3c6897d29ef6bdffee8bcdf3116ad59e5b575b0370262a3",
+    "voicehunter/speech_rooms.py": "60e00b1113a4e21d3c4ef861f4730dee4a910c098e2fbfefab8ed88be54bd1f8",
+    "voicehunter/models/speech_gate_v1.npz": "d900a4d39a8c13299f1e06ad230ed3486fcd6c5610ea4b82bdc68e40d91a72ac",
+    "voicehunter/models/speech_mask.json": "6e402d0444f92204c9c37ad6685b929400b4dd23d1244188776c8a0623e4ce56",
+    "voicehunter/models/speech_gate_music_v2.npz": "31b99e1cb9cfd9956c064fe8f23a1b0e89e83cc3f4974fa54e4604b2a1917000",
+    "voicehunter/models/room_route.json": "2ddfb23adeacec8645fa4e9574720f4f23f336298a3ec47375af6d26c173760e"
+  },
+  "source_manifest_sha256": "815d71b3d54c500ef9745fda288f3378c66caef9e29b6fd3e72af44ef3a97780"
+}
