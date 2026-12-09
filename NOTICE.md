@@ -1,6 +1,6 @@
 # Copyright and third-party notices
 
-Voice Hunter is a project of Sound Cocoon Limited. The license names Sound Cocoon Limited and the Voice Hunter contributors. Each holds copyright in the contributions it owns. The MIT License grants permission to use, copy, modify, distribute, sublicense and sell the covered software. Copies or substantial portions of the software must include the copyright and permission notices. [MIT License](LICENSE)
+The copyright notices for Voice Hunter's original software name **She LYU** and **Hong Kong Sound Cocoon Limited**. Each holds copyright in the contributions they own. Other contributors retain rights in their respective contributions. The MIT License grants permission to use, copy, modify, distribute, sublicense and sell the covered software. Copies or substantial portions of the software must include the copyright and permission notices. [MIT License](LICENSE)
 
 Third-party code, pretrained weights, recordings, datasets and other third-party materials retain their own licenses and attribution requirements. The following records identify the sources, transformations and terms for individual assets.
 

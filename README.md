@@ -70,7 +70,7 @@ The fixed-pan simulation gives each source a distinct, constant position and add
 
 ## License
 
-Voice Hunter is developed publicly by Sound Cocoon Limited and contributors. Its original source code is available under the **MIT License**, including for commercial use. Copyright remains with the respective rights holders. Redistributed copies or substantial portions of the software must carry the copyright and permission notices. Third-party recordings, datasets and models carry their own terms. [MIT License](LICENSE) · [Copyright, scope and third-party notices](NOTICE.md)
+Voice Hunter is developed publicly by She LYU, Hong Kong Sound Cocoon Limited and contributors. Its original source code is available under the **MIT License**, including for commercial use. Copyright remains with the respective rights holders. Redistributed copies or substantial portions of the software must carry the copyright and permission notices. Third-party recordings, datasets and models carry their own terms. [MIT License](LICENSE) · [Copyright, scope and third-party notices](NOTICE.md)
 
 ## 繁體中文簡介
 
