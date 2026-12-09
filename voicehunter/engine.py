@@ -25,7 +25,13 @@ def modes():
                       "note":"從人聲、吉他、鋼琴、列車、環境風聲選一類。適合兩個位置穩定的聲源。",
                       "options":[{"value":key,"label":label} for key,label in CHOICES]})
     from .pretrained import capabilities
-    items.extend(m for m in capabilities() if m.get("available", False))
+    enabled_pretrained = [m for m in capabilities() if m.get("available", False)]
+    items.extend(enabled_pretrained)
+    from .adaptive_speech import WEIGHTS
+    if available() and WEIGHTS.is_file() and any(m["id"] == "rnnoise" for m in enabled_pretrained):
+        items.append({"id": "speech-adaptive", "label": "說話聲 · 自適應分軌（實驗）", "kind": "choice",
+                      "note": "先按立體聲位置分離。聲像接近時，根據語音線索決定是否輸出。",
+                      "options": [{"value": "speech", "label": "說話聲"}]})
     return items
 
 
@@ -41,6 +47,9 @@ def separate_clip(x, mode, target="", span=None, background=None):
             raise ValueError("請各選一段目標和第二聲源的示範音訊。")
         from .multitrack import separate_spatial_examples
         t, b, meta = separate_spatial_examples(x, span, background)
+    elif mode == "speech-adaptive":
+        from .adaptive_speech import extract
+        t, b, meta = extract(x, target)
     elif mode == "five-events":
         from .five_events import extract
         t, b, meta = extract(x,target)

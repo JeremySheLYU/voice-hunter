@@ -9,6 +9,7 @@ Third-party code, pretrained weights, recordings, datasets and other third-party
 | RNNoise, spatial calibration data and the optional Demucs backend | [Model notices](voicehunter/models/NOTICE.md) |
 | YAMNet and Audio Spectrogram Transformer encoders | [YAMNet license](round3/transfer/LICENSE.yamnet) · [AST model card](round3/transformer/ONNX_CARD.md) |
 | Environmental recordings | [Recording manifests and credits](benchmarks/data/README.md) |
+| Round 4 training and evaluation sources | [LibriSpeech readers, credits and CC BY 4.0 terms](benchmarks/round4/data/SPEECH.md) · [ESC-10 recordists and source licenses](benchmarks/round4/data/ENVIRONMENT.md) |
 | Singing, speech, music and listening examples | [Source manifest](benchmarks/separation/sources.json) · [Listening examples and credits](benchmarks/separation/listen/README.md) |
 | OnAir studio multitracks | [OnAir credits and license](benchmarks/multitrack-eval/README.md) |
 

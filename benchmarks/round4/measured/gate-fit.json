@@ -1,0 +1,13 @@
+{
+  "training_cases": 216,
+  "validation_cases": 84,
+  "ridge": 0.1,
+  "threshold": 0.09962816468675334,
+  "validation_tp": 41,
+  "validation_fp": 0,
+  "weights_sha256": "d900a4d39a8c13299f1e06ad230ed3486fcd6c5610ea4b82bdc68e40d91a72ac",
+  "manifest_sha256": {
+    "environment.csv": "3dca97f22971db063f741ad36e6aafd52ab26f3c3a672cb3441809709f513a13",
+    "speech.csv": "0df526c2bd7bb562c20d6c5941b01991cb1c0966d4951d3bd740657e03540039"
+  }
+}

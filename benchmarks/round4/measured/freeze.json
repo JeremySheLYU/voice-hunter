@@ -1,0 +1,23 @@
+{
+  "id": "speech-adaptive-v1",
+  "frozen_utc": "2026-12-09T20:55:59.054803+00:00",
+  "gate_training_split": "train",
+  "threshold_selection_split": "validation",
+  "refinement_selected": true,
+  "sha256": {
+    "benchmarks/round4/PROTOCOL.md": "b58df3cc18f41d774a41d0a6f5d8cecebb8a1571fb1aad1da72d12c67d3f4eb0",
+    "benchmarks/round4/data/environment.csv": "3dca97f22971db063f741ad36e6aafd52ab26f3c3a672cb3441809709f513a13",
+    "benchmarks/round4/data/speech.csv": "0df526c2bd7bb562c20d6c5941b01991cb1c0966d4951d3bd740657e03540039",
+    "benchmarks/round4/scenes.py": "8d03a489d6c3a06053d6fc40a25e6bd713f772f07eaaa4285a20df7ef25f40cc",
+    "benchmarks/round4/train_gate.py": "fcce952e2426f458a73bd3da39925579973afca07427497072458b67f1516f57",
+    "benchmarks/round4/train_mask.py": "bb8e3926627d36e358158c969749e08a47a84eb121a0eb0767026057238d79a3",
+    "benchmarks/round4/evaluate.py": "b0cf7466a1eb226d10f4d64d8c908eb77cc1b2225717160975782e382931a6c9",
+    "voicehunter/adaptive_speech.py": "6665d1ba4ab49be67c70818c7ccf03eb307c343ca16743eb6da3264fa3ee0f61",
+    "voicehunter/speech_mask.py": "096a60b781e14e8613b8d22c7fd420b43e74fccfec1782e3717ffa3a38afd185",
+    "voicehunter/engine.py": "0bd3ff8859fb339a8eecfa23e32212db355e382ff293b73b543b4769cf66deef",
+    "voicehunter/models/speech_gate_v1.npz": "d900a4d39a8c13299f1e06ad230ed3486fcd6c5610ea4b82bdc68e40d91a72ac",
+    "voicehunter/models/speech_mask.json": "6e402d0444f92204c9c37ad6685b929400b4dd23d1244188776c8a0623e4ce56",
+    "voicehunter/models/std.rnnn": "6b8943dc4a9b6b24425873992a44f29c0577503276456af46a8854774faeb294",
+    "round3/transfer/yamnet.onnx": "d3835ffbbd4a1bb3e777f0ca217b5007907f5171dd5d17c4236b95b2af8f908e"
+  }
+}
