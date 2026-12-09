@@ -1,0 +1,19 @@
+{
+  "counts": {
+    "train": {
+      "environment": 216,
+      "music": 114
+    },
+    "validation": {
+      "environment": 84,
+      "music": 54
+    }
+  },
+  "ridge": 0.1,
+  "threshold": 0.2056802179719427,
+  "weights_sha256": "31b99e1cb9cfd9956c064fe8f23a1b0e89e83cc3f4974fa54e4604b2a1917000",
+  "algorithm_sha256": "5510d5ed1a57279cb3c6897d29ef6bdffee8bcdf3116ad59e5b575b0370262a3",
+  "fit_sha256": "cb30052838b1d640533f1f2d2cb0e37bc0a7e025948967a916f461ec653bd3f5",
+  "music_manifest_sha256": "746a7d5a8870599f14ae48267c82e0d21c4c58da3412e66971e5bace7aacdd20",
+  "encoder_sha256": "d3835ffbbd4a1bb3e777f0ca217b5007907f5171dd5d17c4236b95b2af8f908e"
+}

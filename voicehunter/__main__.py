@@ -5,7 +5,8 @@ from pathlib import Path
 import sys
 import tempfile
 
-from .engine import modes, separate_clip, mix_stems
+from .engine import mix_stems
+from .workbench import modes, separate_clip
 from .media import SAMPLE_RATE, load_media, write_wav, mux_video
 
 

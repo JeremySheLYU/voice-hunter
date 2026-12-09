@@ -1,0 +1,6 @@
+{
+  "threshold": 0.008052716031199907,
+  "sample_rate": 48000,
+  "fit_room": "office",
+  "validation_room": "meeting"
+}
