@@ -65,7 +65,7 @@ The fixed-pan simulation gives each source a distinct, constant position and add
 
 ## License
 
-Original Voice Hunter source code is available under the [MIT License](LICENSE). Third-party models and recordings retain their own licenses. See the [model notices](voicehunter/models/NOTICE.md) and the [benchmark data guide](benchmarks/data/README.md) for credits and reuse conditions.
+Voice Hunter is a Sound Cocoon Limited project. Its original source code is available under the **MIT License**, including for commercial use. Copyright remains with the respective rights holders. Redistributed copies or substantial portions of the software must carry the copyright and permission notices. Third-party recordings, datasets and models carry their own terms. [MIT License](LICENSE) · [Copyright, scope and third-party notices](NOTICE.md)
 
 ## 繁體中文簡介
 

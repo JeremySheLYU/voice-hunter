@@ -19,11 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Scope: This license applies to original Voice Hunter source code.
-Third-party code, model weights, recordings, datasets, and other third-party
-materials retain their respective licenses and attribution requirements.
-See voicehunter/models/NOTICE.md and the license, notice, and attribution
-files accompanying the relevant assets.
