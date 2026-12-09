@@ -30,6 +30,7 @@ Open `target.wav`, `remaining.wav`, and `remix.wav` in the output folder. The in
 | --- | --- |
 | Extract a sound by example, follow two speakers, or export several named stems | [Separation modes and CLI examples](docs/usage.md#choose-a-separation-mode) |
 | Extract spoken words when both sources are near the same stereo position | [Opt-in adaptive speech mode and held-out results](benchmarks/round4/README.md) |
+| Extract speech over instruments or in rooms, and hear Cantonese and Mandarin examples | [Experimental room-aware speech mode](benchmarks/round5/README.md) |
 | Render a target at a headphone angle or decode an AmbiX recording | [Spatial rendering and AmbiX](docs/usage.md#spatial-rendering-and-ambix) |
 | Compare separation methods on the same inputs | [Separation benchmark](benchmarks/separation/README.md) |
 | Hear the mixture, reference vocal and both separators in sequence | [Matched listening examples](benchmarks/separation/listen/README.md) |
@@ -38,6 +39,8 @@ Open `target.wav`, `remaining.wav`, and `remix.wav` in the output folder. The in
 | Interpret the five-class scores, find per-request results, or rerun the earlier studies | [Research results and protocols](docs/evaluation.md) |
 
 ## Separation results
+
+The newer opt-in `speech-room-aware` mode reduced presumed speech returns on 60 instrument-only guitar excerpts from 46 to zero. It detected speech on 56 of 60 matching guitar-plus-speech mixtures, but only two estimates improved SI-SDR by at least 3 dB. On speech mixed with measured room responses, the number of stems reaching that threshold increased from 0 to 10 of 24 in a held-out lecture hall, and from 0 to 20 of 32 in the previous booth and stairway test. [Round 5 measurements, Chinese recordings and listening examples](benchmarks/round5/README.md)
 
 The opt-in `speech-adaptive` mode detected speech in 45 of 48 held-out mixtures with weak stereo cues and returned zero stems on 48 matched environmental mixtures without added speech (96.9% presence accuracy, F1 0.968). On 33 of the 48 speech mixtures, the output improved SI-SDR over the input by at least 3 dB. Ungated RNNoise reached that threshold on 30, and the original five-event mode on zero. [Round 4 protocol, data and results](benchmarks/round4/README.md)
 

@@ -1,0 +1,1041 @@
+{
+  "artifacts": {
+    "benchmarks/round5/readings/PROTOCOL.md": "54b0948a2103b55e55b9f7083fcb9af70486401900da479c2f3f5cd66ed39613",
+    "benchmarks/round5/readings/replay.py": "9a6b25b2c313abdb759d9ca32711a77a8e9178751a02fd7bb357f9601c9b3604",
+    "benchmarks/round5/cantonese/sources.csv": "a1d75352ca6fd4dea15a41b6978841958aff07151918afac542b6bb6264abdd9",
+    "benchmarks/round5/bilingual/evaluate.py": "28999586f2862c92fb082ea818d56ffb81c3e0cdd879ee4f4dff25caa0f4c30f",
+    "benchmarks/round4/measured/freeze.json": "353d3b57fad483bd9c044bd7e980028cc57c5e3104054f46d2a98637682926de",
+    "voicehunter/workbench.py": "43198d7824c1ff9e4c0e5facdf4571cbdbdebec29b5c14d2fd9fe7922c4ab12b",
+    "voicehunter/music_speech.py": "5510d5ed1a57279cb3c6897d29ef6bdffee8bcdf3116ad59e5b575b0370262a3",
+    "voicehunter/speech_rooms.py": "60e00b1113a4e21d3c4ef861f4730dee4a910c098e2fbfefab8ed88be54bd1f8",
+    "voicehunter/models/room_route.json": "2ddfb23adeacec8645fa4e9574720f4f23f336298a3ec47375af6d26c173760e",
+    "voicehunter/models/speech_gate_music_v2.npz": "31b99e1cb9cfd9956c064fe8f23a1b0e89e83cc3f4974fa54e4604b2a1917000"
+  },
+  "inputs": [
+    {
+      "source_id": "fleurs-yue-10124045044575977258",
+      "prompt_id": "1958",
+      "source_sha256": "f628cddc1cf101e3d889748c7b1fba65f545217f5e4d7f5899a92777cdf7d2ae",
+      "frames_48k": 495360,
+      "input_sha256": "c99402ca4bcaa42f74b40996d73b1e30c0780ee7375bd962428b3ab24e2bea7d",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-10165854033091765666",
+      "prompt_id": "1879",
+      "source_sha256": "89f9902f3a5b04c01dbf9210088c85d0407c7e7c792fcec68ebd3ee4153073b4",
+      "frames_48k": 443520,
+      "input_sha256": "3b0865739188ecd496aabdae4ef658d5cf023f5bb99a44187a36b57330ab53df",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-10311047307549015770",
+      "prompt_id": "1785",
+      "source_sha256": "866fba315adcede556d2f054bb1850454dc0546bdc532e6a0304d7a531d54f0c",
+      "frames_48k": 587520,
+      "input_sha256": "132b271bf4f106282ed2711c1e8e8918e866f2c6aeac7b069bfd7bda0d8d4b29",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-10355037012986784156",
+      "prompt_id": "1662",
+      "source_sha256": "fde4ac275983a25776f68bd64da60c81dd3aa11581ad2f568d0498d4709ccca2",
+      "frames_48k": 578880,
+      "input_sha256": "cc5bfd8bfb5c71256bc5802688e60f2121da535324bf6101c086b10dadde26a9",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-10855950326098038944",
+      "prompt_id": "1743",
+      "source_sha256": "38a7ad238687afc98cbbf80470238999641b994e2506245e645e913051fe15b4",
+      "frames_48k": 927360,
+      "input_sha256": "975a5388fa7415fbb5336b17a7bf8a4ee18ea10be80eb77f951ff05ef0272584",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-10963475972716304147",
+      "prompt_id": "1733",
+      "source_sha256": "f6f242cb7ba87dc5e298d30d85f444f2406dac06782c7e6aead395068892ae72",
+      "frames_48k": 601920,
+      "input_sha256": "535de7d3a298741db8b011fc9e94a3dc88386a5e86e24da535624d8f846712b7",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-1100321647507334867",
+      "prompt_id": "1723",
+      "source_sha256": "ea9084776836318123daeb9f038f04a3f894b8abe7bd5c58e3210a350db11fcd",
+      "frames_48k": 524160,
+      "input_sha256": "e358259b87d547a2bcfb2cd8b59c005826beea3940a48abb826428e0deee86c0",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-11038485367946043723",
+      "prompt_id": "1955",
+      "source_sha256": "4ef3f4c979253dafedd1e087f135182adb128eae6b3882d47aef6852c668dd53",
+      "frames_48k": 610560,
+      "input_sha256": "483f5aa4d12cfa91cca208ca35d173ce547758b35f903c6ff1d72d44d6d992c7",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-11087997020116916748",
+      "prompt_id": "1755",
+      "source_sha256": "b1a9f4e93ad1f4c5090154a3769ccc71fb93d8387a6677fd03e127c0385b5600",
+      "frames_48k": 368640,
+      "input_sha256": "cc0874c76239c4a83b916e3f5f132e04a5ffe5be88124db98bc9908db8aa1377",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-11187373829530850836",
+      "prompt_id": "1849",
+      "source_sha256": "4bcf70139133f4f951899e88f3691490f2e3c9e5ad17587d0f7d5046627e3936",
+      "frames_48k": 360000,
+      "input_sha256": "b3eb10f6759e9506ebedc5a13c69d3bb39b52b4f5053956e238f16b4235e1982",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-11214614128531016516",
+      "prompt_id": "1826",
+      "source_sha256": "67d82126a0d867a182694d9cd5cff797d0e51dd0f357c8abceee12a7f9206c86",
+      "frames_48k": 299520,
+      "input_sha256": "0a063491416a781c0c79782c50de729af1475d7bac4b3339ee52d8e263afd8e2",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-11365837140328607085",
+      "prompt_id": "1726",
+      "source_sha256": "d99c597d7331d1bdefcd2e9bbb5485eab82ffaebb1d699a3c850acdf300e94f2",
+      "frames_48k": 495360,
+      "input_sha256": "6b678bf402ff1ca207e6558d08e96f6cd05f424cbe855f71bd17786e022efe40",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-1145510056922159946",
+      "prompt_id": "1802",
+      "source_sha256": "85a9456e38a52d626d3b9f3e036d72291476eb80f5a854606fcc80398356c0c4",
+      "frames_48k": 299520,
+      "input_sha256": "8eb72b8d8e16f7b944c128b31cef2aa9076e23ad60cea58afcf719c33b81771d",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-11699088025992678877",
+      "prompt_id": "1868",
+      "source_sha256": "55e0671639efc8be2172ea043be28edc6aaae386148888e1f8d2f41fed59f7ab",
+      "frames_48k": 529920,
+      "input_sha256": "201d7be19a848de9d027f0ce2d9fd1623ba57c30b63682929b4993f2f82be804",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-11713567599881744425",
+      "prompt_id": "2004",
+      "source_sha256": "d27ef6583fb43f531d05221af62f1fa90eeb5adc0b0adc8bc64573c063600fd8",
+      "frames_48k": 642240,
+      "input_sha256": "f93981cd3e9bd0d15921b1824f3ba3250ecfce150804f914f4ca941e8a7f8913",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-11917843737323052765",
+      "prompt_id": "1950",
+      "source_sha256": "454d94c4db6f4035d5e78796857c45d5feb27a3a2d96c9c8379a2f6074229220",
+      "frames_48k": 898560,
+      "input_sha256": "11d500131d5eca4d5a63a9792da648423ddd2648f521fbe46e300c3ba9bcc225",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-12070376215447609530",
+      "prompt_id": "1934",
+      "source_sha256": "f556f848d99b6627b39c1b7e22b4c8c1246739102af4d2887d17f7e1e5ebdb9f",
+      "frames_48k": 336960,
+      "input_sha256": "6e36c71a327644c3a1434ee11e1f76c45750069dce51e9a9b892c48665abc201",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-12190602084850197116",
+      "prompt_id": "1866",
+      "source_sha256": "96f4b0df4f3039b788f018ebb2b94a236618f94fe5bf9bb566e5d832d756f321",
+      "frames_48k": 501120,
+      "input_sha256": "506dfe2b7bdb6b88e13e626947016582dd048ab623ba04a6803863b64a3cb628",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-12410984775737620233",
+      "prompt_id": "1945",
+      "source_sha256": "8fd5f7d6017e552ff6d46608a4f4cac3d87472cd19d1c8f158e6aca58aca0652",
+      "frames_48k": 377280,
+      "input_sha256": "aa9848f4f64900bd7e9891f0593296b2b4eba4e1fdc1283754b0b7f0bda40727",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-12614780483084866619",
+      "prompt_id": "1705",
+      "source_sha256": "2564b29bf914b1784cbe839454f170d53331cae977aeea47c81911b3391cf454",
+      "frames_48k": 397440,
+      "input_sha256": "3c133d969add94fd5a76157d47415bc8666870f1e4bbe8e2832806bdf5ff15d0",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-12707604594220328980",
+      "prompt_id": "1822",
+      "source_sha256": "5409e6a7ad5ee206eb2b832b3a57bd20f1c9f17dad84628d9abb7c4271ac4922",
+      "frames_48k": 685440,
+      "input_sha256": "0c1c7c7a75218305ddeca50961bad3c42284aa302ccb3bcf801bdc39e282039e",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-12876261357455343994",
+      "prompt_id": "1773",
+      "source_sha256": "93ad4aa247cc205cb2a79e0fb3d55e15b1726fa0fcf2706ef29f448098125a2a",
+      "frames_48k": 676800,
+      "input_sha256": "e275673be7acabf6324af8341e7ec400b23a7927f76bae4054c8cad28b358163",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-13097764726029231357",
+      "prompt_id": "1809",
+      "source_sha256": "5528c6351d890420a980a3b8baf521951672d94253e2917a2a13754d791765c9",
+      "frames_48k": 711360,
+      "input_sha256": "e42e628a9c4f9a27a469b6550bf7efe7a0b83fa0526de84cd82046a6b39e57ed",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-13290744707214792063",
+      "prompt_id": "1686",
+      "source_sha256": "9a60e8c977557f8ae7b826b6f5608f2e6846a0599894e4aa5440f37ff35a3e75",
+      "frames_48k": 357120,
+      "input_sha256": "2863d82b2c2eb8e7e388652c3be1d595aa739efc49e64095b131796c0d3388da",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-13392092928518486025",
+      "prompt_id": "1688",
+      "source_sha256": "7ff9749baa144b3b61679e0b9987e3aec269082b761b76ddfaef06e62269ff50",
+      "frames_48k": 630720,
+      "input_sha256": "3f917e0648b9d4396b49078fcc8f4c7719d276ddbebb6ddc07e860e6b2fe9774",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-13393748265908682465",
+      "prompt_id": "1924",
+      "source_sha256": "9b0230360af3f781a86fa5919afbebf7fd802146c642583b0c2b1e8368b99c02",
+      "frames_48k": 858240,
+      "input_sha256": "9b7e278e0a49055acfacf082774cd50cadf5f483b9dba8fe0109c28ad3ac33ef",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-13635915996007520516",
+      "prompt_id": "1896",
+      "source_sha256": "65f52b5e9cb2d0a613d625df3ee591cdba5c0905293b52d8d5a15318d828a92f",
+      "frames_48k": 593280,
+      "input_sha256": "9c89bd2b11c3301020efa0d57d5b081bcd73b978290e4401803f96c6b634d533",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-13666389525230731587",
+      "prompt_id": "1886",
+      "source_sha256": "794ae92fb68caef7081f20f26b3b2fad25e94f8bf908b9e4e94267931e0c5db4",
+      "frames_48k": 334080,
+      "input_sha256": "83ad8e3c4d034683cb69abe6712df3a9d239b39f6b0137ba78363f01395c6f84",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-13787020223063415402",
+      "prompt_id": "1998",
+      "source_sha256": "49bdb583a260074cedd486cb2da1c4753457c798db8c3411075f7080285cdf63",
+      "frames_48k": 360000,
+      "input_sha256": "e5f67c88dd4b9969ae4efe83ae17b43320b43f991748bb2c01bb5113bc928a24",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-13849372421802748323",
+      "prompt_id": "1888",
+      "source_sha256": "85d3f88cf5854d4104a9156bcfb7fd18b1a68d8101ab407761dee06ed7dae2db",
+      "frames_48k": 610560,
+      "input_sha256": "a9403c42254c9aec24b5f5d4e3b251ed4291a522822b749b348949fbf24d5516",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-14032404687362639915",
+      "prompt_id": "1987",
+      "source_sha256": "4520ca78f6024591997a8bc62db6a12f027d2dfc4cd93de8d5b8b58701d13562",
+      "frames_48k": 302400,
+      "input_sha256": "927dd70abc750cfe2b1cba3406414dd835094921f5657d6bd8de9dd904aa68b1",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-14243216113824727711",
+      "prompt_id": "1685",
+      "source_sha256": "0e1fd4a606791ef5f894a07a160fac840b85416280636722f9dbb7f010dfab5c",
+      "frames_48k": 656640,
+      "input_sha256": "0a1aa4b589d39a37e11915b42035c11c4dfb60302407409945819e9c07d17771",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-14287149484040135818",
+      "prompt_id": "1861",
+      "source_sha256": "d5b093dfcb3447cef5af627106eba0b12689c2336e0de4c45e18e0be3c161eec",
+      "frames_48k": 469440,
+      "input_sha256": "e91984f88217a19864196ae8a973086a484dc763ea4b73184a98e6557841263d",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-1470880178761433666",
+      "prompt_id": "1660",
+      "source_sha256": "ae40a4b26b80ff1478e1307960c36bb6ab51e6fb332789479bccb9837c0ce0b3",
+      "frames_48k": 483840,
+      "input_sha256": "111b6d4886c15bdfb4522abb83030a6c5a8741914df790d8b2f3bf11f9f3f0ee",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-15143823124028462618",
+      "prompt_id": "1786",
+      "source_sha256": "3f4c36822ef2fa375199712725b155f1af7e187b0414aa87df06266d635bfd03",
+      "frames_48k": 682560,
+      "input_sha256": "574417f4471cf55bc2f96964df82b401688494c0973c47e533c1d1123bf6b8d7",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-15449378046859525874",
+      "prompt_id": "1719",
+      "source_sha256": "663f345b2e5838339562262915124d4b264892b0151583c93d352c361859e002",
+      "frames_48k": 705600,
+      "input_sha256": "4c2be06067217d7c87dfaee95e45a55e569e57e3bff53a815480a6b619c267bc",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-15546762121842646203",
+      "prompt_id": "1736",
+      "source_sha256": "97ebc7a7778359a94aadead498947ffa4aed9e7872a6597a4eedf548c4eb9b45",
+      "frames_48k": 368640,
+      "input_sha256": "32381f2e9223bec6f9217f2ae65ed87fb355e06310503b9395c54afaa5fac593",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-15691213957514521016",
+      "prompt_id": "1843",
+      "source_sha256": "9d053951fdb506f7ff458f3e624428d5a1342d1e60cde05715d7994c696733ae",
+      "frames_48k": 452160,
+      "input_sha256": "8ab3d6a3cbb7987b42722db8acf48af13802967d61294a637e7794d2b2cfa62b",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-15762466743782176842",
+      "prompt_id": "1694",
+      "source_sha256": "3365950b5d8155945586066fc4647933694608d0bd91f5a8e672c620da92d28c",
+      "frames_48k": 538560,
+      "input_sha256": "d196b8712908bfca16f6593d1d67a6f79114323da5744de5296e5ca087e0c147",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-15798427843044240865",
+      "prompt_id": "1978",
+      "source_sha256": "284eb24987c60185553214cae3c94d59b69b199263ba1b904ac62a84955fd939",
+      "frames_48k": 308160,
+      "input_sha256": "8aa5dca7b74b746236de13103b41bb983793cfda030b1218110240ec1283408f",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-16007220157874828076",
+      "prompt_id": "1837",
+      "source_sha256": "ec3fe7a29d9d3478a9851627a7efdb206a166679fb5830aeb867f39da360ba74",
+      "frames_48k": 383040,
+      "input_sha256": "82e1e5899ee1a7ad96c17ec25464bddea5588a5aa77dc52badaa4f98be859eb2",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-16222779178992028959",
+      "prompt_id": "1702",
+      "source_sha256": "bf563142423fb49ccc9c8bbc1f78aa0ee5590df1ae56731cf7d465bd67aca225",
+      "frames_48k": 512640,
+      "input_sha256": "99f9d0aadbc3e0ec7e3f78bbfa920b7478bb852b5d42293c22f0fd8a6eaa8096",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-16264789640723527843",
+      "prompt_id": "1880",
+      "source_sha256": "5caa5e28b9c3fc881ddca96f34602bc12c9a98d8d7d990f903477bf16a46fcf8",
+      "frames_48k": 374400,
+      "input_sha256": "4bd5ffc3760cd5b2ded404626a092d50574acbe0020c688ab9e43523e265ad13",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-16287230246537574520",
+      "prompt_id": "2009",
+      "source_sha256": "cf2c60a6c92920f28c56fac3da017731e3a7016ec65131c524b79e2445f5e680",
+      "frames_48k": 745920,
+      "input_sha256": "33930ef32e5580eea123d6cef2d604399df4e3a78fff2321d4aed7e3a6cda197",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-16401429975248293531",
+      "prompt_id": "1756",
+      "source_sha256": "6473448805e93aac2c1cceed0ec56dacb3ce22d6465738fb40df568863234c71",
+      "frames_48k": 573120,
+      "input_sha256": "86f4920d8cef45d2db265c16309d03c1ad7d8655749e5713b33d18056ff00a69",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-16452172614869939242",
+      "prompt_id": "1840",
+      "source_sha256": "6152bcdd70c15aaf9a91bf013088eda100a34f764eeef58a8b2d09ae02f5974c",
+      "frames_48k": 417600,
+      "input_sha256": "78c67b9abe2769ce891c97210b612b09e473208b2f5eb16f22e93a7518706c2a",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-16496033493948795375",
+      "prompt_id": "1874",
+      "source_sha256": "9270b14a4b632db1136eddd4fde9f65fc674d5445144503ca8fcbe8570918694",
+      "frames_48k": 838080,
+      "input_sha256": "31a8c0ed5abfcd66ff9cfdfbb9bcfc09d03b2acf5f1840b69384a4b2412a4d29",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-16679860423191430920",
+      "prompt_id": "1856",
+      "source_sha256": "f817a0b48f0e22172b02d20e38b9da4b4e0b333d4ca6ce47e1c17386c174f5f8",
+      "frames_48k": 636480,
+      "input_sha256": "3604bec250396263cec72b4e2d5469a4cac417f2666cd454dbbd8ed6077665ce",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-16715171922347595609",
+      "prompt_id": "1782",
+      "source_sha256": "692dd0c55327e3ce14d9b688e1fd188a1d5b363b8a250452823501c0906e1b80",
+      "frames_48k": 394560,
+      "input_sha256": "2794e1287a682050f5e1a67509b7a4437edc0c6235c7c214f56df00a09c20651",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-16897092436514660800",
+      "prompt_id": "1855",
+      "source_sha256": "4198622ced66be966bf5bd4c8fdec3a4f2170ba3be3904efde9dbef4546e1740",
+      "frames_48k": 561600,
+      "input_sha256": "c2dad40cce9243428bc597eafd843e8887a95b3e83611eace4bf260e2c34fec8",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-17013969897409722474",
+      "prompt_id": "1960",
+      "source_sha256": "1f621ce7d2604960e2fe5551dd46009c68ed21f8e3bca1a612b6209f91434151",
+      "frames_48k": 731520,
+      "input_sha256": "8dfc08c889408955a195fd1477a323eb28fca6006f77288e83c52c66ca8b4a74",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-17053939382159137981",
+      "prompt_id": "1895",
+      "source_sha256": "44ab3800239005cefd7a80769fee771ab34fbb4b99bceb6973feb79f455156e8",
+      "frames_48k": 414720,
+      "input_sha256": "6fee5ed8ed512421561267db140be55c603792fd9887f67920928dd38ca185c8",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-17137898665475018146",
+      "prompt_id": "1865",
+      "source_sha256": "7b1a66046d656e5bcd05fafd76501f011654d33aa89b6cc728ad181f91be7874",
+      "frames_48k": 613440,
+      "input_sha256": "d951c39988f110536f37ebf31e262dacdfccda7a021f27faff3f5baf56e4572c",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-17148394671535917903",
+      "prompt_id": "1764",
+      "source_sha256": "465070a7bc7b02a3ac64e56e9db2fe94fb31da9b53a92e168f83716b3d0b0f62",
+      "frames_48k": 440640,
+      "input_sha256": "3ad6dbc3cad1acff75324de214ea9fa077fc565ecf398f519bd64fab30e6aeb4",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-17335963665982792894",
+      "prompt_id": "1770",
+      "source_sha256": "f21bb4ae0255472b2978bce49c475c6db4c22f2586969636d46782f389a18de2",
+      "frames_48k": 244800,
+      "input_sha256": "852092cd0f43c4fe3d217b71878ed041aef346bbf81d31d60a9a9fcb68138527",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-17522767105060359957",
+      "prompt_id": "1676",
+      "source_sha256": "0a3a0a3cead5a7587c55d91f1bc99ace188e4d687d6689bce7f6b57021e13d69",
+      "frames_48k": 423360,
+      "input_sha256": "8aac7b2925688e32b7ce5728a86d2bb6186370f0a482078738a2ef082ffd0283",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-1781428051871768769",
+      "prompt_id": "1927",
+      "source_sha256": "6ff8bd9c02d000578ccbe11dd4928232a80d244707535f566e0699ee04f93b4c",
+      "frames_48k": 639360,
+      "input_sha256": "37b27c7f2d8c4bed55cc2e90c2acc3f4a17008c27143b5582f7d99170c88b4b3",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-17840339764290922693",
+      "prompt_id": "1956",
+      "source_sha256": "b207112da84a837d30c0f4cd386eca8aa5ee7466f24615eac17928561ebb181a",
+      "frames_48k": 400320,
+      "input_sha256": "b84275d30b69200d24c36974472ce5e2357d83c262c252ed6acfc0d774a7c2f7",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-17861969616724772392",
+      "prompt_id": "1944",
+      "source_sha256": "3bd134c715e6d5adef55700b0304eb3cda3c4b9722fbaae5392bbf8022e417c5",
+      "frames_48k": 408960,
+      "input_sha256": "61ed8b367359d260198b910c7ec4ab0f2d3fced39a8b4d87079c4be643919838",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-18171596433788306752",
+      "prompt_id": "1696",
+      "source_sha256": "d3d36a4af60db91c2633707b8f9787070f0d9c9a34dce2c454f7aefa5c9fea1b",
+      "frames_48k": 593280,
+      "input_sha256": "806f4364607f21be2a3e5caebde0759ef4c231d523fd8eff784d3c622836af51",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-18208922900521251801",
+      "prompt_id": "1824",
+      "source_sha256": "92b5955a89f7de3df89ad55a543e6d6e35f44944c00ef95238918df2df7dd261",
+      "frames_48k": 835200,
+      "input_sha256": "a059cd9e1b1de8faa1ae7db04262614a1b660650946e5fb8cf566e5516e9eca0",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-1890875410639344597",
+      "prompt_id": "1783",
+      "source_sha256": "09ebaf479ae0d7bd91d59fe175c9f99cf5db81475d60359d18f6bac1af33e2dd",
+      "frames_48k": 636480,
+      "input_sha256": "a775ea785b37bf78744b0936226278e04157434e471d2a0c8aacd85f2266dc77",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-2023032122125095686",
+      "prompt_id": "1869",
+      "source_sha256": "fa6647b43dd380878620f7b678fa3927fc38d96f93ca89b7f3778b6ebd5e711d",
+      "frames_48k": 627840,
+      "input_sha256": "9626a1731ae93e8b2fd3e7f9e1f536ac379801d1e34aa52acb0f5bcaec87718a",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-2029745502674348659",
+      "prompt_id": "2007",
+      "source_sha256": "3ba5bc381f9d60e1cd518cb0e9ff266c303df4a805fc6021ca2a60da602109a9",
+      "frames_48k": 455040,
+      "input_sha256": "8c44cac03ff79a79685d891b40fdba8526d2576b77d5670f3a60279607a5818c",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-2031849022092401436",
+      "prompt_id": "1669",
+      "source_sha256": "852bc78cadee43ad125ad72fc476740b3ae03318eb92c28d8094a4b6ceac86f8",
+      "frames_48k": 455040,
+      "input_sha256": "734ec32d386ce995f9d6dce2b8840e49a3be9c25276e99f20d42590316a652d7",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-2116655419771616674",
+      "prompt_id": "1752",
+      "source_sha256": "1d1b12a016d6df1d47528859bf9611dee640a0fdbe07463302782ce57732be5e",
+      "frames_48k": 578880,
+      "input_sha256": "7382f6379b9a1810bfee3405f6cca32ec37835d4a7ccb8ac9bc93816fc2d1258",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-2405016639484232018",
+      "prompt_id": "1742",
+      "source_sha256": "96ba1f1c7e8e701c04a990b21949c773926c6097a37830d595a84fddcbdf1416",
+      "frames_48k": 420480,
+      "input_sha256": "6dafa240c197190e4ce0676553b21e85f8905dafc1c15c2d196408e386d43360",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-2405428191332178470",
+      "prompt_id": "1907",
+      "source_sha256": "41eb7c7cbc491b4de2a723d4b2c857117c83b88aea47c24cf356e511079297cf",
+      "frames_48k": 423360,
+      "input_sha256": "52d8bdd1093ebc51853acc27500b95d40e19bb59b1671f3ca5ffa8c8dd44a687",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-2464801915847080172",
+      "prompt_id": "1794",
+      "source_sha256": "dfb6ea81a3c10dccf03e841dbcdeb835ae617e43952d09603f1158e52f634722",
+      "frames_48k": 426240,
+      "input_sha256": "7a952d9f142ece2252a385382347fb6cb446540454aba7abbd391e63318c7931",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-2576816748165939844",
+      "prompt_id": "1973",
+      "source_sha256": "585c38b145de12d4c69aab445177efbcf190e7d9f38539b15650005a003312b1",
+      "frames_48k": 872640,
+      "input_sha256": "40b3028bb6394032c06ffa7e2f8301de0c2c111a00e6151d0fcb1a5860333ba3",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-272063786093553217",
+      "prompt_id": "1707",
+      "source_sha256": "f148a296a2978b1c6c15f2a3d5ecaabb4e8db33760a7647afc7bdd659f5b6b99",
+      "frames_48k": 495360,
+      "input_sha256": "0df6ba10a1987b886d668e5169c6aa86cd39e1931aab175f83c9c69ec29848b4",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-2757121483729512291",
+      "prompt_id": "1777",
+      "source_sha256": "f798e7146fcb7769c1ca5ac8358afca6cccbd6c50aafa888315ea597d6fab9e8",
+      "frames_48k": 555840,
+      "input_sha256": "4152597eb5ce22d8307a75e8bc43b22369dd894db450fdb95464568fc05da4d4",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-2997502351447499711",
+      "prompt_id": "1767",
+      "source_sha256": "c3f29296afe24f2da2aa971f68ad26c2aa56ecd00a604bd2c52098b1ee8ac71e",
+      "frames_48k": 434880,
+      "input_sha256": "b63de60e91eb574c2048233d0f43161e46f1c4d5074722b378af5b4e1cc03d25",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-3387575827244112035",
+      "prompt_id": "1663",
+      "source_sha256": "7af228fa5a8e0e7f9e4a55b412da1b44dfefb60600e5b67d23fb838327356878",
+      "frames_48k": 734400,
+      "input_sha256": "5e18b1c3d8983a68cd4cc23741d0d2228c61b6793e2fbf880e6a953cc2b9fcd7",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-338978146855526850",
+      "prompt_id": "1884",
+      "source_sha256": "f84c0a008173732d7fac29b6a63d656bdb4206a8e63006e258ee043a3ba0bfab",
+      "frames_48k": 486720,
+      "input_sha256": "2292643f91b29d068a921ad856b32f5ce21ca4c4effd696ea690d5f521109bf0",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-3402482871578578669",
+      "prompt_id": "1904",
+      "source_sha256": "6ade3bb332dbe7f828d0fb7457eb215a84e80c55689ba3c8dee770f1aead615e",
+      "frames_48k": 345600,
+      "input_sha256": "76c641013e4729aa80516e28ff5d61374bdf9e82b217e9861f0ee9ecd989c78c",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-3595782619857698818",
+      "prompt_id": "1810",
+      "source_sha256": "b6ab087625654021ef8438893241f11edac6c4d2e6f5dba6be9aea19f1daf376",
+      "frames_48k": 509760,
+      "input_sha256": "bcd00551e433eb74e61b78799ae837f03f6802811bae24a6c31e93749d1b72d1",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-3735459979439440807",
+      "prompt_id": "1766",
+      "source_sha256": "f01860fb7cdc8008fb7e0dc39b51c836d341b929f3f8600bbbe543294c007a80",
+      "frames_48k": 403200,
+      "input_sha256": "c28d2f2dd48d650fff93d679648b90759223ccf8214a6785daf5585278bf8953",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-3800115271792535489",
+      "prompt_id": "1789",
+      "source_sha256": "2f053dc73aa6c1fccda975e7df0a9a251f1111ecbe8e16befe0a6b2733e8bbdf",
+      "frames_48k": 711360,
+      "input_sha256": "18a6a32ecc9a59f1dd05d86f18c87b82a72b8d912761395bc87be2c351770709",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-3861161213073327369",
+      "prompt_id": "1889",
+      "source_sha256": "ca8d3453e03c0724d3bf003b0f36c09f325ca1852f27e04328f7cf7f37e0ce27",
+      "frames_48k": 244800,
+      "input_sha256": "7ca91f6fe20b670ac773871b94b68cc47f6c0f75bb78e590d2d27d9b4ff57775",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-418429278387953767",
+      "prompt_id": "1935",
+      "source_sha256": "c7302ec909c264dd421bda7caa1e1520a11db2f29282f581dd0a9b54985824ee",
+      "frames_48k": 432000,
+      "input_sha256": "09d140fe4d6add75c16c9bd7f2dd3fdc4adcef011968dc42525697430c96da7a",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-4709779550845832405",
+      "prompt_id": "1988",
+      "source_sha256": "f7dc187a4c914f9bde5f440b36280c56b2e5c7e43c56b42c81a1775132272137",
+      "frames_48k": 452160,
+      "input_sha256": "c31d7138734ee74694ce1f391bb997ed04e4d8bedcf59c33e04cd41d04aef13c",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-481387196244448395",
+      "prompt_id": "1758",
+      "source_sha256": "c9a3572335608d5fa58bab3f03c7c48cb5004602bfdd13e68ddd278690bfe5ab",
+      "frames_48k": 665280,
+      "input_sha256": "449c4745c5e2d4d1ca466c261dd2b51f93072f6016c3281aa887daa0508bbb3c",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-5391365845422079970",
+      "prompt_id": "1838",
+      "source_sha256": "3c51f8c047b95cfdb8e46f29e0fc31a05aed00141c5157cd68c48a1dc7cbb177",
+      "frames_48k": 440640,
+      "input_sha256": "6c0af63f7412ec35190a70373454d2992a3124bdc3bb5d746d0ee8f77b9c89ec",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-5602369636976494184",
+      "prompt_id": "1915",
+      "source_sha256": "561dcf988e51d1e0ac61cb210a65b252a09d5d2a86a6c35b576c210291ccf941",
+      "frames_48k": 524160,
+      "input_sha256": "8680ef5c24b805695db9b4529faea8c7ace95733a5e2282b8cd63929fbb03bb5",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-5683953589103855902",
+      "prompt_id": "1759",
+      "source_sha256": "33f519eb65655a9a31a9df2fe722dbbc153e9c25964e1bcab6f4dcbca7764ac9",
+      "frames_48k": 936000,
+      "input_sha256": "6a897b2d38e6a6a67591cedb964a09ee452656ab554231e433250b37304aff60",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-5805348827229439968",
+      "prompt_id": "1901",
+      "source_sha256": "b5f7e6066ccf805f85fee8bbacac25e04adf29990f9668a0545509da9a792375",
+      "frames_48k": 573120,
+      "input_sha256": "f46bac820809324d8643ff83bcd052ca11e56d26a2af796daa750d3204e837df",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-5815907107876770023",
+      "prompt_id": "1664",
+      "source_sha256": "b26582dbb79cf581164474013f2b8c45c549b89cd8fa29d5c33908846c597042",
+      "frames_48k": 368640,
+      "input_sha256": "3564c153b9b6df5eb1778ae746b525ebefb2dcc2cf67b2cb3d6e26cf0e33ef55",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-5836188849758163947",
+      "prompt_id": "1818",
+      "source_sha256": "b0381bec7a679a94693fe5f3fde4ad02d3a713702d25984b76ff507cb7182bb7",
+      "frames_48k": 293760,
+      "input_sha256": "bc8ee53e83c3804671ad6c2178b88ec58a72ef271d47718b646fb8b55b6b82e1",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-5907942904964415406",
+      "prompt_id": "1905",
+      "source_sha256": "64bf37e25d074918260ab967f10e7e1df372094149bb4071dc6fc3d40163ba55",
+      "frames_48k": 515520,
+      "input_sha256": "48babb6c830113f4ada3f8ca1499d6e0111c2b24037239450f72aa43c3275223",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-6051850686624907260",
+      "prompt_id": "1847",
+      "source_sha256": "d90913cc43ce74a0932d4361c3b5abac9fc8dd019fd3f5844c6801dda9f99cac",
+      "frames_48k": 426240,
+      "input_sha256": "f8ae1807cee9712f3f36f0eeaaad8771a8ed40276adaf7e800af0ca6b2b458c2",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-6074084435904283336",
+      "prompt_id": "1807",
+      "source_sha256": "13a1bd78975c5428669be451c5335db68c34e2aed01768d2f3574933ad42ecb6",
+      "frames_48k": 616320,
+      "input_sha256": "5280ef8c099551693d0e8d4209a6f46f965849c974d40b5f21c129e44151c60e",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-6223514074268848933",
+      "prompt_id": "1977",
+      "source_sha256": "ba0f79ab30db97d79690e2f1ad56984361da5578c0772eb16ea8050dc90a4240",
+      "frames_48k": 362880,
+      "input_sha256": "dbefc3514d27dc24a07fe39856ed956e502c42cc8f60138e6c06e9a2f21993df",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-6234474711598659866",
+      "prompt_id": "1881",
+      "source_sha256": "4ac776816c088ee8d9be87e0c350243efcfa352b0417615244c92c334ad55729",
+      "frames_48k": 518400,
+      "input_sha256": "3bed39c8c09ef623f641b76f283ef7a47af2a97243b30d7bb4d965cb2e095861",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-6287446339880986556",
+      "prompt_id": "1793",
+      "source_sha256": "b3b05346c17dac38bcc550c2f5a71fb042b44ee2a34b69f14170e2405db77e16",
+      "frames_48k": 504000,
+      "input_sha256": "44b6b7e53d48d2a414958b086b3f324ea0452a5873f0de838ff60e33c354b7cd",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-6354161609746876966",
+      "prompt_id": "1928",
+      "source_sha256": "179d3dd77ec1dee49a7801d98bfef3a13109cc4471653418852c9b6cd0960094",
+      "frames_48k": 380160,
+      "input_sha256": "89aa0ff1c8a8df1c2d730eadfaae9215d36dd1a2d3476c75b09041cebf572338",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-6719798973506315590",
+      "prompt_id": "1976",
+      "source_sha256": "0b026ca63b9d9f7d18cea44c60f47ed1e8cba8424af194af5d2f87062480021e",
+      "frames_48k": 944640,
+      "input_sha256": "ef1728d68511f03664d2bb28ac7d22ccab5fafe6cb2edac09002e09408f4e6a2",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-7102360851955191370",
+      "prompt_id": "1968",
+      "source_sha256": "f681f68a29e3f991408ae1742d84c2ad19a45a5a44a154cd5496b2884223118e",
+      "frames_48k": 596160,
+      "input_sha256": "6fb495dcacdd67d7be8b8ad52bb780b79479292405ed3c53efca1dcf8471db3e",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-7115986691260258388",
+      "prompt_id": "1985",
+      "source_sha256": "e8a20ba62c56ffd7a7833819e7744ba9fffcac5abba5b0917a705cea1d03bbfa",
+      "frames_48k": 777600,
+      "input_sha256": "d7eb5079a4715af3dbeab30f33a861d33c0d71b62b22c6be63af24c657ffdae6",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-7130524136825523422",
+      "prompt_id": "1931",
+      "source_sha256": "57f29b1c20f10ba948611c5264502215b1955f0104ff4179d94c8071e8c069e4",
+      "frames_48k": 584640,
+      "input_sha256": "dbee6888129833196c2fcba680a84141939b61470cbf49daba9bdf49f638eacf",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-7247613609749283903",
+      "prompt_id": "1738",
+      "source_sha256": "e64ac0fc7bf9e8841f6391310318ec47f5153b4687ff90c2ce40e8d2b33548b7",
+      "frames_48k": 587520,
+      "input_sha256": "1a6afd77a8cf71579d8c316d38fd57f0ae78f3be5634c78334cb243a1c282b2d",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-7295745121217544723",
+      "prompt_id": "1836",
+      "source_sha256": "a402ec08ae5867de9b3fa6c7a0fb08a69a674bd857f34232ac49ce15bb1ef833",
+      "frames_48k": 504000,
+      "input_sha256": "6f13e9a01e8f3eacb8bd7cfff9e202a133162e0fdb57ab70043affb139da7341",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-7451711116047055775",
+      "prompt_id": "1749",
+      "source_sha256": "a258838879d28b1930838f30caafcb746be0d83716d14cc82dda6bda5392c778",
+      "frames_48k": 529920,
+      "input_sha256": "af2b214227ce70ecf288cd22cbbd8101254367575bd2b95979f7c442b18d3b83",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-7501944699535355661",
+      "prompt_id": "1718",
+      "source_sha256": "8d90ebfe03d82ce86d58213d8fece56487e38e58048f774a2b1ad4bd5d2a6630",
+      "frames_48k": 653760,
+      "input_sha256": "2f03c96e1a10a7733e69317f03564c6137904acf11b9e635c56e770eb714a15a",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-7751471068221484869",
+      "prompt_id": "1827",
+      "source_sha256": "310d50787ddfad3bb65974cbef7a8b74abcb9be3b27bb21f491ca59dc6d6e49c",
+      "frames_48k": 383040,
+      "input_sha256": "efe3f22b375bbf3eae9760a7e88c3d5e8272970822d7f69369cd58ad4095748d",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-7770259304327562971",
+      "prompt_id": "1734",
+      "source_sha256": "ee2e94aee855aa186e2b83118753970512be7e35e5400389f6ca0e474fcb856a",
+      "frames_48k": 311040,
+      "input_sha256": "d234c10ec77e4b189e470ce444be81689d29aa538a229d50585dd861c88ee4ff",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-8089719340797442793",
+      "prompt_id": "1857",
+      "source_sha256": "6956a9dcbc906bb98e00a998821af5f40c3e70843fbdce8feaaca9acd19a75d1",
+      "frames_48k": 457920,
+      "input_sha256": "49f60535c0028852d6a6f10a7fb6cc0b8f08090bea79b32073b4a7cfd181bd32",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-8116269723867383052",
+      "prompt_id": "1885",
+      "source_sha256": "5110342bf96c022e36be3149277cbe9a27c9666cd4d64aeaadeef553e12032e7",
+      "frames_48k": 414720,
+      "input_sha256": "079c5ff14c30f987fcdce28b138e4da64088c694b0c3f39c509682feeb0a33e5",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-8173528908427221264",
+      "prompt_id": "1900",
+      "source_sha256": "6fe3419cc36786a931709b0d9b2b8bdc351127e25b81c85207a97f4c40777bff",
+      "frames_48k": 457920,
+      "input_sha256": "d392ac1e8d7a164b0a5cf16da31a9e935a2e2c803442b399d4df6f7555a61cdb",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-8422272531295070304",
+      "prompt_id": "1970",
+      "source_sha256": "7033380d0bc014bcc70ae381a62b0d6e1660b8b668db4fe68e4eb167e5846adc",
+      "frames_48k": 855360,
+      "input_sha256": "d9267508d69965ed5fe641b16371c797dcccbe4ff577dc00a9a80ab459f45ade",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-8642264550339791512",
+      "prompt_id": "1761",
+      "source_sha256": "4abcbb76b3c5f6537e738b0b163d1397185383d524bd1453665de1c5f7aabdbe",
+      "frames_48k": 400320,
+      "input_sha256": "e7d5e9c58ababaa196fb1f73b79bfc041a9b9cc3455b06ab33c3c386f0b36ec9",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-8810590042004462647",
+      "prompt_id": "1768",
+      "source_sha256": "71f9d7a3ef9be4d74938df9adb088188a5190368f3feb47006ae7598ee6aac2b",
+      "frames_48k": 385920,
+      "input_sha256": "39d3c601f2a07b9003bcd91050acdac21d760c807a201ea0b579f44c38883d8b",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-8860425858130640104",
+      "prompt_id": "1962",
+      "source_sha256": "907a8062bb7155472aaca51b9a757007ed766355d9eec82578ee50e41f731a57",
+      "frames_48k": 472320,
+      "input_sha256": "5f4446afda50dcc0ca76cabb820b6c661fb2b9b5301467ce22bdf7595821597a",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-9075720203082043820",
+      "prompt_id": "1684",
+      "source_sha256": "62cde9bef74c6485c36df9b6e2d4647e4bb9897b5fceaff429fb48e7278293ff",
+      "frames_48k": 440640,
+      "input_sha256": "73899fa478dc95b265aa5d095b9a490ce309fd22df7ae6cbef98ff385d936925",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-9078274551335360307",
+      "prompt_id": "1848",
+      "source_sha256": "7741bfbffeead1a9123aef4ed355a0ba8479df78773b0821befe58591beda629",
+      "frames_48k": 662400,
+      "input_sha256": "bb8db354e1a5915c52996697e387949cf907789883eacdc2a634333486caf594",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-9101752857925631991",
+      "prompt_id": "1906",
+      "source_sha256": "a4c723fb66d33fb5c4735bfa6376da92ce93352f0be11a744ae3fe6304d94fb2",
+      "frames_48k": 360000,
+      "input_sha256": "a0eba211b92562b22abc50320537f2bb4e27db1d85fadee0a42795b1090dd6dc",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-9130215368570681623",
+      "prompt_id": "1916",
+      "source_sha256": "ce4d1ce847c7f849fe37b807e805457f9dc9e333ec69ee2688007c773dbcd892",
+      "frames_48k": 668160,
+      "input_sha256": "35f0c15f073a08aff030068fade6f1e4996cd0f7406747dfb96e54f36ac4f791",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-928333334265763982",
+      "prompt_id": "1722",
+      "source_sha256": "0c371a7b0ba0a2ac8922e3a783219b586d2bcad93178ac40fc8a7f6c1b5074f2",
+      "frames_48k": 544320,
+      "input_sha256": "56074716c4e255cf801b35e70fd045b09a92f99c319eac8fc93f9918af0a2cd3",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-9483525393465502400",
+      "prompt_id": "2000",
+      "source_sha256": "367b9d1ca5ed6ddf6bc4e6b2e79767e34537623cfcb775dd700090804a7b5734",
+      "frames_48k": 512640,
+      "input_sha256": "ad57ddc9ba85aae44ae975a6bf06c47cd9572f40caf093d4d02410a50bb654e4",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-9514808026494501645",
+      "prompt_id": "1948",
+      "source_sha256": "7ad96ad53c5519c7355ec9c7b7a7bc18efb645c82bbc3eabcf128b53cfdd6b6a",
+      "frames_48k": 743040,
+      "input_sha256": "8caa4d82a7872bfde91d3235d578deb54adf115cdd1926e573c824a1dfb64d85",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-9628766277212207095",
+      "prompt_id": "1788",
+      "source_sha256": "58eab57424754afdab5b74ca1373589b839e5169660ce3c59dc65b2eb0c523f1",
+      "frames_48k": 904320,
+      "input_sha256": "c60b6c0885160cc31307624b005371a616a15ae4f8b3fb1ba9c7c641e477a1e9",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-9720063213272814601",
+      "prompt_id": "1892",
+      "source_sha256": "ac54f6db3c360a45fc49312bf5605710f488efce4e7a50f43636c9f4126ed8f9",
+      "frames_48k": 645120,
+      "input_sha256": "931bc8b383c8d236d7d258c0ab361c1b9ee18932c1f96fd9f141590263d52aea",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-9756845744025034161",
+      "prompt_id": "1712",
+      "source_sha256": "3fd9850fe7442db94d50f68cbd4dd2ac11f620c51be81a1bc5ac2473a0339e3e",
+      "frames_48k": 737280,
+      "input_sha256": "989cae80ec3b7ee5297d80a888d331652778fbeb8232c8001053f2a8e7b28a78",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-9766205952165693911",
+      "prompt_id": "1887",
+      "source_sha256": "e85226d4c651cacfdb9a8ba96f2685af84e0a07e9add165b0ebd4fdbfa6ba89a",
+      "frames_48k": 518400,
+      "input_sha256": "ed4e63f2da6d0b921fcda6fc3891c5314dd00b69297d3b55759248e38eb965b0",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-9794194525372989573",
+      "prompt_id": "1845",
+      "source_sha256": "73b38afd4e70348c3a35f0499da467bde5dade3eec1940a897f8b347fb8717ff",
+      "frames_48k": 601920,
+      "input_sha256": "5dd779af101abe6edb781a548e9d9cfbdc488523555e70b74659c92a25f9aec1",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-9822222940090907557",
+      "prompt_id": "1986",
+      "source_sha256": "b3a27625945391093cd73ee7ab800d5fd5f04021e29835988686f6f79ecb40a7",
+      "frames_48k": 564480,
+      "input_sha256": "1e7f9e4485f6e9abe08483ad1b02623d58e64fdd88e81effbf977605e47d863a",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-9897000317504887492",
+      "prompt_id": "1800",
+      "source_sha256": "045c942c51976bc18b9c65902499e83495697458d1bf8a7615e210af3698974c",
+      "frames_48k": 552960,
+      "input_sha256": "a4ea905e1c6a1934e80a31f54c49c3021076b6c23eea0d6a92bffd04fbcd4d57",
+      "eligible": 1
+    },
+    {
+      "source_id": "fleurs-yue-9951455242087491130",
+      "prompt_id": "1999",
+      "source_sha256": "a68ad38a39572499d1d5ca4bd6b0cba40ab88b05723180d86aa22cda12c7c8ab",
+      "frames_48k": 423360,
+      "input_sha256": "be392b9e39b449287a862e2e50de220ea3c256acef5d472e0d1ace6b53bdfc66",
+      "eligible": 1
+    }
+  ],
+  "ffmpeg": "ffmpeg version 8.0.1 Copyright (c) 2000-2025 the FFmpeg developers"
+}

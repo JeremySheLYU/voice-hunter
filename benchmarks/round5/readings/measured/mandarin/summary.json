@@ -1,0 +1,19 @@
+{
+  "bank": 128,
+  "eligible": 128,
+  "over_limit": 0,
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "numpy": "2.5.5",
+  "round4_and_round5_returned": 128,
+  "only_round4_returned": 0,
+  "only_round5_returned": 0,
+  "both_abstained": 0,
+  "speech-adaptive": {
+    "returned": 128,
+    "abstained": 0
+  },
+  "speech-room-aware": {
+    "returned": 128,
+    "abstained": 0
+  }
+}

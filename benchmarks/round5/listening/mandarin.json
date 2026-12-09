@@ -1,0 +1,69 @@
+{
+  "case": {
+    "language": "mandarin",
+    "index": "1",
+    "source_id": "fleurs-cmn-17731746061944982790",
+    "prompt_id": "1857",
+    "source_sha256": "a6cdcec600e948bb0e1dc67652742aed08d23417a15faf8efe03fae2312309af",
+    "condition": "guitar",
+    "present": "True",
+    "snr_db": "0",
+    "background_id": "03_BN3-154-E_comp_mic.wav",
+    "background_sha256": "641614acb515ca353d65d2efd138dc238e019f1c0cfcd6cff60ab1dc5b3630a2",
+    "input_sha256": "b707361fe83a6dfd6ad4d655e9251ba6efcc34bbeac761af39e93f4d2c81c176",
+    "reference_sha256": "9c99ecaf209972d0a8e035c673065d90e4872fe2c8a26c48c2d2c88646410807"
+  },
+  "original_source_credits": {
+    "speech": {
+      "source_id": "fleurs-cmn-17731746061944982790",
+      "language": "cmn-Hans-CN",
+      "filename": "17731746061944982790.wav",
+      "duration_s": "18.34000",
+      "speaker_id": "",
+      "gender": "male",
+      "prompt_id": "1857",
+      "sha256": "a6cdcec600e948bb0e1dc67652742aed08d23417a15faf8efe03fae2312309af",
+      "split": "test",
+      "sample_rate": "16000",
+      "frames": "293440",
+      "source_url": "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/cmn_hans_cn/audio/test.tar.gz",
+      "archive_member": "test/17731746061944982790.wav",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "speech_guide": "benchmarks/round5/mandarin/README.md",
+    "background": {
+      "member": "03_BN3-154-E_comp_mic.wav",
+      "player": "03",
+      "style": "bossa nova",
+      "mode": "comp",
+      "lead_sheet": "BN3-154-E",
+      "original_frames": "1099501",
+      "sample_rate": "44100",
+      "channels": "1",
+      "sha256": "641614acb515ca353d65d2efd138dc238e019f1c0cfcd6cff60ab1dc5b3630a2",
+      "license": "CC BY 4.0",
+      "selected": "0"
+    },
+    "background_guide": "benchmarks/round4/guitar/README.md"
+  },
+  "method_decisions": {
+    "speech-adaptive": "gated-refined-rnnoise",
+    "speech-room-aware": "low-rank-refined"
+  },
+  "processing": "Central five-second excerpts, DC removal, stereo duplication. Mixtures use the documented RMS gains and limiter. Stem and remainder WAVs are model estimates.",
+  "segments": [
+    {
+      "start_seconds": 0.0,
+      "content": "Mixture"
+    },
+    {
+      "start_seconds": 5.5,
+      "content": "Room-aware speech estimate"
+    },
+    {
+      "start_seconds": 11.0,
+      "content": "Added speech reference"
+    }
+  ],
+  "preview": "Five-second sections, half-second silence between sections, encoded together as a 96 kb/s MP3."
+}

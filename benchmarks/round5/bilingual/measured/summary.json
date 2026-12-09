@@ -1,0 +1,194 @@
+{
+  "cantonese": {
+    "speech-adaptive": {
+      "original": 24,
+      "original_returned": 24,
+      "controlled": 96,
+      "positives": 48,
+      "negatives": 48,
+      "tp": 46,
+      "fp": 17,
+      "fn": 2,
+      "tn": 31,
+      "accuracy": 0.8020833333333334,
+      "f1": 0.8288288288288288,
+      "useful": 17,
+      "median_sisdri_returned": 1.1707000902248277
+    },
+    "speech-room-aware": {
+      "original": 24,
+      "original_returned": 24,
+      "controlled": 96,
+      "positives": 48,
+      "negatives": 48,
+      "tp": 44,
+      "fp": 0,
+      "fn": 4,
+      "tn": 48,
+      "accuracy": 0.9583333333333334,
+      "f1": 0.9565217391304348,
+      "useful": 17,
+      "median_sisdri_returned": 1.2324380078643817
+    },
+    "environment": {
+      "speech-adaptive": {
+        "original": 0,
+        "original_returned": 0,
+        "controlled": 48,
+        "positives": 24,
+        "negatives": 24,
+        "tp": 22,
+        "fp": 0,
+        "fn": 2,
+        "tn": 24,
+        "accuracy": 0.9583333333333334,
+        "f1": 0.9565217391304348,
+        "useful": 16,
+        "median_sisdri_returned": 5.751233717740535
+      },
+      "speech-room-aware": {
+        "original": 0,
+        "original_returned": 0,
+        "controlled": 48,
+        "positives": 24,
+        "negatives": 24,
+        "tp": 22,
+        "fp": 0,
+        "fn": 2,
+        "tn": 24,
+        "accuracy": 0.9583333333333334,
+        "f1": 0.9565217391304348,
+        "useful": 16,
+        "median_sisdri_returned": 5.751233717740535
+      }
+    },
+    "guitar": {
+      "speech-adaptive": {
+        "original": 0,
+        "original_returned": 0,
+        "controlled": 48,
+        "positives": 24,
+        "negatives": 24,
+        "tp": 24,
+        "fp": 17,
+        "fn": 0,
+        "tn": 7,
+        "accuracy": 0.6458333333333334,
+        "f1": 0.7384615384615385,
+        "useful": 1,
+        "median_sisdri_returned": -0.11253491140037175
+      },
+      "speech-room-aware": {
+        "original": 0,
+        "original_returned": 0,
+        "controlled": 48,
+        "positives": 24,
+        "negatives": 24,
+        "tp": 22,
+        "fp": 0,
+        "fn": 2,
+        "tn": 24,
+        "accuracy": 0.9583333333333334,
+        "f1": 0.9565217391304348,
+        "useful": 1,
+        "median_sisdri_returned": -0.11253491140037175
+      }
+    }
+  },
+  "mandarin": {
+    "speech-adaptive": {
+      "original": 24,
+      "original_returned": 24,
+      "controlled": 96,
+      "positives": 48,
+      "negatives": 48,
+      "tp": 46,
+      "fp": 17,
+      "fn": 2,
+      "tn": 31,
+      "accuracy": 0.8020833333333334,
+      "f1": 0.8288288288288288,
+      "useful": 13,
+      "median_sisdri_returned": 0.10432856315127798
+    },
+    "speech-room-aware": {
+      "original": 24,
+      "original_returned": 24,
+      "controlled": 96,
+      "positives": 48,
+      "negatives": 48,
+      "tp": 44,
+      "fp": 0,
+      "fn": 4,
+      "tn": 48,
+      "accuracy": 0.9583333333333334,
+      "f1": 0.9565217391304348,
+      "useful": 12,
+      "median_sisdri_returned": -0.014210771612043697
+    },
+    "environment": {
+      "speech-adaptive": {
+        "original": 0,
+        "original_returned": 0,
+        "controlled": 48,
+        "positives": 24,
+        "negatives": 24,
+        "tp": 22,
+        "fp": 0,
+        "fn": 2,
+        "tn": 24,
+        "accuracy": 0.9583333333333334,
+        "f1": 0.9565217391304348,
+        "useful": 13,
+        "median_sisdri_returned": 4.437114920597363
+      },
+      "speech-room-aware": {
+        "original": 0,
+        "original_returned": 0,
+        "controlled": 48,
+        "positives": 24,
+        "negatives": 24,
+        "tp": 21,
+        "fp": 0,
+        "fn": 3,
+        "tn": 24,
+        "accuracy": 0.9375,
+        "f1": 0.9333333333333333,
+        "useful": 12,
+        "median_sisdri_returned": 3.5603024842297906
+      }
+    },
+    "guitar": {
+      "speech-adaptive": {
+        "original": 0,
+        "original_returned": 0,
+        "controlled": 48,
+        "positives": 24,
+        "negatives": 24,
+        "tp": 24,
+        "fp": 17,
+        "fn": 0,
+        "tn": 7,
+        "accuracy": 0.6458333333333334,
+        "f1": 0.7384615384615385,
+        "useful": 0,
+        "median_sisdri_returned": -0.8758004050832877
+      },
+      "speech-room-aware": {
+        "original": 0,
+        "original_returned": 0,
+        "controlled": 48,
+        "positives": 24,
+        "negatives": 24,
+        "tp": 23,
+        "fp": 0,
+        "fn": 1,
+        "tn": 24,
+        "accuracy": 0.9791666666666666,
+        "f1": 0.9787234042553191,
+        "useful": 0,
+        "median_sisdri_returned": -1.023299623783641
+      }
+    }
+  }
+}
