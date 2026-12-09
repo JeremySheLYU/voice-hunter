@@ -1,0 +1,110 @@
+[
+  {
+    "filename": "198-209-0000.ogg",
+    "role": "reader",
+    "credit": "Heather Barnett (LibriSpeech reader)",
+    "license": "CC BY 4.0",
+    "source_url": "https://www.openslr.org/12/",
+    "download_url": "https://raw.githubusercontent.com/librosa/data/5285c94e33c74bbe97501f5c9fa95e5e2ce55d48/audio/198-209-0000.ogg",
+    "sha256": "0473ba9613befa1026db5e254546f105aeffba8366b5468fc5e8d474d844ca1d"
+  },
+  {
+    "filename": "3436-172162-0000.ogg",
+    "role": "reader",
+    "credit": "Anders Lankford (LibriSpeech reader)",
+    "license": "CC BY 4.0",
+    "source_url": "https://www.openslr.org/12/",
+    "download_url": "https://raw.githubusercontent.com/librosa/data/5285c94e33c74bbe97501f5c9fa95e5e2ce55d48/audio/3436-172162-0000.ogg",
+    "sha256": "780e482b52f2c8a500356babf60178ce005449cc171a8537eb3ef2961eb3e855"
+  },
+  {
+    "filename": "5703-47212-0000.ogg",
+    "role": "reader",
+    "credit": "Garth Comira (LibriSpeech reader)",
+    "license": "CC BY 4.0",
+    "source_url": "https://www.openslr.org/12/",
+    "download_url": "https://raw.githubusercontent.com/librosa/data/5285c94e33c74bbe97501f5c9fa95e5e2ce55d48/audio/5703-47212-0000.ogg",
+    "sha256": "a284612b46af0535f7e1873758c4387bb8369f6dbbe192ffdec1f171108f98dd"
+  },
+  {
+    "filename": "f1_long_straight_a.wav",
+    "role": "singer",
+    "credit": "VocalSet: Julia Wilkins, Prem Seetharaman, Alison Wahl and Bryan Pardo; singer f1",
+    "license": "CC BY 4.0",
+    "source_url": "https://zenodo.org/records/1442513",
+    "download_url": "https://raw.githubusercontent.com/mblackman/vocalset-vowel-voicebanks/c48ab544e94e9788fec11be52b365026bb4a017c/source/vocalset/f1_long_straight_a.wav",
+    "sha256": "e1ff90d89de7e30a4dd717dd642173e57b083832f38e74eb8033d349c02bc340"
+  },
+  {
+    "filename": "f2_long_straight_i.wav",
+    "role": "singer",
+    "credit": "VocalSet: Julia Wilkins, Prem Seetharaman, Alison Wahl and Bryan Pardo; singer f2",
+    "license": "CC BY 4.0",
+    "source_url": "https://zenodo.org/records/1442513",
+    "download_url": "https://raw.githubusercontent.com/mblackman/vocalset-vowel-voicebanks/c48ab544e94e9788fec11be52b365026bb4a017c/source/vocalset/f2_long_straight_i.wav",
+    "sha256": "612cbb3f4be21177c9687d5cc8a33f9815141f3865cc3a88124ee241dabbd0d8"
+  },
+  {
+    "filename": "f3_long_straight_u.wav",
+    "role": "singer",
+    "credit": "VocalSet: Julia Wilkins, Prem Seetharaman, Alison Wahl and Bryan Pardo; singer f3",
+    "license": "CC BY 4.0",
+    "source_url": "https://zenodo.org/records/1442513",
+    "download_url": "https://raw.githubusercontent.com/mblackman/vocalset-vowel-voicebanks/c48ab544e94e9788fec11be52b365026bb4a017c/source/vocalset/f3_long_straight_u.wav",
+    "sha256": "87f40b6115eac0770d49019a74ee56b2a477dcf09647a30b712f7deb5cdecb5c"
+  },
+  {
+    "filename": "m1_long_straight_e.wav",
+    "role": "singer",
+    "credit": "VocalSet: Julia Wilkins, Prem Seetharaman, Alison Wahl and Bryan Pardo; singer m1",
+    "license": "CC BY 4.0",
+    "source_url": "https://zenodo.org/records/1442513",
+    "download_url": "https://raw.githubusercontent.com/mblackman/vocalset-vowel-voicebanks/c48ab544e94e9788fec11be52b365026bb4a017c/source/vocalset/m1_long_straight_e.wav",
+    "sha256": "bd19aec6c3ea4299c17839b8aecd86b88dc669036db8fbbc15525eca4eabf7ee"
+  },
+  {
+    "filename": "m2_long_straight_o.wav",
+    "role": "singer",
+    "credit": "VocalSet: Julia Wilkins, Prem Seetharaman, Alison Wahl and Bryan Pardo; singer m2",
+    "license": "CC BY 4.0",
+    "source_url": "https://zenodo.org/records/1442513",
+    "download_url": "https://raw.githubusercontent.com/mblackman/vocalset-vowel-voicebanks/c48ab544e94e9788fec11be52b365026bb4a017c/source/vocalset/m2_long_straight_o.wav",
+    "sha256": "a992349c744f67efd6f15ab1167a38df65fc4d6dc7ff38b3104014385b031118"
+  },
+  {
+    "filename": "m3_long_straight_a.wav",
+    "role": "singer",
+    "credit": "VocalSet: Julia Wilkins, Prem Seetharaman, Alison Wahl and Bryan Pardo; singer m3",
+    "license": "CC BY 4.0",
+    "source_url": "https://zenodo.org/records/1442513",
+    "download_url": "https://raw.githubusercontent.com/mblackman/vocalset-vowel-voicebanks/c48ab544e94e9788fec11be52b365026bb4a017c/source/vocalset/m3_long_straight_a.wav",
+    "sha256": "0220658c4ac8b96392c2bbcc3348fa757ed6264185610d31daef87ec0399cf4f"
+  },
+  {
+    "filename": "Kevin_MacLeod_-_Vibe_Ace.ogg",
+    "role": "accompaniment",
+    "credit": "Kevin MacLeod — Vibe Ace",
+    "license": "CC BY 3.0",
+    "source_url": "https://freemusicarchive.org/music/Kevin_MacLeod/Jazz_Sampler/Vibe_Ace",
+    "download_url": "https://raw.githubusercontent.com/librosa/data/5285c94e33c74bbe97501f5c9fa95e5e2ce55d48/audio/Kevin_MacLeod_-_Vibe_Ace.ogg",
+    "sha256": "6c23aed3dd5aa57f2b1652ecab68d15d9b82ad257f54e639eb2880ca09bc118a"
+  },
+  {
+    "filename": "Kevin_MacLeod_-_P_I_Tchaikovsky_Dance_of_the_Sugar_Plum_Fairy.ogg",
+    "role": "accompaniment",
+    "credit": "Kevin MacLeod — Dance of the Sugar Plum Fairy (P. I. Tchaikovsky)",
+    "license": "CC BY 3.0",
+    "source_url": "https://freemusicarchive.org/music/Kevin_MacLeod/Classical_Sampler/Dance_of_the_Sugar_Plum_Fairy",
+    "download_url": "https://raw.githubusercontent.com/librosa/data/5285c94e33c74bbe97501f5c9fa95e5e2ce55d48/audio/Kevin_MacLeod_-_P_I_Tchaikovsky_Dance_of_the_Sugar_Plum_Fairy.ogg",
+    "sha256": "b5c1a3e26310e6618d3c124f458654cd235650fcb9db7d711302644566600484"
+  },
+  {
+    "filename": "sorohanro_-_solo-trumpet-06.ogg",
+    "role": "accompaniment",
+    "credit": "Mihai Sorohan — Jazz Trumpet Loops Pack in F, 90 bpm",
+    "license": "CC BY 3.0",
+    "source_url": "https://freesound.org/s/77711/",
+    "download_url": "https://raw.githubusercontent.com/librosa/data/5285c94e33c74bbe97501f5c9fa95e5e2ce55d48/audio/sorohanro_-_solo-trumpet-06.ogg",
+    "sha256": "8374466fd3951d24509da6e799b132a0db0bdeda69d99c69d989a6888d3d727d"
+  }
+]
