@@ -1,0 +1,408 @@
+{
+  "replay_verification": {
+    "fresh": {
+      "cases": 96,
+      "replay_csv_sha256": "5de1d8bd2cb1eedf088c355060efc55541d59147ddf34c6f4e196b38cf639ec7",
+      "round6_csv_sha256": "5de1d8bd2cb1eedf088c355060efc55541d59147ddf34c6f4e196b38cf639ec7",
+      "maximum_absolute_difference_db": 0.0
+    },
+    "bilingual": {
+      "cases": 240,
+      "replay_csv_sha256": "3a05b223b313343c3d10bb21f04f595f7627a98a1e151880d5e2200c6c810a98",
+      "round6_csv_sha256": "3a05b223b313343c3d10bb21f04f595f7627a98a1e151880d5e2200c6c810a98",
+      "maximum_absolute_difference_db": 0.0
+    },
+    "guitarset": {
+      "cases": 120,
+      "replay_csv_sha256": "f89f15ea124311278ec6267dece00e3dbac213b0b5df84efcb13f2822ba99e8f",
+      "round6_csv_sha256": "f89f15ea124311278ec6267dece00e3dbac213b0b5df84efcb13f2822ba99e8f",
+      "maximum_absolute_difference_db": 0.0
+    },
+    "tinysol": {
+      "cases": 168,
+      "replay_csv_sha256": "d9af1f2b69376c3a4dbb997787b84951553c1423d26149899f097a2af4c357fc",
+      "round6_csv_sha256": "d9af1f2b69376c3a4dbb997787b84951553c1423d26149899f097a2af4c357fc",
+      "maximum_absolute_difference_db": 0.0
+    }
+  },
+  "metrics": {
+    "fresh": {
+      "speech_mixtures": 48,
+      "no_added_speech": 48,
+      "clean_originals": 0,
+      "speech-room-aware": {
+        "tp": 47,
+        "fp": 2,
+        "fn": 1,
+        "tn": 46,
+        "accuracy": 0.96875,
+        "precision": 0.9591836734693877,
+        "recall": 0.9791666666666666,
+        "specificity": 0.9583333333333334,
+        "f1": 0.9690721649484536,
+        "originals_returned": 0,
+        "useful_stems": 1,
+        "useful_fraction": 0.020833333333333332,
+        "returned_stems_worse_than_input": 41,
+        "median_sisdri_db_among_returned": -0.6325102218811237
+      },
+      "speech-music-aware": {
+        "tp": 47,
+        "fp": 2,
+        "fn": 1,
+        "tn": 46,
+        "accuracy": 0.96875,
+        "precision": 0.9591836734693877,
+        "recall": 0.9791666666666666,
+        "specificity": 0.9583333333333334,
+        "f1": 0.9690721649484536,
+        "originals_returned": 0,
+        "useful_stems": 38,
+        "useful_fraction": 0.7916666666666666,
+        "returned_stems_worse_than_input": 4,
+        "median_sisdri_db_among_returned": 5.873670643324902
+      },
+      "paired": {
+        "decisions_changed": 0,
+        "with_both_stems": 47,
+        "median_new_minus_old_db": 6.76599243878142
+      }
+    },
+    "fresh/cantonese": {
+      "speech_mixtures": 24,
+      "no_added_speech": 24,
+      "clean_originals": 0,
+      "speech-room-aware": {
+        "tp": 23,
+        "fp": 1,
+        "fn": 1,
+        "tn": 23,
+        "accuracy": 0.9583333333333334,
+        "precision": 0.9583333333333334,
+        "recall": 0.9583333333333334,
+        "specificity": 0.9583333333333334,
+        "f1": 0.9583333333333334,
+        "originals_returned": 0,
+        "useful_stems": 0,
+        "useful_fraction": 0.0,
+        "returned_stems_worse_than_input": 20,
+        "median_sisdri_db_among_returned": -0.8165202204361925
+      },
+      "speech-music-aware": {
+        "tp": 23,
+        "fp": 1,
+        "fn": 1,
+        "tn": 23,
+        "accuracy": 0.9583333333333334,
+        "precision": 0.9583333333333334,
+        "recall": 0.9583333333333334,
+        "specificity": 0.9583333333333334,
+        "f1": 0.9583333333333334,
+        "originals_returned": 0,
+        "useful_stems": 17,
+        "useful_fraction": 0.7083333333333334,
+        "returned_stems_worse_than_input": 2,
+        "median_sisdri_db_among_returned": 5.414136520676262
+      },
+      "paired": {
+        "decisions_changed": 0,
+        "with_both_stems": 23,
+        "median_new_minus_old_db": 5.6421549920438725
+      }
+    },
+    "fresh/mandarin": {
+      "speech_mixtures": 24,
+      "no_added_speech": 24,
+      "clean_originals": 0,
+      "speech-room-aware": {
+        "tp": 24,
+        "fp": 1,
+        "fn": 0,
+        "tn": 23,
+        "accuracy": 0.9791666666666666,
+        "precision": 0.96,
+        "recall": 1.0,
+        "specificity": 0.9583333333333334,
+        "f1": 0.9795918367346939,
+        "originals_returned": 0,
+        "useful_stems": 1,
+        "useful_fraction": 0.041666666666666664,
+        "returned_stems_worse_than_input": 21,
+        "median_sisdri_db_among_returned": -0.621501934738512
+      },
+      "speech-music-aware": {
+        "tp": 24,
+        "fp": 1,
+        "fn": 0,
+        "tn": 23,
+        "accuracy": 0.9791666666666666,
+        "precision": 0.96,
+        "recall": 1.0,
+        "specificity": 0.9583333333333334,
+        "f1": 0.9795918367346939,
+        "originals_returned": 0,
+        "useful_stems": 21,
+        "useful_fraction": 0.875,
+        "returned_stems_worse_than_input": 2,
+        "median_sisdri_db_among_returned": 6.250472840692143
+      },
+      "paired": {
+        "decisions_changed": 0,
+        "with_both_stems": 24,
+        "median_new_minus_old_db": 7.152045606018964
+      }
+    },
+    "bilingual": {
+      "speech_mixtures": 96,
+      "no_added_speech": 96,
+      "clean_originals": 48,
+      "speech-room-aware": {
+        "tp": 88,
+        "fp": 0,
+        "fn": 8,
+        "tn": 96,
+        "accuracy": 0.9583333333333334,
+        "precision": 1.0,
+        "recall": 0.9166666666666666,
+        "specificity": 1.0,
+        "f1": 0.9565217391304348,
+        "originals_returned": 48,
+        "useful_stems": 29,
+        "useful_fraction": 0.3020833333333333,
+        "returned_stems_worse_than_input": 34,
+        "median_sisdri_db_among_returned": 0.6271780726553531
+      },
+      "speech-music-aware": {
+        "tp": 88,
+        "fp": 0,
+        "fn": 8,
+        "tn": 96,
+        "accuracy": 0.9583333333333334,
+        "precision": 1.0,
+        "recall": 0.9166666666666666,
+        "specificity": 1.0,
+        "f1": 0.9565217391304348,
+        "originals_returned": 48,
+        "useful_stems": 64,
+        "useful_fraction": 0.6666666666666666,
+        "returned_stems_worse_than_input": 4,
+        "median_sisdri_db_among_returned": 5.658820197630233
+      },
+      "paired": {
+        "decisions_changed": 0,
+        "with_both_stems": 88,
+        "median_new_minus_old_db": 1.6247778507458055
+      }
+    },
+    "bilingual/cantonese": {
+      "speech_mixtures": 48,
+      "no_added_speech": 48,
+      "clean_originals": 24,
+      "speech-room-aware": {
+        "tp": 44,
+        "fp": 0,
+        "fn": 4,
+        "tn": 48,
+        "accuracy": 0.9583333333333334,
+        "precision": 1.0,
+        "recall": 0.9166666666666666,
+        "specificity": 1.0,
+        "f1": 0.9565217391304348,
+        "originals_returned": 24,
+        "useful_stems": 17,
+        "useful_fraction": 0.3541666666666667,
+        "returned_stems_worse_than_input": 12,
+        "median_sisdri_db_among_returned": 1.2324380078643817
+      },
+      "speech-music-aware": {
+        "tp": 44,
+        "fp": 0,
+        "fn": 4,
+        "tn": 48,
+        "accuracy": 0.9583333333333334,
+        "precision": 1.0,
+        "recall": 0.9166666666666666,
+        "specificity": 1.0,
+        "f1": 0.9565217391304348,
+        "originals_returned": 24,
+        "useful_stems": 34,
+        "useful_fraction": 0.7083333333333334,
+        "returned_stems_worse_than_input": 0,
+        "median_sisdri_db_among_returned": 5.608382850317282
+      },
+      "paired": {
+        "decisions_changed": 0,
+        "with_both_stems": 44,
+        "median_new_minus_old_db": 0.5907373900980399
+      }
+    },
+    "bilingual/mandarin": {
+      "speech_mixtures": 48,
+      "no_added_speech": 48,
+      "clean_originals": 24,
+      "speech-room-aware": {
+        "tp": 44,
+        "fp": 0,
+        "fn": 4,
+        "tn": 48,
+        "accuracy": 0.9583333333333334,
+        "precision": 1.0,
+        "recall": 0.9166666666666666,
+        "specificity": 1.0,
+        "f1": 0.9565217391304348,
+        "originals_returned": 24,
+        "useful_stems": 12,
+        "useful_fraction": 0.25,
+        "returned_stems_worse_than_input": 22,
+        "median_sisdri_db_among_returned": -0.014210771612043697
+      },
+      "speech-music-aware": {
+        "tp": 44,
+        "fp": 0,
+        "fn": 4,
+        "tn": 48,
+        "accuracy": 0.9583333333333334,
+        "precision": 1.0,
+        "recall": 0.9166666666666666,
+        "specificity": 1.0,
+        "f1": 0.9565217391304348,
+        "originals_returned": 24,
+        "useful_stems": 30,
+        "useful_fraction": 0.625,
+        "returned_stems_worse_than_input": 4,
+        "median_sisdri_db_among_returned": 5.737224621727167
+      },
+      "paired": {
+        "decisions_changed": 0,
+        "with_both_stems": 44,
+        "median_new_minus_old_db": 2.9217464597866325
+      }
+    },
+    "guitarset": {
+      "speech_mixtures": 60,
+      "no_added_speech": 60,
+      "clean_originals": 0,
+      "speech-room-aware": {
+        "tp": 56,
+        "fp": 0,
+        "fn": 4,
+        "tn": 60,
+        "accuracy": 0.9666666666666667,
+        "precision": 1.0,
+        "recall": 0.9333333333333333,
+        "specificity": 1.0,
+        "f1": 0.9655172413793104,
+        "originals_returned": 0,
+        "useful_stems": 2,
+        "useful_fraction": 0.03333333333333333,
+        "returned_stems_worse_than_input": 25,
+        "median_sisdri_db_among_returned": 0.14217134573057466
+      },
+      "speech-music-aware": {
+        "tp": 56,
+        "fp": 0,
+        "fn": 4,
+        "tn": 60,
+        "accuracy": 0.9666666666666667,
+        "precision": 1.0,
+        "recall": 0.9333333333333333,
+        "specificity": 1.0,
+        "f1": 0.9655172413793104,
+        "originals_returned": 0,
+        "useful_stems": 55,
+        "useful_fraction": 0.9166666666666666,
+        "returned_stems_worse_than_input": 0,
+        "median_sisdri_db_among_returned": 7.506344103054442
+      },
+      "paired": {
+        "decisions_changed": 0,
+        "with_both_stems": 56,
+        "median_new_minus_old_db": 7.156192083626404
+      }
+    },
+    "tinysol": {
+      "speech_mixtures": 84,
+      "no_added_speech": 84,
+      "clean_originals": 0,
+      "speech-room-aware": {
+        "tp": 78,
+        "fp": 0,
+        "fn": 6,
+        "tn": 84,
+        "accuracy": 0.9642857142857143,
+        "precision": 1.0,
+        "recall": 0.9285714285714286,
+        "specificity": 1.0,
+        "f1": 0.9629629629629629,
+        "originals_returned": 0,
+        "useful_stems": 19,
+        "useful_fraction": 0.2261904761904762,
+        "returned_stems_worse_than_input": 25,
+        "median_sisdri_db_among_returned": 1.0953601368794295
+      },
+      "speech-music-aware": {
+        "tp": 78,
+        "fp": 0,
+        "fn": 6,
+        "tn": 84,
+        "accuracy": 0.9642857142857143,
+        "precision": 1.0,
+        "recall": 0.9285714285714286,
+        "specificity": 1.0,
+        "f1": 0.9629629629629629,
+        "originals_returned": 0,
+        "useful_stems": 72,
+        "useful_fraction": 0.8571428571428571,
+        "returned_stems_worse_than_input": 2,
+        "median_sisdri_db_among_returned": 8.626842245151813
+      },
+      "paired": {
+        "decisions_changed": 0,
+        "with_both_stems": 78,
+        "median_new_minus_old_db": 7.39669369433229
+      }
+    },
+    "all_requests": {
+      "speech_mixtures": 288,
+      "no_added_speech": 288,
+      "clean_originals": 48,
+      "speech-room-aware": {
+        "tp": 269,
+        "fp": 2,
+        "fn": 19,
+        "tn": 286,
+        "accuracy": 0.9635416666666666,
+        "precision": 0.992619926199262,
+        "recall": 0.9340277777777778,
+        "specificity": 0.9930555555555556,
+        "f1": 0.962432915921288,
+        "originals_returned": 48,
+        "useful_stems": 51,
+        "useful_fraction": 0.17708333333333334,
+        "returned_stems_worse_than_input": 125,
+        "median_sisdri_db_among_returned": 0.11617462517214872
+      },
+      "speech-music-aware": {
+        "tp": 269,
+        "fp": 2,
+        "fn": 19,
+        "tn": 286,
+        "accuracy": 0.9635416666666666,
+        "precision": 0.992619926199262,
+        "recall": 0.9340277777777778,
+        "specificity": 0.9930555555555556,
+        "f1": 0.962432915921288,
+        "originals_returned": 48,
+        "useful_stems": 229,
+        "useful_fraction": 0.7951388888888888,
+        "returned_stems_worse_than_input": 10,
+        "median_sisdri_db_among_returned": 6.85781769943611
+      },
+      "paired": {
+        "decisions_changed": 0,
+        "with_both_stems": 269,
+        "median_new_minus_old_db": 6.303068869857408
+      }
+    }
+  }
+}
