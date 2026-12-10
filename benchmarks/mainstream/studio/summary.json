@@ -1,0 +1,38 @@
+{
+  "onair": {
+    "positive_requests": 9,
+    "returned": 3,
+    "voice_hunter_useful": 3,
+    "hybrid_demucs_useful": 5,
+    "voice_hunter_median_returned_db": 9.058411393352149,
+    "hybrid_demucs_median_db": 4.883795118179711,
+    "paired_count": 3,
+    "median_paired_voice_hunter_minus_hybrid_db": -2.7372408531794754,
+    "voice_hunter_higher": 0,
+    "hybrid_higher": 3
+  },
+  "singing_in_music": {
+    "positive_requests": 18,
+    "returned": 6,
+    "voice_hunter_useful": 0,
+    "hybrid_demucs_useful": 15,
+    "voice_hunter_median_returned_db": -0.40747054298628105,
+    "hybrid_demucs_median_db": 17.409127867350698,
+    "paired_count": 6,
+    "median_paired_voice_hunter_minus_hybrid_db": -18.48875202624695,
+    "voice_hunter_higher": 0,
+    "hybrid_higher": 6
+  },
+  "speech_in_environment": {
+    "positive_requests": 45,
+    "returned": 45,
+    "voice_hunter_useful": 32,
+    "hybrid_demucs_useful": 17,
+    "voice_hunter_median_returned_db": 4.984715172466163,
+    "hybrid_demucs_median_db": 0.8200118534745632,
+    "paired_count": 45,
+    "median_paired_voice_hunter_minus_hybrid_db": 2.068525913207206,
+    "voice_hunter_higher": 35,
+    "hybrid_higher": 10
+  }
+}
