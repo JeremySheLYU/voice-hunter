@@ -1,0 +1,10 @@
+{
+  "checkpoint": "d05c269d0178d2a72ad484b10b11dd370193fc923201c3b27a99f848745db70a",
+  "cases": 9,
+  "htdemucs_useful": 4,
+  "htdemucs_median_gain_db": 2.1536453184312094,
+  "both_returned": 3,
+  "round6_useful": 3,
+  "round6_higher": 0,
+  "paired_median_round6_minus_htdemucs_db": -5.34278399699158
+}

@@ -1,0 +1,62 @@
+{
+  "model_sha256": "d05c269d0178d2a72ad484b10b11dd370193fc923201c3b27a99f848745db70a",
+  "onnxruntime": "1.32.0",
+  "provider": "CPUExecutionProvider",
+  "overall": {
+    "positive_requests": 48,
+    "both_returned": 47,
+    "demucs_useful": 47,
+    "demucs_median_db_all_returns": 12.386779033143153,
+    "round6_useful": 38,
+    "demucs_only_useful": 9,
+    "round6_only_useful": 0,
+    "round6_median_db_all_returns": 5.873670643324902,
+    "demucs_useful_with_shared_gate": 46,
+    "paired_median_db_round6_minus_demucs": -6.584485255534237,
+    "paired_round6_better": 0
+  },
+  "native_cross_checks": {
+    "singing_in_music": {
+      "target": "f1_long_straight_a.wav",
+      "background": "Kevin_MacLeod_-_Vibe_Ace.ogg",
+      "onnx_input_sha256": "148278905b16357ad3595dc39bc03cccf3bc6cc4f32caf575950ec3a3aebb687",
+      "native_input_sha256": "e22b4f2e43e2b78bde932a7da22578d0235dcbd6b245ba83f795c08fd65f7a3d",
+      "onnx_gain_db": 26.7839415074733,
+      "native_gain_db": 26.77741288937961
+    },
+    "speech_in_environment": {
+      "target": "198-209-0000.ogg",
+      "background": "1-116765-A-41.wav",
+      "onnx_input_sha256": "495ab1a661e89260bba964a33d900363be6ae6d2ff36976ba16b766160e72ebb",
+      "native_input_sha256": "0580f42bb417cd961d043a02c8f57894a9644b66b11f741bc08493319b94df35",
+      "onnx_gain_db": -0.0037399770033037516,
+      "native_gain_db": -0.003775864935287754
+    }
+  },
+  "cantonese": {
+    "positive_requests": 24,
+    "both_returned": 23,
+    "demucs_useful": 24,
+    "demucs_median_db_all_returns": 12.196013223409338,
+    "round6_useful": 17,
+    "demucs_only_useful": 7,
+    "round6_only_useful": 0,
+    "round6_median_db_all_returns": 5.414136520676262,
+    "demucs_useful_with_shared_gate": 23,
+    "paired_median_db_round6_minus_demucs": -5.798523832556717,
+    "paired_round6_better": 0
+  },
+  "mandarin": {
+    "positive_requests": 24,
+    "both_returned": 24,
+    "demucs_useful": 23,
+    "demucs_median_db_all_returns": 12.95274382303951,
+    "round6_useful": 21,
+    "demucs_only_useful": 2,
+    "round6_only_useful": 0,
+    "round6_median_db_all_returns": 6.250472840692143,
+    "demucs_useful_with_shared_gate": 23,
+    "paired_median_db_round6_minus_demucs": -6.760065907717779,
+    "paired_round6_better": 0
+  }
+}
