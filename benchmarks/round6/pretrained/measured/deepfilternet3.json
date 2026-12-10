@@ -1,0 +1,13 @@
+{
+  "positive_requests": 27,
+  "gate_accepted": 26,
+  "old_db": {
+    "useful": 8,
+    "median_returned_db": 1.7158201076589936
+  },
+  "candidate_db": {
+    "useful": 22,
+    "median_returned_db": 6.606378362732718
+  },
+  "median_seconds_per_5s": 0.04711170797236264
+}

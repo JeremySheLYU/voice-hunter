@@ -1,0 +1,22 @@
+{
+  "mode": "speech-music-aware",
+  "selection": [
+    "deepfilternet3",
+    0.75
+  ],
+  "sha256": {
+    "voicehunter/processing.py": "7ce8fecd09f404582cf3dfb22995302beda90577a0f7d314e1229f0771785461",
+    "voicehunter/music_enhancer.py": "348c8d8ab6879bb92fb8d9733fa41d5efdf234b5912a24e46d5780c2f60a7641",
+    "voicehunter/music_router.py": "5aae1bcd0e723a65f937316d80d56126e3e1036ee4be7f67f914c02860aa2098",
+    "voicehunter/models/music_enhancement.json": "bdc96f05ba30d2d1b4d5070773450bd8f40d27cb5a8d401b1d518ce468ed2de1",
+    "voicehunter/models/speech_music_router.npz": "057ae913b2d0ab579513b68c651f9bf5aacc403814b9146133e80bdc5892c0ab",
+    "voicehunter/models/cache/DeepFilterNet3_onnx.tar.gz": "c94d91f70911001c946e0fabb4aa9adc37045f45a03b56008cb0c8244cb63616",
+    "voicehunter/models/speech_gate_music_v2.npz": "31b99e1cb9cfd9956c064fe8f23a1b0e89e83cc3f4974fa54e4604b2a1917000",
+    "voicehunter/workbench.py": "43198d7824c1ff9e4c0e5facdf4571cbdbdebec29b5c14d2fd9fe7922c4ab12b",
+    "benchmarks/round5/candidate.json": "96b1e03189a47856d45c955ae5ed48717fb0c5481ca68f341a937096375e3e83",
+    "benchmarks/round6/PROTOCOL.md": "d3f48aca24bc38a72af9a1a05b7641b4180e0dc5c82f40da3904382f37fc4197",
+    "benchmarks/round6/select.py": "fd037a0723ac825eb4f9af0097bce0bdd134e547cf8ca108601b2daae6f1494d",
+    "benchmarks/round6/validation/selection.json": "769c6305802f3b6f929c2fedd9bdd4a172b9aeb5e57080a389cbcf2f7c32f251",
+    "benchmarks/round6/validation/cases.csv": "c28251be7c483fa6dd9275b9e36444b27117108d82b96d5d85824fc251db5527"
+  }
+}

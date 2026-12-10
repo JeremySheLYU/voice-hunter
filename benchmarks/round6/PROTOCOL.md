@@ -10,3 +10,7 @@ Round 6 targets an audible failure from Round 5. The earlier workbench usually d
 4. Freeze the winning parameters and product code. Compare both production modes on the same inputs in the published guitar and Chinese regression tests and a separate corpus of instrumental recordings with previously unused Chinese utterances. Evaluate by language, background and speech level. Validate positive speech, instrumental-only cases, room simulations and genuine field audio. Repeated backgrounds, rooms and speakers must be identified in reporting.
 
 A useful-stem count measures waveform reconstruction against a known target. It does not measure transcription accuracy or listener-rated intelligibility. A near microphone in an actual meeting has a different acoustic transfer function from the distant microphones.
+
+### Development amendment before the held-out run
+
+On the same labeled development mixtures, a CPU adapter for the publicly available DeepFilterNet3 model outperformed the newly trained small mask in a standalone comparison. We therefore included it in the product blend selection, applying the same router, three weights, control requirement and ranking rules. In an exact tie between backends, prefer the smaller supervised mask. Hybrid Demucs serves as a separate validation comparator. The model choice uses development results. Neither the fresh Chinese and guitar scores nor the historical product replay was opened for tuning.

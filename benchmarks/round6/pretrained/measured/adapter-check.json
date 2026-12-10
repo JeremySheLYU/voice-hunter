@@ -1,0 +1,118 @@
+{
+  "system": "Darwin",
+  "machine": "arm64",
+  "numpy": "2.5.5",
+  "impulses": [
+    {
+      "frames": 1,
+      "sample": 0,
+      "max_error": 0.0
+    },
+    {
+      "frames": 480,
+      "sample": 0,
+      "max_error": 5.096518052027932e-08
+    },
+    {
+      "frames": 480,
+      "sample": 240,
+      "max_error": 1.1920928955078125e-07
+    },
+    {
+      "frames": 480,
+      "sample": 479,
+      "max_error": 2.2397923515882212e-08
+    },
+    {
+      "frames": 481,
+      "sample": 0,
+      "max_error": 5.096518052027932e-08
+    },
+    {
+      "frames": 481,
+      "sample": 240,
+      "max_error": 1.1920928955078125e-07
+    },
+    {
+      "frames": 481,
+      "sample": 480,
+      "max_error": 2.2488052309199702e-08
+    },
+    {
+      "frames": 960,
+      "sample": 0,
+      "max_error": 5.096518052027932e-08
+    },
+    {
+      "frames": 960,
+      "sample": 480,
+      "max_error": 5.096518052027932e-08
+    },
+    {
+      "frames": 960,
+      "sample": 959,
+      "max_error": 2.2397923515882212e-08
+    },
+    {
+      "frames": 23001,
+      "sample": 0,
+      "max_error": 5.096518052027932e-08
+    },
+    {
+      "frames": 23001,
+      "sample": 11500,
+      "max_error": 1.1920928955078125e-07
+    },
+    {
+      "frames": 23001,
+      "sample": 23000,
+      "max_error": 2.384185791015625e-07
+    },
+    {
+      "frames": 240000,
+      "sample": 0,
+      "max_error": 5.096518052027932e-08
+    },
+    {
+      "frames": 240000,
+      "sample": 239999,
+      "max_error": 2.2397923515882212e-08
+    },
+    {
+      "frames": 240000,
+      "sample": 120000,
+      "max_error": 5.096518052027932e-08
+    }
+  ],
+  "stereo": [
+    {
+      "frames": 1,
+      "target_peak": 0.007230453658849001,
+      "residual_peak": 0.05276954546570778,
+      "max_sum_error": 4.656612873077393e-10,
+      "elapsed_seconds": 0.07092258299235255
+    },
+    {
+      "frames": 481,
+      "target_peak": 0.0037682782858610153,
+      "residual_peak": 0.059592533856630325,
+      "max_sum_error": 1.862645149230957e-09,
+      "elapsed_seconds": 0.0013073330046609044
+    },
+    {
+      "frames": 240000,
+      "target_peak": 0.061600565910339355,
+      "residual_peak": 0.05957784503698349,
+      "max_sum_error": 1.862645149230957e-09,
+      "elapsed_seconds": 0.07496025000000373
+    },
+    {
+      "frames": 2880000,
+      "target_peak": 0.061600565910339355,
+      "residual_peak": 0.05957784503698349,
+      "max_sum_error": 1.862645149230957e-09,
+      "elapsed_seconds": 1.0558158340281807
+    }
+  ],
+  "max_process_rss_mb": 1554.038784
+}

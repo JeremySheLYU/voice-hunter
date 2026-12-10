@@ -1,0 +1,156 @@
+{
+  "selected": [
+    "deepfilternet3",
+    0.75
+  ],
+  "validation": {
+    "supervised": {
+      "0.0": {
+        "music": {
+          "requests": 27,
+          "returned": 26,
+          "music_routed": 22,
+          "useful": 8,
+          "median_paired_delta_db": 0.0,
+          "drops_over_3db": 0
+        },
+        "environment": {
+          "requests": 42,
+          "returned": 41,
+          "music_routed": 0,
+          "useful": 26,
+          "median_paired_delta_db": 0.0,
+          "drops_over_3db": 0
+        }
+      },
+      "0.5": {
+        "music": {
+          "requests": 27,
+          "returned": 26,
+          "music_routed": 22,
+          "useful": 14,
+          "median_paired_delta_db": 0.6200860462881161,
+          "drops_over_3db": 0
+        },
+        "environment": {
+          "requests": 42,
+          "returned": 41,
+          "music_routed": 0,
+          "useful": 26,
+          "median_paired_delta_db": 0.0,
+          "drops_over_3db": 0
+        }
+      },
+      "0.75": {
+        "music": {
+          "requests": 27,
+          "returned": 26,
+          "music_routed": 22,
+          "useful": 16,
+          "median_paired_delta_db": 0.6769005023496049,
+          "drops_over_3db": 0
+        },
+        "environment": {
+          "requests": 42,
+          "returned": 41,
+          "music_routed": 0,
+          "useful": 26,
+          "median_paired_delta_db": 0.0,
+          "drops_over_3db": 0
+        }
+      },
+      "1.0": {
+        "music": {
+          "requests": 27,
+          "returned": 26,
+          "music_routed": 22,
+          "useful": 10,
+          "median_paired_delta_db": 0.5598221182704042,
+          "drops_over_3db": 1
+        },
+        "environment": {
+          "requests": 42,
+          "returned": 41,
+          "music_routed": 0,
+          "useful": 26,
+          "median_paired_delta_db": 0.0,
+          "drops_over_3db": 0
+        }
+      }
+    },
+    "deepfilternet3": {
+      "0.0": {
+        "music": {
+          "requests": 27,
+          "returned": 26,
+          "music_routed": 22,
+          "useful": 8,
+          "median_paired_delta_db": 0.0,
+          "drops_over_3db": 0
+        },
+        "environment": {
+          "requests": 42,
+          "returned": 41,
+          "music_routed": 0,
+          "useful": 26,
+          "median_paired_delta_db": 0.0,
+          "drops_over_3db": 0
+        }
+      },
+      "0.5": {
+        "music": {
+          "requests": 27,
+          "returned": 26,
+          "music_routed": 22,
+          "useful": 21,
+          "median_paired_delta_db": 3.419942958960694,
+          "drops_over_3db": 0
+        },
+        "environment": {
+          "requests": 42,
+          "returned": 41,
+          "music_routed": 0,
+          "useful": 26,
+          "median_paired_delta_db": 0.0,
+          "drops_over_3db": 0
+        }
+      },
+      "0.75": {
+        "music": {
+          "requests": 27,
+          "returned": 26,
+          "music_routed": 22,
+          "useful": 23,
+          "median_paired_delta_db": 4.97584188051256,
+          "drops_over_3db": 1
+        },
+        "environment": {
+          "requests": 42,
+          "returned": 41,
+          "music_routed": 0,
+          "useful": 26,
+          "median_paired_delta_db": 0.0,
+          "drops_over_3db": 0
+        }
+      },
+      "1.0": {
+        "music": {
+          "requests": 27,
+          "returned": 26,
+          "music_routed": 22,
+          "useful": 22,
+          "median_paired_delta_db": 4.618449386389923,
+          "drops_over_3db": 3
+        },
+        "environment": {
+          "requests": 42,
+          "returned": 41,
+          "music_routed": 0,
+          "useful": 26,
+          "median_paired_delta_db": 0.0,
+          "drops_over_3db": 0
+        }
+      }
+    }
+  }
+}

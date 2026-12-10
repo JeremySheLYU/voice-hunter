@@ -1,0 +1,49 @@
+{
+  "music": {
+    "learned": {
+      "positive_requests": 27,
+      "gate_accepted": 26,
+      "unconditional_useful": 8,
+      "gated_useful": 8,
+      "unconditional_median_improvement_db": 2.61603037830484,
+      "accepted_median_improvement_db": 2.6266950785915375
+    },
+    "baseline": {
+      "positive_requests": 27,
+      "gate_accepted": 26,
+      "unconditional_useful": 8,
+      "gated_useful": 8,
+      "unconditional_median_improvement_db": 1.5020209211005087,
+      "accepted_median_improvement_db": 1.7158201076589936
+    },
+    "paired": {
+      "median_gain_db_all": 0.7202436021016148,
+      "wins_all": 16
+    }
+  },
+  "environment": {
+    "learned": {
+      "positive_requests": 42,
+      "gate_accepted": 41,
+      "unconditional_useful": 28,
+      "gated_useful": 27,
+      "unconditional_median_improvement_db": 4.172795945575345,
+      "accepted_median_improvement_db": 4.048916834523383
+    },
+    "baseline": {
+      "positive_requests": 42,
+      "gate_accepted": 41,
+      "unconditional_useful": 27,
+      "gated_useful": 26,
+      "unconditional_median_improvement_db": 4.384705269112476,
+      "accepted_median_improvement_db": 4.400272191759132
+    },
+    "paired": {
+      "median_gain_db_all": -0.08995049565506541,
+      "wins_all": 20
+    }
+  },
+  "model_sha256": "cffc1113118d0ba4570053488de4ddb53743d893ba2714111f79a0b3af76f5ae",
+  "weights_bytes": 337942,
+  "median_seconds_per_five_second_input": 0.034146749996580184
+}

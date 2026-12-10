@@ -1,0 +1,33 @@
+{
+  "training_counts": {
+    "environment": 108,
+    "instrument_only": 57,
+    "music": 57,
+    "reading": 108,
+    "room": 24
+  },
+  "threshold": -0.03841740060976434,
+  "validation": {
+    "music": {
+      "requests": 27,
+      "accepted_speech": 26,
+      "routed_after_speech_gate": 22
+    },
+    "reading": {
+      "requests": 42,
+      "accepted_speech": 42,
+      "routed_after_speech_gate": 0
+    },
+    "environment": {
+      "requests": 42,
+      "accepted_speech": 41,
+      "routed_after_speech_gate": 0
+    },
+    "room": {
+      "requests": 21,
+      "accepted_speech": 20,
+      "routed_after_speech_gate": 0
+    }
+  },
+  "sha256": "057ae913b2d0ab579513b68c651f9bf5aacc403814b9146133e80bdc5892c0ab"
+}

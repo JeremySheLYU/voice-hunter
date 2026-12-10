@@ -14,7 +14,7 @@ from urllib.parse import parse_qs, unquote, urlsplit
 
 import numpy as np
 from .engine import mix_stems, read_span
-from .workbench import modes, separate_clip
+from .processing import modes, separate_clip
 from .media import load_media, waveform, write_wav, mux_video, MAX_UPLOAD, MAX_SECONDS, SAMPLE_RATE, EXTENSIONS
 
 BASE = Path(__file__).resolve().parent
