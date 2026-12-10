@@ -1,0 +1,121 @@
+{
+  "overall": {
+    "positive_requests": 288,
+    "both_returned": 269,
+    "demucs_useful": 226,
+    "demucs_median_db_all_returns": 9.913193969064348,
+    "round6_useful": 229,
+    "demucs_only_useful": 32,
+    "round6_only_useful": 35,
+    "round6_median_db_all_returns": 6.85781769943611,
+    "demucs_useful_with_shared_gate": 215,
+    "paired_median_db_round6_minus_demucs": -3.211262814662774,
+    "paired_round6_better": 72
+  },
+  "by_group": {
+    "bilingual": {
+      "positive_requests": 96,
+      "both_returned": 88,
+      "demucs_useful": 60,
+      "demucs_median_db_all_returns": 5.681611707412005,
+      "round6_useful": 64,
+      "demucs_only_useful": 13,
+      "round6_only_useful": 17,
+      "round6_median_db_all_returns": 5.658820197630233,
+      "demucs_useful_with_shared_gate": 58,
+      "paired_median_db_round6_minus_demucs": -0.9758757633488568,
+      "paired_round6_better": 38
+    },
+    "bilingual/environment": {
+      "positive_requests": 48,
+      "both_returned": 43,
+      "demucs_useful": 17,
+      "demucs_median_db_all_returns": 1.8765364268869935,
+      "round6_useful": 28,
+      "demucs_only_useful": 2,
+      "round6_only_useful": 13,
+      "round6_median_db_all_returns": 5.3139273569649355,
+      "demucs_useful_with_shared_gate": 17,
+      "paired_median_db_round6_minus_demucs": 0.7371475851986276,
+      "paired_round6_better": 28
+    },
+    "bilingual/guitar": {
+      "positive_requests": 48,
+      "both_returned": 45,
+      "demucs_useful": 43,
+      "demucs_median_db_all_returns": 9.008782320033148,
+      "round6_useful": 36,
+      "demucs_only_useful": 11,
+      "round6_only_useful": 4,
+      "round6_median_db_all_returns": 6.073350159071035,
+      "demucs_useful_with_shared_gate": 41,
+      "paired_median_db_round6_minus_demucs": -3.6250190810930576,
+      "paired_round6_better": 10
+    },
+    "guitarset": {
+      "positive_requests": 60,
+      "both_returned": 56,
+      "demucs_useful": 56,
+      "demucs_median_db_all_returns": 10.644023313918119,
+      "round6_useful": 55,
+      "demucs_only_useful": 4,
+      "round6_only_useful": 3,
+      "round6_median_db_all_returns": 7.506344103054442,
+      "demucs_useful_with_shared_gate": 52,
+      "paired_median_db_round6_minus_demucs": -3.23755590482374,
+      "paired_round6_better": 7
+    },
+    "tinysol": {
+      "positive_requests": 84,
+      "both_returned": 78,
+      "demucs_useful": 78,
+      "demucs_median_db_all_returns": 15.366255827507366,
+      "round6_useful": 72,
+      "demucs_only_useful": 11,
+      "round6_only_useful": 5,
+      "round6_median_db_all_returns": 8.626842245151813,
+      "demucs_useful_with_shared_gate": 73,
+      "paired_median_db_round6_minus_demucs": -6.735343952707532,
+      "paired_round6_better": 9
+    },
+    "fresh": {
+      "positive_requests": 48,
+      "both_returned": 47,
+      "demucs_useful": 32,
+      "demucs_median_db_all_returns": 7.134038983387235,
+      "round6_useful": 38,
+      "demucs_only_useful": 4,
+      "round6_only_useful": 10,
+      "round6_median_db_all_returns": 5.873670643324902,
+      "demucs_useful_with_shared_gate": 32,
+      "paired_median_db_round6_minus_demucs": -1.351294829706628,
+      "paired_round6_better": 18
+    },
+    "fresh/cantonese": {
+      "positive_requests": 24,
+      "both_returned": 23,
+      "demucs_useful": 15,
+      "demucs_median_db_all_returns": 6.560084389387125,
+      "round6_useful": 17,
+      "demucs_only_useful": 2,
+      "round6_only_useful": 4,
+      "round6_median_db_all_returns": 5.414136520676262,
+      "demucs_useful_with_shared_gate": 15,
+      "paired_median_db_round6_minus_demucs": -1.0193406974741706,
+      "paired_round6_better": 10
+    },
+    "fresh/mandarin": {
+      "positive_requests": 24,
+      "both_returned": 24,
+      "demucs_useful": 17,
+      "demucs_median_db_all_returns": 8.029366799247308,
+      "round6_useful": 21,
+      "demucs_only_useful": 2,
+      "round6_only_useful": 6,
+      "round6_median_db_all_returns": 6.250472840692143,
+      "demucs_useful_with_shared_gate": 17,
+      "paired_median_db_round6_minus_demucs": -1.9253650994426383,
+      "paired_round6_better": 8
+    }
+  }
+}

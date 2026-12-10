@@ -2,6 +2,7 @@
 
 | Question | Start here |
 | --- | --- |
+| How does Voice Hunter compare with established separation models on the same recordings? | [Spoken dialogue and sung vocals](mainstream/), including results on released studio mixes and electric-guitar recordings. |
 | Which Voice Hunter version improved detection or waveform quality? | [Matched retest](retest_presence/) with accuracy, precision, recall, F1 and paired separation scores. |
 | How much guitar remains in a recovered speech stem? | [Round 6 waveform comparisons](round6/) with matched Chinese speech, held-out guitar performances and blinded listening examples. |
 | Does adaptive speech detection recover speech that the original spatial mode declined? | [Round 4 speech benchmark](round4/README.md) — held-out recognition, waveform quality and independent room tests. |

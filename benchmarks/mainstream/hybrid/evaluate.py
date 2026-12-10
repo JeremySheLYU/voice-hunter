@@ -3,13 +3,12 @@ import argparse
 import csv
 import hashlib
 import json
+from math import isfinite
 from pathlib import Path
 from statistics import median
 
-import numpy as np
-
-from benchmarks.round6.evaluation import evaluate as frozen
-from benchmarks.separation.run import sisdr
+GROUPS = ("bilingual", "guitarset", "tinysol", "fresh")
+FROZEN = Path(__file__).resolve().parents[2] / "round6/evaluation"
 
 
 def summarize(rows):
@@ -34,7 +33,11 @@ def summarize(rows):
     }
 
 
-def score_group(group, args, predict, gain_name='demucs_gain_db'):
+def score_group(group, args, predict, gain_name="demucs_gain_db"):
+    import numpy as np
+    from benchmarks.round6.evaluation import evaluate as frozen
+    from benchmarks.separation.run import sisdr
+
     frozen.verify_freeze(frozen.HERE / (group + "-freeze.json"))
     locked = {r["case"]: r for r in frozen.bilingual.read_csv(frozen.HERE / (group + "-inputs.csv"))
               if r["present"] == "True" and r["condition"] != "original"}
@@ -75,11 +78,13 @@ def score_group(group, args, predict, gain_name='demucs_gain_db'):
 def report(directory):
     by_group = {}
     all_rows = []
-    for group in frozen.GROUPS:
+    for group in GROUPS:
         path = directory / (group + "-cases.csv")
-        rows = frozen.bilingual.read_csv(path)
-        known = {r["case"]: r for r in frozen.bilingual.read_csv(frozen.HERE / "measured" / path.name)
-                 if r["present"] == "True" and r["condition"] != "original"}
+        with path.open(newline="") as stream:
+            rows = list(csv.DictReader(stream))
+        with (FROZEN / "measured" / path.name).open(newline="") as stream:
+            known = {r["case"]: r for r in csv.DictReader(stream)
+                     if r["present"] == "True" and r["condition"] != "original"}
         if len(rows) != len(known) or {r["case"] for r in rows} != set(known):
             raise ValueError(f"Incomplete or duplicate group ledger: {group}")
         for row in rows:
@@ -90,12 +95,16 @@ def report(directory):
                 raise ValueError(f"Voice Hunter result mismatch: {row['case']}")
             row["round6_gain_db"] = float(row["round6_gain_db"]) if row["round6_gain_db"] else None
             row["demucs_gain_db"] = float(row["demucs_gain_db"])
-            if not np.isfinite(row["demucs_gain_db"]):
+            if not isfinite(row["demucs_gain_db"]):
                 raise ValueError(f"Invalid Demucs score: {row['case']}")
         by_group[group] = summarize(rows)
         if group == "fresh":
             for lang in sorted({r["language"] for r in rows}):
                 by_group[group + "/" + lang] = summarize([r for r in rows if r["language"] == lang])
+        if group == "bilingual":
+            for condition in ("environment", "guitar"):
+                by_group[group + "/" + condition] = summarize(
+                    [r for r in rows if known[r["case"]]["condition"] == condition])
         all_rows.extend(rows)
     result = {"overall": summarize(all_rows), "by_group": by_group}
     (directory / "summary.json").write_text(json.dumps(result, indent=2) + "\n")
@@ -106,7 +115,7 @@ def main():
     parser.add_argument("action", choices=("score", "report"))
     parser.add_argument("--weights", type=Path)
     parser.add_argument("--out", type=Path, required=True)
-    parser.add_argument("--groups", nargs="+", choices=frozen.GROUPS, default=frozen.GROUPS)
+    parser.add_argument("--groups", nargs="+", choices=GROUPS, default=GROUPS)
     parser.add_argument("--guitar", type=Path)
     parser.add_argument("--tinysol", type=Path)
     parser.add_argument("--tinysol-metadata", type=Path)
@@ -114,8 +123,10 @@ def main():
     if args.action == "report":
         report(args.out)
         return
-    frozen.verify_freeze(frozen.HERE.parent / "candidate.json")
+    from benchmarks.round6.evaluation import evaluate as frozen
     from benchmarks.separation.hdemucs import CHECKPOINT_SHA256, load_separator
+
+    frozen.verify_freeze(frozen.HERE.parent / "candidate.json")
     if args.weights is None:
         parser.error("--weights is required when scoring")
     with args.weights.open("rb") as handle:
