@@ -1,0 +1,192 @@
+{
+  "overall": {
+    "positives": 60,
+    "negatives": 60,
+    "originals": 0,
+    "old": {
+      "tp": 56,
+      "fp": 0,
+      "fn": 4,
+      "tn": 60,
+      "accuracy": 0.9666666666666667,
+      "f1": 0.9655172413793104,
+      "original_returns": 0,
+      "useful": 2,
+      "median_returned_db": 0.14217134573057466,
+      "median_projected_level_db": -2.527779045808361,
+      "worse_than_input": 25
+    },
+    "new": {
+      "tp": 56,
+      "fp": 0,
+      "fn": 4,
+      "tn": 60,
+      "accuracy": 0.9666666666666667,
+      "f1": 0.9655172413793104,
+      "original_returns": 0,
+      "useful": 55,
+      "median_returned_db": 7.506344103054442,
+      "median_projected_level_db": -1.9373733376591078,
+      "worse_than_input": 0
+    },
+    "paired": {
+      "count": 56,
+      "median_db": 7.156192083626404,
+      "median_projected_level_delta_db": 0.5016659517028819,
+      "improvement_over_1db": 56,
+      "loss_over_1db": 0
+    }
+  },
+  "english/guitarset": {
+    "positives": 60,
+    "negatives": 60,
+    "originals": 0,
+    "old": {
+      "tp": 56,
+      "fp": 0,
+      "fn": 4,
+      "tn": 60,
+      "accuracy": 0.9666666666666667,
+      "f1": 0.9655172413793104,
+      "original_returns": 0,
+      "useful": 2,
+      "median_returned_db": 0.14217134573057466,
+      "median_projected_level_db": -2.527779045808361,
+      "worse_than_input": 25
+    },
+    "new": {
+      "tp": 56,
+      "fp": 0,
+      "fn": 4,
+      "tn": 60,
+      "accuracy": 0.9666666666666667,
+      "f1": 0.9655172413793104,
+      "original_returns": 0,
+      "useful": 55,
+      "median_returned_db": 7.506344103054442,
+      "median_projected_level_db": -1.9373733376591078,
+      "worse_than_input": 0
+    },
+    "paired": {
+      "count": 56,
+      "median_db": 7.156192083626404,
+      "median_projected_level_delta_db": 0.5016659517028819,
+      "improvement_over_1db": 56,
+      "loss_over_1db": 0
+    }
+  },
+  "english/guitarset/-6dB": {
+    "positives": 20,
+    "negatives": 20,
+    "originals": 0,
+    "old": {
+      "tp": 16,
+      "fp": 0,
+      "fn": 4,
+      "tn": 20,
+      "accuracy": 0.9,
+      "f1": 0.8888888888888888,
+      "original_returns": 0,
+      "useful": 1,
+      "median_returned_db": -0.504113015637436,
+      "median_projected_level_db": -2.9444022853125693,
+      "worse_than_input": 9
+    },
+    "new": {
+      "tp": 16,
+      "fp": 0,
+      "fn": 4,
+      "tn": 20,
+      "accuracy": 0.9,
+      "f1": 0.8888888888888888,
+      "original_returns": 0,
+      "useful": 16,
+      "median_returned_db": 8.497855372707527,
+      "median_projected_level_db": -2.8964757718214003,
+      "worse_than_input": 0
+    },
+    "paired": {
+      "count": 16,
+      "median_db": 8.519856571405967,
+      "median_projected_level_delta_db": 0.0807091098415087,
+      "improvement_over_1db": 16,
+      "loss_over_1db": 0
+    }
+  },
+  "english/guitarset/0dB": {
+    "positives": 20,
+    "negatives": 20,
+    "originals": 0,
+    "old": {
+      "tp": 20,
+      "fp": 0,
+      "fn": 0,
+      "tn": 20,
+      "accuracy": 1.0,
+      "f1": 1.0,
+      "original_returns": 0,
+      "useful": 1,
+      "median_returned_db": 0.04739146306072979,
+      "median_projected_level_db": -2.7617549007864737,
+      "worse_than_input": 9
+    },
+    "new": {
+      "tp": 20,
+      "fp": 0,
+      "fn": 0,
+      "tn": 20,
+      "accuracy": 1.0,
+      "f1": 1.0,
+      "original_returns": 0,
+      "useful": 20,
+      "median_returned_db": 7.560641672079969,
+      "median_projected_level_db": -1.9641380322456805,
+      "worse_than_input": 0
+    },
+    "paired": {
+      "count": 20,
+      "median_db": 7.5604827213738055,
+      "median_projected_level_delta_db": 0.5299133250347091,
+      "improvement_over_1db": 20,
+      "loss_over_1db": 0
+    }
+  },
+  "english/guitarset/6dB": {
+    "positives": 20,
+    "negatives": 20,
+    "originals": 0,
+    "old": {
+      "tp": 20,
+      "fp": 0,
+      "fn": 0,
+      "tn": 20,
+      "accuracy": 1.0,
+      "f1": 1.0,
+      "original_returns": 0,
+      "useful": 0,
+      "median_returned_db": 0.40707588222800384,
+      "median_projected_level_db": -2.0593122045584265,
+      "worse_than_input": 7
+    },
+    "new": {
+      "tp": 20,
+      "fp": 0,
+      "fn": 0,
+      "tn": 20,
+      "accuracy": 1.0,
+      "f1": 1.0,
+      "original_returns": 0,
+      "useful": 19,
+      "median_returned_db": 6.048671653691371,
+      "median_projected_level_db": -1.3174632742668086,
+      "worse_than_input": 0
+    },
+    "paired": {
+      "count": 20,
+      "median_db": 6.248583175684159,
+      "median_projected_level_delta_db": 0.7178988352989767,
+      "improvement_over_1db": 20,
+      "loss_over_1db": 0
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "method": "speech-music-aware",
+  "sha256": {
+    "benchmarks/round6/evaluation/guitarset-inputs.csv": "72bcb7f8cb3c346d22f6a9e2774278026ad7b60adfea69980a12d8f31ea0a65d",
+    "benchmarks/round6/evaluation/PROTOCOL.md": "a36e5f3375259fe9735c98d5f24f19510127f9bba01e6a419ec8fbe76fb04bbc",
+    "benchmarks/round6/evaluation/evaluate.py": "9baa376f3c2bc353267a17efa9d4b18129c6dfca4bd9a317bcfc33da7aca2269",
+    "benchmarks/round6/candidate.json": "f2cec3bf777826c2aaa590d2675541a6dd4f98bb438afc02098f1e135fcbb02b"
+  }
+}

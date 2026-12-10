@@ -1,0 +1,14 @@
+{
+  "method": "speech-music-aware",
+  "sha256": {
+    "benchmarks/round6/evaluation/fresh-inputs.csv": "f1faef1099d5bf1c296bfe7a3b31d1b6d19a41893ff04b8c0a5c8c0a912b9ab0",
+    "benchmarks/round6/evaluation/PROTOCOL.md": "a36e5f3375259fe9735c98d5f24f19510127f9bba01e6a419ec8fbe76fb04bbc",
+    "benchmarks/round6/evaluation/evaluate.py": "9baa376f3c2bc353267a17efa9d4b18129c6dfca4bd9a317bcfc33da7aca2269",
+    "benchmarks/round6/candidate.json": "f2cec3bf777826c2aaa590d2675541a6dd4f98bb438afc02098f1e135fcbb02b",
+    "benchmarks/round6/evaluation/fresh_speech.py": "19692a3b2318bb9d601472b7693da6e7bb78e57bba4523d2209c67f72c51a46e",
+    "benchmarks/round6/evaluation/cantonese.csv": "1bb7499ddac72c078fd3e5fc255860e9e01f3a11004f6a7f9a8c60a1fd4ba14f",
+    "benchmarks/round6/evaluation/mandarin.csv": "500ae49208a29128c88e809f6807346dc7044565ff9119b5b44d747490238497",
+    "benchmarks/round6/data/sources.py": "23f9321b67352f13a8a654edf489ef8af6e41bc7641148eb71ea6bf0cc83edc1",
+    "benchmarks/round6/data/sources.csv": "f4b06129bfe8180757e29720c70292c4154136e1a858ddea9daf732c5da8866d"
+  }
+}
