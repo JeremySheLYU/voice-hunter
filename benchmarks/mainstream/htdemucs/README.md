@@ -1,5 +1,7 @@
 # HTDemucs v4 on recorded Chinese speech with electric guitar
 
+We also evaluated this export on the [45 environmental speech and 18 sustained-singing mixtures](overlays-summary.json). Their input and reference hashes are checked against the Round 6 outputs. HTDemucs reached 3 dB on 23/45 speech mixtures and 16/18 singing mixtures. Voice Hunter reached that threshold on 32/45 and 0/18 respectively. [Per-clip scores](overlays-cases.csv) · [Reproduction script](overlays.py)
+
 Both systems receive the 48 speech-positive five-second mixtures from the frozen Cantonese and Mandarin electric-guitar test. The HTDemucs vocal stem is scored directly. The Voice Hunter Round 6 production scores are recovered from the verified per-case table. Every comparison checks the 48 kHz input and added-speech reference against their locked PCM hashes. The 24 guitar recordings recur across languages. The systems are scored on spoken voice with music, using mixtures formed from separate recordings. [Sources and mixing protocol](../../round6/evaluation/PROTOCOL.md)
 
 A useful return improves stereo SI-SDR by at least 3 dB over the input, with every spoken mixture included in the denominator. The per-case dB difference compares estimates on the cases both systems returned. The HTDemucs vocals model exports a continuous waveform and supplies no speech-presence decision for evaluating detection F1. [Scores by language and on paired returns](summary.json) · [Per-case data](cases.csv)

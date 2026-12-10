@@ -1,0 +1,22 @@
+{
+  "speech_in_environment": {
+    "checkpoint": "d05c269d0178d2a72ad484b10b11dd370193fc923201c3b27a99f848745db70a",
+    "cases": 45,
+    "htdemucs_useful": 23,
+    "htdemucs_median_gain_db": 3.0066173080613865,
+    "both_returned": 45,
+    "round6_useful": 32,
+    "round6_higher": 23,
+    "paired_median_round6_minus_htdemucs_db": 0.36929029014045234
+  },
+  "singing_in_music": {
+    "checkpoint": "d05c269d0178d2a72ad484b10b11dd370193fc923201c3b27a99f848745db70a",
+    "cases": 18,
+    "htdemucs_useful": 16,
+    "htdemucs_median_gain_db": 18.884799319280177,
+    "both_returned": 6,
+    "round6_useful": 0,
+    "round6_higher": 0,
+    "paired_median_round6_minus_htdemucs_db": -18.201868631340858
+  }
+}
