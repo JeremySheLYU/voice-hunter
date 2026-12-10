@@ -13,6 +13,7 @@ Third-party code, pretrained weights, recordings, datasets and other third-party
 | Round 4 instrumental test and measured room responses | [GuitarSet credits and CC BY 4.0 terms](benchmarks/round4/guitar/README.md#credits) · [Aachen Impulse Response Database copyright and license](round2/spatialdata/AIR_LICENSE.txt) |
 | Round 5 musical instruments and room calibration | [FSD50K and TinySOL credits](benchmarks/round5/music/README.md) · [Measured room responses and spoken references](benchmarks/round5/rooms/README.md) |
 | Round 5 Cantonese and Mandarin recordings | [Cantonese FLEURS](benchmarks/round5/cantonese/README.md) · [Mandarin FLEURS](benchmarks/round5/mandarin/README.md) · [Conversational, radio and meeting recordings](benchmarks/round5/field/README.md) |
+| Round 6 speech enhancement and evaluation | [DeepFilterNet3 upstream notice](voicehunter/models/COPYING.deepfilternet.txt) · [Instrumental performance credits](benchmarks/round6/data/) · [Chinese recording provenance](benchmarks/round6/evaluation/) |
 | Singing, speech, music and listening examples | [Source manifest](benchmarks/separation/sources.json) · [Listening examples and credits](benchmarks/separation/listen/README.md) |
 | OnAir studio multitracks | [OnAir credits and license](benchmarks/multitrack-eval/README.md) |
 

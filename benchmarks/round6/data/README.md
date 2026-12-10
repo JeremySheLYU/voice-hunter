@@ -7,7 +7,7 @@ Round 6 reserves 24 real electric-guitar performances from two previously unused
 | EGSet12 | 12 | 1 | Original compositions including pop, funk, jazz and twelve-tone playing, recorded using a microphone placed 15 cm from the guitar amplifier. The publisher describes the two stored channels as copies of one signal. |
 | University of Oslo / RITMO Multimodal Electric Guitar Data | 12 | 12 | One closing improvisation per anonymized player, recorded from the instrument's line output. The original unprocessed mono WAV retains the recorded mains and instrument noise. |
 
-The original recordings total 73 minutes and 38.9 seconds. The benchmark uses two minutes of distinct guitar excerpts across its 24 matched pairs. The twelve EGSet12 performances come from one musician, whereas each Oslo performance comes from a different player. The listening conditions span electric guitar alone and electric guitar digitally mixed with human speech. Live-room acoustics with a physical talker remain a separate test condition.
+The original recordings total 73 minutes and 38.9 seconds. The benchmark uses two minutes of distinct guitar excerpts. Each of the 24 excerpts underlies one matched pair for Cantonese and one for Mandarin. The twelve EGSet12 performances come from one musician, whereas each Oslo performance comes from a different player. The listening conditions span electric guitar alone and electric guitar digitally mixed with human speech. Live-room acoustics with a physical talker remain a separate test condition.
 
 ## Selection and verification
 

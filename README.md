@@ -31,6 +31,7 @@ Open `target.wav`, `remaining.wav`, and `remix.wav` in the output folder. The in
 | Extract a sound by example, follow two speakers, or export several named stems | [Separation modes and CLI examples](docs/usage.md#choose-a-separation-mode) |
 | Extract spoken words when both sources are near the same stereo position | [Opt-in adaptive speech mode and held-out results](benchmarks/round4/README.md) |
 | Extract speech over instruments or in rooms, and hear Cantonese and Mandarin examples | [Experimental room-aware speech mode](benchmarks/round5/README.md) |
+| Reduce instrumental accompaniment in a spoken-voice track | [Music-aware speech mode and bilingual listening comparison](benchmarks/round6/) |
 | Render a target at a headphone angle or decode an AmbiX recording | [Spatial rendering and AmbiX](docs/usage.md#spatial-rendering-and-ambix) |
 | Compare separation methods on the same inputs | [Separation benchmark](benchmarks/separation/README.md) |
 | Hear the mixture, reference vocal and both separators in sequence | [Matched listening examples](benchmarks/separation/listen/README.md) |
@@ -39,6 +40,8 @@ Open `target.wav`, `remaining.wav`, and `remix.wav` in the output folder. The in
 | Interpret the five-class scores, find per-request results, or rerun the earlier studies | [Research results and protocols](docs/evaluation.md) |
 
 ## Separation results
+
+The opt-in `speech-music-aware` mode recovered more spoken voice over guitar. On a new test with 24 genuine guitar performances mixed with previously unused Cantonese and Mandarin readings, the number of stems gaining at least 3 dB over the input rose from **1/48 to 38/48**. Speech detection stayed at 47/48. One of the 24 unique guitar-only controls triggered a speech stem under both versions. On the historical 60-case English GuitarSet test, useful stems increased from **2/60 to 55/60**. [Results and one-time model setup](benchmarks/round6/) · [Cantonese and Mandarin A/B listening samples](benchmarks/round6/listening/)
 
 The newer opt-in `speech-room-aware` mode reduced presumed speech returns on 60 instrument-only guitar excerpts from 46 to zero. It detected speech on 56 of 60 matching guitar-plus-speech mixtures, but only two estimates improved SI-SDR by at least 3 dB. On speech mixed with measured room responses, the number of stems reaching that threshold increased from 0 to 10 of 24 in a held-out lecture hall, and from 0 to 20 of 32 in the previous booth and stairway test. [Round 5 measurements, Chinese recordings and listening examples](benchmarks/round5/README.md)
 
