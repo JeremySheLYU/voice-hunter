@@ -1,0 +1,413 @@
+{
+  "protocol_sha256": "e1f5c1e0a6b70a63060c591b03da6b792f12eca3df6e85c90532a4f20459d3f1",
+  "original_inputs_verified": 96,
+  "same_positive_pcm_as_original_by_snr": {
+    "-6": 16,
+    "-9": 0,
+    "-12": 0
+  },
+  "snr_db": {
+    "-6": {
+      "both": {
+        "round5": {
+          "tp": 44,
+          "fp": 2,
+          "fn": 4,
+          "tn": 46,
+          "accuracy": 0.9375,
+          "precision": 0.9565217391304348,
+          "recall": 0.9166666666666666,
+          "f1": 0.9361702127659575,
+          "useful": 0,
+          "positives": 48,
+          "worse_than_input": 43,
+          "median_sisdri_db_among_returned": -0.9061899277569068,
+          "clean_returned": 0,
+          "clean": 0,
+          "specificity": 0.9583333333333334,
+          "triggered_unique_guitars": [
+            "oslo-p06"
+          ],
+          "unique_control_guitars": 24
+        },
+        "round6": {
+          "tp": 44,
+          "fp": 2,
+          "fn": 4,
+          "tn": 46,
+          "accuracy": 0.9375,
+          "precision": 0.9565217391304348,
+          "recall": 0.9166666666666666,
+          "f1": 0.9361702127659575,
+          "useful": 42,
+          "positives": 48,
+          "worse_than_input": 0,
+          "median_sisdri_db_among_returned": 7.314990507869954,
+          "clean_returned": 0,
+          "clean": 0,
+          "specificity": 0.9583333333333334,
+          "triggered_unique_guitars": [
+            "oslo-p06"
+          ],
+          "unique_control_guitars": 24
+        }
+      },
+      "cantonese": {
+        "round5": {
+          "tp": 22,
+          "fp": 1,
+          "fn": 2,
+          "tn": 23,
+          "accuracy": 0.9375,
+          "precision": 0.9565217391304348,
+          "recall": 0.9166666666666666,
+          "f1": 0.9361702127659575,
+          "useful": 0,
+          "positives": 24,
+          "worse_than_input": 21,
+          "median_sisdri_db_among_returned": -0.8340113308595329,
+          "clean_returned": 0,
+          "clean": 0,
+          "specificity": 0.9583333333333334,
+          "triggered_unique_guitars": [
+            "oslo-p06"
+          ],
+          "unique_control_guitars": 24
+        },
+        "round6": {
+          "tp": 22,
+          "fp": 1,
+          "fn": 2,
+          "tn": 23,
+          "accuracy": 0.9375,
+          "precision": 0.9565217391304348,
+          "recall": 0.9166666666666666,
+          "f1": 0.9361702127659575,
+          "useful": 20,
+          "positives": 24,
+          "worse_than_input": 0,
+          "median_sisdri_db_among_returned": 6.374492201910654,
+          "clean_returned": 0,
+          "clean": 0,
+          "specificity": 0.9583333333333334,
+          "triggered_unique_guitars": [
+            "oslo-p06"
+          ],
+          "unique_control_guitars": 24
+        }
+      },
+      "mandarin": {
+        "round5": {
+          "tp": 22,
+          "fp": 1,
+          "fn": 2,
+          "tn": 23,
+          "accuracy": 0.9375,
+          "precision": 0.9565217391304348,
+          "recall": 0.9166666666666666,
+          "f1": 0.9361702127659575,
+          "useful": 0,
+          "positives": 24,
+          "worse_than_input": 22,
+          "median_sisdri_db_among_returned": -1.0790730504897375,
+          "clean_returned": 0,
+          "clean": 0,
+          "specificity": 0.9583333333333334,
+          "triggered_unique_guitars": [
+            "oslo-p06"
+          ],
+          "unique_control_guitars": 24
+        },
+        "round6": {
+          "tp": 22,
+          "fp": 1,
+          "fn": 2,
+          "tn": 23,
+          "accuracy": 0.9375,
+          "precision": 0.9565217391304348,
+          "recall": 0.9166666666666666,
+          "f1": 0.9361702127659575,
+          "useful": 22,
+          "positives": 24,
+          "worse_than_input": 0,
+          "median_sisdri_db_among_returned": 7.638750571799159,
+          "clean_returned": 0,
+          "clean": 0,
+          "specificity": 0.9583333333333334,
+          "triggered_unique_guitars": [
+            "oslo-p06"
+          ],
+          "unique_control_guitars": 24
+        }
+      }
+    },
+    "-9": {
+      "both": {
+        "round5": {
+          "tp": 42,
+          "fp": 2,
+          "fn": 6,
+          "tn": 46,
+          "accuracy": 0.9166666666666666,
+          "precision": 0.9545454545454546,
+          "recall": 0.875,
+          "f1": 0.9130434782608695,
+          "useful": 0,
+          "positives": 48,
+          "worse_than_input": 42,
+          "median_sisdri_db_among_returned": -1.1307861907581422,
+          "clean_returned": 0,
+          "clean": 0,
+          "specificity": 0.9583333333333334,
+          "triggered_unique_guitars": [
+            "oslo-p06"
+          ],
+          "unique_control_guitars": 24
+        },
+        "round6": {
+          "tp": 42,
+          "fp": 2,
+          "fn": 6,
+          "tn": 46,
+          "accuracy": 0.9166666666666666,
+          "precision": 0.9545454545454546,
+          "recall": 0.875,
+          "f1": 0.9130434782608695,
+          "useful": 39,
+          "positives": 48,
+          "worse_than_input": 0,
+          "median_sisdri_db_among_returned": 6.771284719740607,
+          "clean_returned": 0,
+          "clean": 0,
+          "specificity": 0.9583333333333334,
+          "triggered_unique_guitars": [
+            "oslo-p06"
+          ],
+          "unique_control_guitars": 24
+        }
+      },
+      "cantonese": {
+        "round5": {
+          "tp": 20,
+          "fp": 1,
+          "fn": 4,
+          "tn": 23,
+          "accuracy": 0.8958333333333334,
+          "precision": 0.9523809523809523,
+          "recall": 0.8333333333333334,
+          "f1": 0.8888888888888888,
+          "useful": 0,
+          "positives": 24,
+          "worse_than_input": 20,
+          "median_sisdri_db_among_returned": -1.010702811620928,
+          "clean_returned": 0,
+          "clean": 0,
+          "specificity": 0.9583333333333334,
+          "triggered_unique_guitars": [
+            "oslo-p06"
+          ],
+          "unique_control_guitars": 24
+        },
+        "round6": {
+          "tp": 20,
+          "fp": 1,
+          "fn": 4,
+          "tn": 23,
+          "accuracy": 0.8958333333333334,
+          "precision": 0.9523809523809523,
+          "recall": 0.8333333333333334,
+          "f1": 0.8888888888888888,
+          "useful": 18,
+          "positives": 24,
+          "worse_than_input": 0,
+          "median_sisdri_db_among_returned": 6.4743366022371305,
+          "clean_returned": 0,
+          "clean": 0,
+          "specificity": 0.9583333333333334,
+          "triggered_unique_guitars": [
+            "oslo-p06"
+          ],
+          "unique_control_guitars": 24
+        }
+      },
+      "mandarin": {
+        "round5": {
+          "tp": 22,
+          "fp": 1,
+          "fn": 2,
+          "tn": 23,
+          "accuracy": 0.9375,
+          "precision": 0.9565217391304348,
+          "recall": 0.9166666666666666,
+          "f1": 0.9361702127659575,
+          "useful": 0,
+          "positives": 24,
+          "worse_than_input": 22,
+          "median_sisdri_db_among_returned": -1.52427169049865,
+          "clean_returned": 0,
+          "clean": 0,
+          "specificity": 0.9583333333333334,
+          "triggered_unique_guitars": [
+            "oslo-p06"
+          ],
+          "unique_control_guitars": 24
+        },
+        "round6": {
+          "tp": 22,
+          "fp": 1,
+          "fn": 2,
+          "tn": 23,
+          "accuracy": 0.9375,
+          "precision": 0.9565217391304348,
+          "recall": 0.9166666666666666,
+          "f1": 0.9361702127659575,
+          "useful": 21,
+          "positives": 24,
+          "worse_than_input": 0,
+          "median_sisdri_db_among_returned": 6.954049882626248,
+          "clean_returned": 0,
+          "clean": 0,
+          "specificity": 0.9583333333333334,
+          "triggered_unique_guitars": [
+            "oslo-p06"
+          ],
+          "unique_control_guitars": 24
+        }
+      }
+    },
+    "-12": {
+      "both": {
+        "round5": {
+          "tp": 36,
+          "fp": 2,
+          "fn": 12,
+          "tn": 46,
+          "accuracy": 0.8541666666666666,
+          "precision": 0.9473684210526315,
+          "recall": 0.75,
+          "f1": 0.8372093023255814,
+          "useful": 0,
+          "positives": 48,
+          "worse_than_input": 36,
+          "median_sisdri_db_among_returned": -1.4328829036763508,
+          "clean_returned": 0,
+          "clean": 0,
+          "specificity": 0.9583333333333334,
+          "triggered_unique_guitars": [
+            "oslo-p06"
+          ],
+          "unique_control_guitars": 24
+        },
+        "round6": {
+          "tp": 36,
+          "fp": 2,
+          "fn": 12,
+          "tn": 46,
+          "accuracy": 0.8541666666666666,
+          "precision": 0.9473684210526315,
+          "recall": 0.75,
+          "f1": 0.8372093023255814,
+          "useful": 31,
+          "positives": 48,
+          "worse_than_input": 1,
+          "median_sisdri_db_among_returned": 5.504113579935353,
+          "clean_returned": 0,
+          "clean": 0,
+          "specificity": 0.9583333333333334,
+          "triggered_unique_guitars": [
+            "oslo-p06"
+          ],
+          "unique_control_guitars": 24
+        }
+      },
+      "cantonese": {
+        "round5": {
+          "tp": 17,
+          "fp": 1,
+          "fn": 7,
+          "tn": 23,
+          "accuracy": 0.8333333333333334,
+          "precision": 0.9444444444444444,
+          "recall": 0.7083333333333334,
+          "f1": 0.8095238095238095,
+          "useful": 0,
+          "positives": 24,
+          "worse_than_input": 17,
+          "median_sisdri_db_among_returned": -1.4145101584997803,
+          "clean_returned": 0,
+          "clean": 0,
+          "specificity": 0.9583333333333334,
+          "triggered_unique_guitars": [
+            "oslo-p06"
+          ],
+          "unique_control_guitars": 24
+        },
+        "round6": {
+          "tp": 17,
+          "fp": 1,
+          "fn": 7,
+          "tn": 23,
+          "accuracy": 0.8333333333333334,
+          "precision": 0.9444444444444444,
+          "recall": 0.7083333333333334,
+          "f1": 0.8095238095238095,
+          "useful": 13,
+          "positives": 24,
+          "worse_than_input": 1,
+          "median_sisdri_db_among_returned": 5.5344237229940925,
+          "clean_returned": 0,
+          "clean": 0,
+          "specificity": 0.9583333333333334,
+          "triggered_unique_guitars": [
+            "oslo-p06"
+          ],
+          "unique_control_guitars": 24
+        }
+      },
+      "mandarin": {
+        "round5": {
+          "tp": 19,
+          "fp": 1,
+          "fn": 5,
+          "tn": 23,
+          "accuracy": 0.875,
+          "precision": 0.95,
+          "recall": 0.7916666666666666,
+          "f1": 0.8636363636363636,
+          "useful": 0,
+          "positives": 24,
+          "worse_than_input": 19,
+          "median_sisdri_db_among_returned": -2.4812259603964275,
+          "clean_returned": 0,
+          "clean": 0,
+          "specificity": 0.9583333333333334,
+          "triggered_unique_guitars": [
+            "oslo-p06"
+          ],
+          "unique_control_guitars": 24
+        },
+        "round6": {
+          "tp": 19,
+          "fp": 1,
+          "fn": 5,
+          "tn": 23,
+          "accuracy": 0.875,
+          "precision": 0.95,
+          "recall": 0.7916666666666666,
+          "f1": 0.8636363636363636,
+          "useful": 18,
+          "positives": 24,
+          "worse_than_input": 0,
+          "median_sisdri_db_among_returned": 5.428510747245702,
+          "clean_returned": 0,
+          "clean": 0,
+          "specificity": 0.9583333333333334,
+          "triggered_unique_guitars": [
+            "oslo-p06"
+          ],
+          "unique_control_guitars": 24
+        }
+      }
+    }
+  }
+}

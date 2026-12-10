@@ -25,6 +25,14 @@ The [same-input version comparison](history/) tests v0.3, Round 4, Round 5 and R
 
 The earliest mode declined every request on these identical-channel clips. It uses stereo position to extract a source. Moving from Round 4 to Round 5 reduced the number of distinct guitar performances triggering a false speech return from 9 to 1. Moving from Round 5 to Round 6 raised the median paired SI-SDR improvement by 6.77 dB on the 47 spoken mixtures receiving both estimates.
 
+## Quiet voices
+
+Each of the same 48 Cantonese and Mandarin speech recordings was mixed with its assigned guitar at three fixed levels. Rounds 5 and 6 returned the same 44/48 voices at −6 dB, 42/48 at −9 dB and 36/48 at −12 dB. Round 5 yielded no useful stems at these three levels. Round 6 yielded 42/48, 39/48 and 31/48, respectively. At −12 dB, twelve voices were missed and another five were returned below the 3 dB improvement threshold. The two lower levels are newly rendered conditions on the same recordings. [Prespecified quiet-speech test and per-language results](quiet/)
+
+## Reverberation and recorded conversations
+
+With the same speech and environmental sounds rendered through measured responses from a lecture hall, sound booth and stairway, speech-detection F1 reached 0.1231 in Round 4 and 0.9818 in Rounds 5 and 6. Useful stems rose from 0/56 to 30/56 to 33/56. The three additional Round 6 successes come from two reused voice/background pairs. On 14 excerpts from recorded Cantonese dialogues, radio, a monologue and Mandarin meetings, speech coverage went from 7/14 to 14/14 to 14/14. These recordings lack an isolated speech reference. The two latest versions returned identical waveforms on all 14. [Room and field replay](rooms/)
+
 ## Original five-class acceptance test
 
 The original acceptance test includes guitar, piano, speech, train and wind. Its 90% accuracy and positive-class F1 targets apply to both continuous and intermittent overlap. We replayed its 60 source recordings and all 240 five-class requests. [Original protocol and per-request retest results](legacy/)
