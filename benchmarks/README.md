@@ -2,6 +2,7 @@
 
 | Question | Start here |
 | --- | --- |
+| Which Voice Hunter version improved detection or waveform quality? | [Matched retest](retest_presence/) with accuracy, precision, recall, F1 and paired separation scores. |
 | How much guitar remains in a recovered speech stem? | [Round 6 waveform comparisons](round6/) with matched Chinese speech, held-out guitar performances and blinded listening examples. |
 | Does adaptive speech detection recover speech that the original spatial mode declined? | [Round 4 speech benchmark](round4/README.md) — held-out recognition, waveform quality and independent room tests. |
 | How often does music trigger a speech track? Can the extractor recover speech in rooms and Chinese recordings? | [Round 5](round5/README.md) compares speech detection and separation on instruments, measured room responses, Cantonese and Mandarin. |

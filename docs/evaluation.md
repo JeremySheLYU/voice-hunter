@@ -1,5 +1,7 @@
 # Evaluation
 
+The [matched retest](../benchmarks/retest_presence/) replays the original five-class and later speech benchmarks. Four versions also process identical Chinese speech and electric-guitar recordings for a direct comparison.
+
 For the current separation comparison, see the [paired benchmark](../benchmarks/separation/README.md) and its [recording manifest and licenses](../benchmarks/data/README.md). The historical studies below tested different tasks. Each result is linked to the protocol or data that defines its denominator.
 
 ## Five-class model
