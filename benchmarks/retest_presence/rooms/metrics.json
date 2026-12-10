@@ -1,0 +1,200 @@
+{
+  "matched_requests": 126,
+  "paired_replay_csv_sha256": "9d32fe8751ec7b8e377cfc99f4c626b80a7fcef3eaa49819e86616f078fbf3b9",
+  "round5_round6_sample_identical_returns": {
+    "lecture": 21,
+    "all-rooms": 49,
+    "booth": 7,
+    "stairway": 21,
+    "field-yue": 5,
+    "all-field": 14,
+    "field-cmn": 6,
+    "paired-mandarin": 3
+  },
+  "scores": {
+    "lecture": {
+      "speech-adaptive": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 24,
+        "tn": 23,
+        "accuracy": 0.4791666666666667,
+        "f1": 0.0,
+        "useful": 0,
+        "speech_mixtures": 24
+      },
+      "speech-room-aware": {
+        "tp": 22,
+        "fp": 0,
+        "fn": 2,
+        "tn": 24,
+        "accuracy": 0.9583333333333334,
+        "f1": 0.9565217391304348,
+        "useful": 10,
+        "speech_mixtures": 24
+      },
+      "speech-music-aware": {
+        "tp": 22,
+        "fp": 0,
+        "fn": 2,
+        "tn": 24,
+        "accuracy": 0.9583333333333334,
+        "f1": 0.9565217391304348,
+        "useful": 11,
+        "speech_mixtures": 24
+      }
+    },
+    "all-rooms": {
+      "speech-adaptive": {
+        "tp": 4,
+        "fp": 5,
+        "fn": 52,
+        "tn": 51,
+        "accuracy": 0.49107142857142855,
+        "f1": 0.12307692307692308,
+        "useful": 0,
+        "speech_mixtures": 56
+      },
+      "speech-room-aware": {
+        "tp": 54,
+        "fp": 0,
+        "fn": 2,
+        "tn": 56,
+        "accuracy": 0.9821428571428571,
+        "f1": 0.9818181818181818,
+        "useful": 30,
+        "speech_mixtures": 56
+      },
+      "speech-music-aware": {
+        "tp": 54,
+        "fp": 0,
+        "fn": 2,
+        "tn": 56,
+        "accuracy": 0.9821428571428571,
+        "f1": 0.9818181818181818,
+        "useful": 33,
+        "speech_mixtures": 56
+      }
+    },
+    "booth": {
+      "speech-adaptive": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 8,
+        "tn": 6,
+        "accuracy": 0.375,
+        "f1": 0.0,
+        "useful": 0,
+        "speech_mixtures": 8
+      },
+      "speech-room-aware": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "tn": 8,
+        "accuracy": 1.0,
+        "f1": 1.0,
+        "useful": 5,
+        "speech_mixtures": 8
+      },
+      "speech-music-aware": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "tn": 8,
+        "accuracy": 1.0,
+        "f1": 1.0,
+        "useful": 6,
+        "speech_mixtures": 8
+      }
+    },
+    "stairway": {
+      "speech-adaptive": {
+        "tp": 4,
+        "fp": 2,
+        "fn": 20,
+        "tn": 22,
+        "accuracy": 0.5416666666666666,
+        "f1": 0.26666666666666666,
+        "useful": 0,
+        "speech_mixtures": 24
+      },
+      "speech-room-aware": {
+        "tp": 24,
+        "fp": 0,
+        "fn": 0,
+        "tn": 24,
+        "accuracy": 1.0,
+        "f1": 1.0,
+        "useful": 15,
+        "speech_mixtures": 24
+      },
+      "speech-music-aware": {
+        "tp": 24,
+        "fp": 0,
+        "fn": 0,
+        "tn": 24,
+        "accuracy": 1.0,
+        "f1": 1.0,
+        "useful": 16,
+        "speech_mixtures": 24
+      }
+    },
+    "field-yue": {
+      "speech-adaptive": {
+        "positive_windows": 5,
+        "speech_returns": 0
+      },
+      "speech-room-aware": {
+        "positive_windows": 5,
+        "speech_returns": 5
+      },
+      "speech-music-aware": {
+        "positive_windows": 5,
+        "speech_returns": 5
+      }
+    },
+    "all-field": {
+      "speech-adaptive": {
+        "positive_windows": 14,
+        "speech_returns": 7
+      },
+      "speech-room-aware": {
+        "positive_windows": 14,
+        "speech_returns": 14
+      },
+      "speech-music-aware": {
+        "positive_windows": 14,
+        "speech_returns": 14
+      }
+    },
+    "field-cmn": {
+      "speech-adaptive": {
+        "positive_windows": 6,
+        "speech_returns": 6
+      },
+      "speech-room-aware": {
+        "positive_windows": 6,
+        "speech_returns": 6
+      },
+      "speech-music-aware": {
+        "positive_windows": 6,
+        "speech_returns": 6
+      }
+    },
+    "paired-mandarin": {
+      "speech-adaptive": {
+        "positive_windows": 3,
+        "speech_returns": 1
+      },
+      "speech-room-aware": {
+        "positive_windows": 3,
+        "speech_returns": 3
+      },
+      "speech-music-aware": {
+        "positive_windows": 3,
+        "speech_returns": 3
+      }
+    }
+  }
+}
