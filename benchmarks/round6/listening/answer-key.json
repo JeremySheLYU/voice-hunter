@@ -1,0 +1,18 @@
+{
+  "cantonese": {
+    "A": "speech-room-aware",
+    "B": "speech-music-aware",
+    "common_gain": 1,
+    "preview_sha256": "d56b39f15e49b678b279cd22105d59ea7c5b493a05555b9018ea652e6c617023",
+    "mixture_pcm_sha256": "13ea7b6c6116c6b79f8925d223c5c04cfe609e35838fd3ec55090b0326966e22",
+    "reference_pcm_sha256": "8df39843a434efafe734353382ac8f153f127fb0d67f7ee9167d53783c917eb3"
+  },
+  "mandarin": {
+    "A": "speech-music-aware",
+    "B": "speech-room-aware",
+    "common_gain": 1,
+    "preview_sha256": "68f17a51209dd43f0a008082b9b2802974a148ed9dfea602ee1c3480659d403b",
+    "mixture_pcm_sha256": "b707361fe83a6dfd6ad4d655e9251ba6efcc34bbeac761af39e93f4d2c81c176",
+    "reference_pcm_sha256": "9c99ecaf209972d0a8e035c673065d90e4872fe2c8a26c48c2d2c88646410807"
+  }
+}

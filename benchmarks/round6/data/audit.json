@@ -1,0 +1,18 @@
+{
+  "files": 24,
+  "unique_center_pcm": 24,
+  "prior_catalog_hashes": 1937,
+  "prior_catalog_matches": 0,
+  "minimum_center_rms_dbfs": -44.18,
+  "catalogs": [
+    "benchmarks/separation/sources.json",
+    "benchmarks/multitrack-eval/sources.json",
+    "round2/stereo/manifest.json",
+    "round3/data/native.json",
+    "round3/data/train.json",
+    "round3/data/test.json",
+    "benchmarks/round4/guitar/sources.csv",
+    "benchmarks/round5/music/measured/instrument-sources.csv",
+    "benchmarks/round5/music/measured/tinysol-cases.csv"
+  ]
+}

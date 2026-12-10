@@ -1,0 +1,49 @@
+{
+  "case": {
+    "language": "cantonese",
+    "index": 1,
+    "source_id": "fleurs-yue-9078274551335360307",
+    "prompt_id": "1848",
+    "source_sha256": "7741bfbffeead1a9123aef4ed355a0ba8479df78773b0821befe58591beda629",
+    "condition": "guitar",
+    "snr_db": 0,
+    "background_sha256": "641614acb515ca353d65d2efd138dc238e019f1c0cfcd6cff60ab1dc5b3630a2",
+    "background_id": "03_BN3-154-E_comp_mic.wav",
+    "present": true
+  },
+  "sources": {
+    "speech": {
+      "source_id": "fleurs-yue-9078274551335360307",
+      "language": "yue-Hant-HK",
+      "filename": "9078274551335360307.wav",
+      "duration_s": "13.80000",
+      "speaker_id": "",
+      "gender": "male",
+      "prompt_id": "1848",
+      "sha256": "7741bfbffeead1a9123aef4ed355a0ba8479df78773b0821befe58591beda629",
+      "split": "test",
+      "sample_rate": "16000",
+      "frames": "220800",
+      "source_url": "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/yue_hant_hk/audio/test.tar.gz",
+      "archive_member": "test/9078274551335360307.wav",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "speech_guide": "benchmarks/round5/cantonese/README.md",
+    "background": {
+      "member": "03_BN3-154-E_comp_mic.wav",
+      "player": "03",
+      "style": "bossa nova",
+      "mode": "comp",
+      "lead_sheet": "BN3-154-E",
+      "original_frames": "1099501",
+      "sample_rate": "44100",
+      "channels": "1",
+      "sha256": "641614acb515ca353d65d2efd138dc238e019f1c0cfcd6cff60ab1dc5b3630a2",
+      "license": "CC BY 4.0",
+      "selected": "0"
+    },
+    "background_guide": "benchmarks/round4/guitar/README.md"
+  },
+  "license": "CC BY 4.0",
+  "processing": "Original five-second test mixture; two speech estimates and the known added reference. Common peak headroom and half-second section gaps. 128 kb/s MP3."
+}

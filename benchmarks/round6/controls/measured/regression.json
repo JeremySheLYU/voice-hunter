@@ -1,0 +1,82 @@
+{
+  "booth-stairway": {
+    "positive": 32,
+    "negative": 32,
+    "old": {
+      "true_returns": 32,
+      "false_returns": 0,
+      "useful": 20
+    },
+    "new": {
+      "true_returns": 32,
+      "false_returns": 0,
+      "useful": 22
+    },
+    "both_returned": 32,
+    "bit_identical_speech": 28
+  },
+  "field-cmn": {
+    "positive": 6,
+    "negative": 0,
+    "old": {
+      "true_returns": 6,
+      "false_returns": 0,
+      "useful": null
+    },
+    "new": {
+      "true_returns": 6,
+      "false_returns": 0,
+      "useful": null
+    },
+    "both_returned": 6,
+    "bit_identical_speech": 6
+  },
+  "field-yue": {
+    "positive": 5,
+    "negative": 0,
+    "old": {
+      "true_returns": 5,
+      "false_returns": 0,
+      "useful": null
+    },
+    "new": {
+      "true_returns": 5,
+      "false_returns": 0,
+      "useful": null
+    },
+    "both_returned": 5,
+    "bit_identical_speech": 5
+  },
+  "lecture": {
+    "positive": 24,
+    "negative": 24,
+    "old": {
+      "true_returns": 22,
+      "false_returns": 0,
+      "useful": 10
+    },
+    "new": {
+      "true_returns": 22,
+      "false_returns": 0,
+      "useful": 11
+    },
+    "both_returned": 22,
+    "bit_identical_speech": 21
+  },
+  "paired-mandarin": {
+    "positive": 3,
+    "negative": 0,
+    "old": {
+      "true_returns": 3,
+      "false_returns": 0,
+      "useful": null
+    },
+    "new": {
+      "true_returns": 3,
+      "false_returns": 0,
+      "useful": null
+    },
+    "both_returned": 3,
+    "bit_identical_speech": 3
+  }
+}

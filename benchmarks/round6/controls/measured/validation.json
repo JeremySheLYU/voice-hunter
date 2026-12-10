@@ -1,0 +1,47 @@
+{
+  "input-copy": {
+    "positive_requests": 27,
+    "returned": 27,
+    "useful_all_positives": 0,
+    "worse_than_mixture": 0,
+    "median_sisdri_db": 0.0,
+    "median_error_energy_improvement_db": 0.0,
+    "median_target_projection_gain_db": -0.012316681877659077
+  },
+  "rnnoise": {
+    "positive_requests": 27,
+    "returned": 27,
+    "useful_all_positives": 10,
+    "worse_than_mixture": 8,
+    "median_sisdri_db": 2.0039302725946184,
+    "median_error_energy_improvement_db": 2.899408905689401,
+    "median_target_projection_gain_db": -0.8308267018794384
+  },
+  "speech-room-aware": {
+    "positive_requests": 27,
+    "returned": 26,
+    "useful_all_positives": 8,
+    "worse_than_mixture": 8,
+    "median_sisdri_db": 1.7158201076589936,
+    "median_error_energy_improvement_db": 3.363064372724316,
+    "median_target_projection_gain_db": -2.7787888314690554
+  },
+  "oracle-wiener": {
+    "positive_requests": 27,
+    "returned": 27,
+    "useful_all_positives": 27,
+    "worse_than_mixture": 0,
+    "median_sisdri_db": 13.79933774887911,
+    "median_error_energy_improvement_db": 14.035534426921867,
+    "median_target_projection_gain_db": -0.456677468520965
+  },
+  "speech-music-aware": {
+    "positive_requests": 27,
+    "returned": 26,
+    "useful_all_positives": 23,
+    "worse_than_mixture": 0,
+    "median_sisdri_db": 5.765382108928412,
+    "median_error_energy_improvement_db": 6.1245373255900635,
+    "median_target_projection_gain_db": -3.244983666463056
+  }
+}
