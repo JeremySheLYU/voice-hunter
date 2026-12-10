@@ -1,0 +1,172 @@
+{
+  "later_replay": {
+    "cases": 96,
+    "replay_csv_sha256": "5de1d8bd2cb1eedf088c355060efc55541d59147ddf34c6f4e196b38cf639ec7",
+    "round6_csv_sha256": "5de1d8bd2cb1eedf088c355060efc55541d59147ddf34c6f4e196b38cf639ec7",
+    "maximum_absolute_difference_db": 0.0
+  },
+  "metrics": {
+    "overall": {
+      "five-events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 48,
+        "tn": 48,
+        "accuracy": 0.5,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "useful_stems": 0,
+        "speech_mixtures": 48,
+        "median_returned_positive_sisdri_db": null
+      },
+      "speech-adaptive": {
+        "tp": 47,
+        "fp": 18,
+        "fn": 1,
+        "tn": 30,
+        "accuracy": 0.8020833333333334,
+        "precision": 0.7230769230769231,
+        "recall": 0.9791666666666666,
+        "f1": 0.831858407079646,
+        "useful_stems": 1,
+        "speech_mixtures": 48,
+        "median_returned_positive_sisdri_db": -0.8165202204361925
+      },
+      "speech-room-aware": {
+        "tp": 47,
+        "fp": 2,
+        "fn": 1,
+        "tn": 46,
+        "accuracy": 0.96875,
+        "precision": 0.9591836734693877,
+        "recall": 0.9791666666666666,
+        "f1": 0.9690721649484536,
+        "useful_stems": 1,
+        "speech_mixtures": 48,
+        "median_returned_positive_sisdri_db": -0.6325102218811237
+      },
+      "speech-music-aware": {
+        "tp": 47,
+        "fp": 2,
+        "fn": 1,
+        "tn": 46,
+        "accuracy": 0.96875,
+        "precision": 0.9591836734693877,
+        "recall": 0.9791666666666666,
+        "f1": 0.9690721649484536,
+        "useful_stems": 38,
+        "speech_mixtures": 48,
+        "median_returned_positive_sisdri_db": 5.873670643324902
+      }
+    },
+    "cantonese": {
+      "five-events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 24,
+        "tn": 24,
+        "accuracy": 0.5,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "useful_stems": 0,
+        "speech_mixtures": 24,
+        "median_returned_positive_sisdri_db": null
+      },
+      "speech-adaptive": {
+        "tp": 23,
+        "fp": 9,
+        "fn": 1,
+        "tn": 15,
+        "accuracy": 0.7916666666666666,
+        "precision": 0.71875,
+        "recall": 0.9583333333333334,
+        "f1": 0.8214285714285714,
+        "useful_stems": 0,
+        "speech_mixtures": 24,
+        "median_returned_positive_sisdri_db": -0.8286934766916021
+      },
+      "speech-room-aware": {
+        "tp": 23,
+        "fp": 1,
+        "fn": 1,
+        "tn": 23,
+        "accuracy": 0.9583333333333334,
+        "precision": 0.9583333333333334,
+        "recall": 0.9583333333333334,
+        "f1": 0.9583333333333334,
+        "useful_stems": 0,
+        "speech_mixtures": 24,
+        "median_returned_positive_sisdri_db": -0.8165202204361925
+      },
+      "speech-music-aware": {
+        "tp": 23,
+        "fp": 1,
+        "fn": 1,
+        "tn": 23,
+        "accuracy": 0.9583333333333334,
+        "precision": 0.9583333333333334,
+        "recall": 0.9583333333333334,
+        "f1": 0.9583333333333334,
+        "useful_stems": 17,
+        "speech_mixtures": 24,
+        "median_returned_positive_sisdri_db": 5.414136520676262
+      }
+    },
+    "mandarin": {
+      "five-events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 24,
+        "tn": 24,
+        "accuracy": 0.5,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "useful_stems": 0,
+        "speech_mixtures": 24,
+        "median_returned_positive_sisdri_db": null
+      },
+      "speech-adaptive": {
+        "tp": 24,
+        "fp": 9,
+        "fn": 0,
+        "tn": 15,
+        "accuracy": 0.8125,
+        "precision": 0.7272727272727273,
+        "recall": 1.0,
+        "f1": 0.8421052631578947,
+        "useful_stems": 1,
+        "speech_mixtures": 24,
+        "median_returned_positive_sisdri_db": -0.621501934738512
+      },
+      "speech-room-aware": {
+        "tp": 24,
+        "fp": 1,
+        "fn": 0,
+        "tn": 23,
+        "accuracy": 0.9791666666666666,
+        "precision": 0.96,
+        "recall": 1.0,
+        "f1": 0.9795918367346939,
+        "useful_stems": 1,
+        "speech_mixtures": 24,
+        "median_returned_positive_sisdri_db": -0.621501934738512
+      },
+      "speech-music-aware": {
+        "tp": 24,
+        "fp": 1,
+        "fn": 0,
+        "tn": 23,
+        "accuracy": 0.9791666666666666,
+        "precision": 0.96,
+        "recall": 1.0,
+        "f1": 0.9795918367346939,
+        "useful_stems": 21,
+        "speech_mixtures": 24,
+        "median_returned_positive_sisdri_db": 6.250472840692143
+      }
+    }
+  }
+}
