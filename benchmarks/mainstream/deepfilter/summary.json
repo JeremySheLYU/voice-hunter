@@ -1,0 +1,88 @@
+{
+  "overall": {
+    "positive_requests": 288,
+    "deepfilter_useful": 261,
+    "round6_useful": 229,
+    "deepfilter_median_gain_db": 8.613397492170149,
+    "round6_median_gain_db": 6.85781769943611,
+    "both_returned": 269,
+    "median_paired_round6_minus_deepfilter_db": -1.3224779454813458,
+    "round6_higher": 39,
+    "deepfilter_higher": 230,
+    "jointly_returned_deepfilter_useful": 243
+  },
+  "cohorts": {
+    "fresh": {
+      "positive_requests": 48,
+      "deepfilter_useful": 38,
+      "round6_useful": 38,
+      "deepfilter_median_gain_db": 6.454991104058523,
+      "round6_median_gain_db": 5.873670643324902,
+      "both_returned": 47,
+      "median_paired_round6_minus_deepfilter_db": -0.8894691632309559,
+      "round6_higher": 13,
+      "deepfilter_higher": 34,
+      "jointly_returned_deepfilter_useful": 37
+    },
+    "fresh/cantonese": {
+      "positive_requests": 24,
+      "deepfilter_useful": 17,
+      "round6_useful": 17,
+      "deepfilter_median_gain_db": 6.123745516768995,
+      "round6_median_gain_db": 5.414136520676262,
+      "both_returned": 23,
+      "median_paired_round6_minus_deepfilter_db": -0.7089656219012808,
+      "round6_higher": 6,
+      "deepfilter_higher": 17,
+      "jointly_returned_deepfilter_useful": 16
+    },
+    "fresh/mandarin": {
+      "positive_requests": 24,
+      "deepfilter_useful": 21,
+      "round6_useful": 21,
+      "deepfilter_median_gain_db": 7.406443416537289,
+      "round6_median_gain_db": 6.250472840692143,
+      "both_returned": 24,
+      "median_paired_round6_minus_deepfilter_db": -1.233105172960026,
+      "round6_higher": 7,
+      "deepfilter_higher": 17,
+      "jointly_returned_deepfilter_useful": 21
+    },
+    "bilingual": {
+      "positive_requests": 96,
+      "deepfilter_useful": 84,
+      "round6_useful": 64,
+      "deepfilter_median_gain_db": 7.860840214043145,
+      "round6_median_gain_db": 5.658820197630233,
+      "both_returned": 88,
+      "median_paired_round6_minus_deepfilter_db": -1.5092850430474822,
+      "round6_higher": 11,
+      "deepfilter_higher": 77,
+      "jointly_returned_deepfilter_useful": 76
+    },
+    "guitarset": {
+      "positive_requests": 60,
+      "deepfilter_useful": 57,
+      "round6_useful": 55,
+      "deepfilter_median_gain_db": 8.629990564021304,
+      "round6_median_gain_db": 7.506344103054442,
+      "both_returned": 56,
+      "median_paired_round6_minus_deepfilter_db": -1.124671948315875,
+      "round6_higher": 6,
+      "deepfilter_higher": 50,
+      "jointly_returned_deepfilter_useful": 54
+    },
+    "tinysol": {
+      "positive_requests": 84,
+      "deepfilter_useful": 82,
+      "round6_useful": 72,
+      "deepfilter_median_gain_db": 10.75282285584574,
+      "round6_median_gain_db": 8.626842245151813,
+      "both_returned": 78,
+      "median_paired_round6_minus_deepfilter_db": -1.7657807069605873,
+      "round6_higher": 9,
+      "deepfilter_higher": 69,
+      "jointly_returned_deepfilter_useful": 76
+    }
+  }
+}
