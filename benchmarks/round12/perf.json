@@ -1,0 +1,726 @@
+{
+  "os": "Darwin",
+  "release": "27.2.1",
+  "machine": "arm64",
+  "python": "3.14.3",
+  "numpy": "2.5.5",
+  "onnxruntime": "1.32.0",
+  "repeats": 8,
+  "clip_seconds": 5,
+  "input_sha256": {
+    "env11-01-main": "4d45df033a2f7a4408d4c3b17b97faf696b78c2887bc1e0ce663478f6409364c",
+    "env11-06-main": "c15b88e13a813c893a2f738492db13cfbd218abab17742d893a450e0166e9295",
+    "env11-07-extreme": "ecc024dcbc4f2d551f61968411e66f6debe063c36d3423fa46362e984b5d3e81",
+    "env11-10-stress": "383526925bc63f8647db8ce9fe89ddc8c6a2543cf4afe37ad1d8092a48963ef8",
+    "env11-30-extreme": "3afe23054c911400bc3a2abc5c916f71da09b9af546f8f36b152423c0e785532",
+    "env11-04-control": "a0aca27d8c13f6d78b91d94ae6d6674bf3b6056403029f91ca1d24f2201e0d02",
+    "env11-08-control": "6eeffa17f3a6b0d7531bfe252addc41437d185aee5012666d0d87dc7fd513e96",
+    "R8002-65000": "b066442c5581c5e8291c5442ca7571744651c5b8741b58b838e868ed241a7939"
+  },
+  "weight_bytes": {
+    "DeepFilterNet3_onnx.tar.gz": 7983136,
+    "htdemucs_fp16weights.onnx": 165612636,
+    "speech_music_router.npz": 4900,
+    "speech_gate_music_v2.npz": 4900,
+    "yamnet.onnx": 16093355,
+    "silero_vad_16k_op15.onnx": 1250932
+  },
+  "profiles": {
+    "df3": {
+      "first_ms": 94.88,
+      "cases": {
+        "env11-01-main": {
+          "route": "df3",
+          "warm_ms": [
+            36.531,
+            35.773,
+            45.057,
+            41.456,
+            36.715,
+            39.787,
+            37.833,
+            38.086
+          ],
+          "median_ms": 37.959,
+          "rtf": 0.00759,
+          "calls": {
+            "df3_enc": 1,
+            "yamnet": 0,
+            "vad_calls": 0,
+            "repeated_yamnet_inputs": 0
+          }
+        },
+        "env11-06-main": {
+          "route": "df3",
+          "warm_ms": [
+            35.036,
+            35.495,
+            43.84,
+            42.347,
+            38.103,
+            38.107,
+            38.408,
+            38.055
+          ],
+          "median_ms": 38.105,
+          "rtf": 0.00762,
+          "calls": {
+            "df3_enc": 1,
+            "yamnet": 0,
+            "vad_calls": 0,
+            "repeated_yamnet_inputs": 0
+          }
+        },
+        "env11-07-extreme": {
+          "route": "df3",
+          "warm_ms": [
+            34.924,
+            36.639,
+            41.971,
+            42.418,
+            37.953,
+            39.692,
+            38.389,
+            38.537
+          ],
+          "median_ms": 38.463,
+          "rtf": 0.00769,
+          "calls": {
+            "df3_enc": 1,
+            "yamnet": 0,
+            "vad_calls": 0,
+            "repeated_yamnet_inputs": 0
+          }
+        },
+        "env11-10-stress": {
+          "route": "df3",
+          "warm_ms": [
+            39.931,
+            36.816,
+            43.202,
+            41.423,
+            38.199,
+            39.553,
+            38.587,
+            38.447
+          ],
+          "median_ms": 39.07,
+          "rtf": 0.00781,
+          "calls": {
+            "df3_enc": 1,
+            "yamnet": 0,
+            "vad_calls": 0,
+            "repeated_yamnet_inputs": 0
+          }
+        },
+        "env11-30-extreme": {
+          "route": "df3",
+          "warm_ms": [
+            41.582,
+            36.986,
+            43.665,
+            41.805,
+            38.152,
+            39.734,
+            38.379,
+            40.525
+          ],
+          "median_ms": 40.13,
+          "rtf": 0.00803,
+          "calls": {
+            "df3_enc": 1,
+            "yamnet": 0,
+            "vad_calls": 0,
+            "repeated_yamnet_inputs": 0
+          }
+        },
+        "env11-04-control": {
+          "route": "df3",
+          "warm_ms": [
+            36.605,
+            36.029,
+            102.043,
+            42.006,
+            36.752,
+            39.14,
+            38.03,
+            41.556
+          ],
+          "median_ms": 38.585,
+          "rtf": 0.00772,
+          "calls": {
+            "df3_enc": 1,
+            "yamnet": 0,
+            "vad_calls": 0,
+            "repeated_yamnet_inputs": 0
+          }
+        },
+        "env11-08-control": {
+          "route": "df3",
+          "warm_ms": [
+            35.027,
+            35.689,
+            54.938,
+            41.359,
+            36.914,
+            37.791,
+            38.183,
+            40.764
+          ],
+          "median_ms": 37.987,
+          "rtf": 0.0076,
+          "calls": {
+            "df3_enc": 1,
+            "yamnet": 0,
+            "vad_calls": 0,
+            "repeated_yamnet_inputs": 0
+          }
+        },
+        "R8002-65000": {
+          "route": "df3",
+          "warm_ms": [
+            34.79,
+            35.643,
+            44.936,
+            40.759,
+            37.536,
+            38.455,
+            38.319,
+            38.816
+          ],
+          "median_ms": 38.387,
+          "rtf": 0.00768,
+          "calls": {
+            "df3_enc": 1,
+            "yamnet": 0,
+            "vad_calls": 0,
+            "repeated_yamnet_inputs": 0
+          }
+        }
+      },
+      "peak_rss_mib": 229.38
+    },
+    "vad-only": {
+      "first_ms": 22.637,
+      "cases": {
+        "env11-01-main": {
+          "route": "vad-only",
+          "warm_ms": [
+            16.255,
+            17.727,
+            17.424,
+            19.88,
+            18.718,
+            18.89,
+            18.598,
+            18.78
+          ],
+          "median_ms": 18.658,
+          "rtf": 0.00373,
+          "calls": {
+            "df3_enc": 0,
+            "yamnet": 0,
+            "vad_calls": 157,
+            "repeated_yamnet_inputs": 0
+          }
+        },
+        "env11-06-main": {
+          "route": "vad-only",
+          "warm_ms": [
+            16.16,
+            18.051,
+            17.745,
+            20.146,
+            17.797,
+            18.638,
+            18.438,
+            18.736
+          ],
+          "median_ms": 18.244,
+          "rtf": 0.00365,
+          "calls": {
+            "df3_enc": 0,
+            "yamnet": 0,
+            "vad_calls": 157,
+            "repeated_yamnet_inputs": 0
+          }
+        },
+        "env11-07-extreme": {
+          "route": "vad-only",
+          "warm_ms": [
+            15.753,
+            17.419,
+            18.259,
+            19.833,
+            17.718,
+            19.164,
+            18.591,
+            18.726
+          ],
+          "median_ms": 18.425,
+          "rtf": 0.00369,
+          "calls": {
+            "df3_enc": 0,
+            "yamnet": 0,
+            "vad_calls": 157,
+            "repeated_yamnet_inputs": 0
+          }
+        },
+        "env11-10-stress": {
+          "route": "vad-only",
+          "warm_ms": [
+            15.859,
+            17.1,
+            18.239,
+            19.897,
+            17.348,
+            18.527,
+            18.502,
+            18.673
+          ],
+          "median_ms": 18.37,
+          "rtf": 0.00367,
+          "calls": {
+            "df3_enc": 0,
+            "yamnet": 0,
+            "vad_calls": 157,
+            "repeated_yamnet_inputs": 0
+          }
+        },
+        "env11-30-extreme": {
+          "route": "vad-only",
+          "warm_ms": [
+            15.668,
+            17.138,
+            18.336,
+            20.18,
+            17.599,
+            18.899,
+            18.654,
+            18.908
+          ],
+          "median_ms": 18.495,
+          "rtf": 0.0037,
+          "calls": {
+            "df3_enc": 0,
+            "yamnet": 0,
+            "vad_calls": 157,
+            "repeated_yamnet_inputs": 0
+          }
+        },
+        "env11-04-control": {
+          "route": "vad-only",
+          "warm_ms": [
+            15.96,
+            16.846,
+            17.601,
+            20.97,
+            18.803,
+            18.927,
+            18.485,
+            18.633
+          ],
+          "median_ms": 18.559,
+          "rtf": 0.00371,
+          "calls": {
+            "df3_enc": 0,
+            "yamnet": 0,
+            "vad_calls": 157,
+            "repeated_yamnet_inputs": 0
+          }
+        },
+        "env11-08-control": {
+          "route": "vad-only",
+          "warm_ms": [
+            16.05,
+            17.551,
+            17.93,
+            19.934,
+            18.96,
+            19.549,
+            18.517,
+            18.519
+          ],
+          "median_ms": 18.518,
+          "rtf": 0.0037,
+          "calls": {
+            "df3_enc": 0,
+            "yamnet": 0,
+            "vad_calls": 157,
+            "repeated_yamnet_inputs": 0
+          }
+        },
+        "R8002-65000": {
+          "route": "vad-only",
+          "warm_ms": [
+            15.959,
+            17.989,
+            17.512,
+            20.207,
+            18.626,
+            18.891,
+            18.849,
+            18.622
+          ],
+          "median_ms": 18.624,
+          "rtf": 0.00372,
+          "calls": {
+            "df3_enc": 0,
+            "yamnet": 0,
+            "vad_calls": 157,
+            "repeated_yamnet_inputs": 0
+          }
+        }
+      },
+      "peak_rss_mib": 91.0
+    },
+    "speech-evidence": {
+      "first_ms": 218.196,
+      "cases": {
+        "env11-01-main": {
+          "route": "environment-deepfilter",
+          "warm_ms": [
+            67.099,
+            79.051,
+            74.563,
+            76.467,
+            74.157,
+            86.277,
+            98.308,
+            78.917
+          ],
+          "median_ms": 77.692,
+          "rtf": 0.01554,
+          "calls": {
+            "df3_enc": 1,
+            "yamnet": 1,
+            "vad_calls": 0,
+            "repeated_yamnet_inputs": 0
+          }
+        },
+        "env11-06-main": {
+          "route": "environment-bidirectional",
+          "warm_ms": [
+            242.603,
+            286.799,
+            270.133,
+            286.923,
+            272.131,
+            334.835,
+            322.147,
+            283.679
+          ],
+          "median_ms": 285.239,
+          "rtf": 0.05705,
+          "calls": {
+            "df3_enc": 2,
+            "yamnet": 6,
+            "vad_calls": 0,
+            "repeated_yamnet_inputs": 2
+          }
+        },
+        "env11-07-extreme": {
+          "route": "environment-forward",
+          "warm_ms": [
+            157.574,
+            180.252,
+            176.296,
+            186.939,
+            175.732,
+            206.674,
+            200.632,
+            181.989
+          ],
+          "median_ms": 181.12,
+          "rtf": 0.03622,
+          "calls": {
+            "df3_enc": 2,
+            "yamnet": 3,
+            "vad_calls": 0,
+            "repeated_yamnet_inputs": 1
+          }
+        },
+        "env11-10-stress": {
+          "route": "environment-consensus",
+          "warm_ms": [
+            215.892,
+            251.365,
+            254.375,
+            249.269,
+            242.569,
+            297.924,
+            275.581,
+            255.61
+          ],
+          "median_ms": 252.87,
+          "rtf": 0.05057,
+          "calls": {
+            "df3_enc": 2,
+            "yamnet": 5,
+            "vad_calls": 0,
+            "repeated_yamnet_inputs": 1
+          }
+        },
+        "env11-30-extreme": {
+          "route": "abstained",
+          "warm_ms": [
+            92.1,
+            111.945,
+            110.33,
+            117.86,
+            115.562,
+            128.491,
+            111.531,
+            107.183
+          ],
+          "median_ms": 111.738,
+          "rtf": 0.02235,
+          "calls": {
+            "df3_enc": 1,
+            "yamnet": 2,
+            "vad_calls": 0,
+            "repeated_yamnet_inputs": 1
+          }
+        },
+        "env11-04-control": {
+          "route": "abstained",
+          "warm_ms": [
+            155.584,
+            194.934,
+            178.271,
+            194.54,
+            177.258,
+            225.565,
+            184.075,
+            176.487
+          ],
+          "median_ms": 181.173,
+          "rtf": 0.03623,
+          "calls": {
+            "df3_enc": 2,
+            "yamnet": 3,
+            "vad_calls": 0,
+            "repeated_yamnet_inputs": 1
+          }
+        },
+        "env11-08-control": {
+          "route": "environment-consensus",
+          "warm_ms": [
+            189.24,
+            226.115,
+            212.804,
+            221.019,
+            214.578,
+            225.982,
+            217.675,
+            217.715
+          ],
+          "median_ms": 217.695,
+          "rtf": 0.04354,
+          "calls": {
+            "df3_enc": 2,
+            "yamnet": 4,
+            "vad_calls": 0,
+            "repeated_yamnet_inputs": 1
+          }
+        },
+        "R8002-65000": {
+          "route": "environment-deepfilter",
+          "warm_ms": [
+            66.554,
+            77.648,
+            74.66,
+            76.794,
+            74.614,
+            85.005,
+            90.519,
+            75.801
+          ],
+          "median_ms": 76.297,
+          "rtf": 0.01526,
+          "calls": {
+            "df3_enc": 1,
+            "yamnet": 1,
+            "vad_calls": 0,
+            "repeated_yamnet_inputs": 0
+          }
+        }
+      },
+      "peak_rss_mib": 271.62
+    },
+    "speech-vad": {
+      "first_ms": 221.717,
+      "cases": {
+        "env11-01-main": {
+          "route": "environment-vad",
+          "warm_ms": [
+            87.159,
+            104.366,
+            100.929,
+            96.397,
+            101.453,
+            115.323,
+            128.647,
+            101.517
+          ],
+          "median_ms": 101.485,
+          "rtf": 0.0203,
+          "calls": {
+            "df3_enc": 1,
+            "yamnet": 1,
+            "vad_calls": 157,
+            "repeated_yamnet_inputs": 0
+          }
+        },
+        "env11-06-main": {
+          "route": "environment-vad",
+          "warm_ms": [
+            88.803,
+            105.078,
+            100.435,
+            95.033,
+            101.528,
+            114.496,
+            120.279,
+            100.813
+          ],
+          "median_ms": 101.171,
+          "rtf": 0.02023,
+          "calls": {
+            "df3_enc": 1,
+            "yamnet": 1,
+            "vad_calls": 157,
+            "repeated_yamnet_inputs": 0
+          }
+        },
+        "env11-07-extreme": {
+          "route": "environment-vad",
+          "warm_ms": [
+            87.054,
+            105.08,
+            100.081,
+            96.222,
+            100.961,
+            106.763,
+            115.685,
+            101.547
+          ],
+          "median_ms": 101.254,
+          "rtf": 0.02025,
+          "calls": {
+            "df3_enc": 1,
+            "yamnet": 1,
+            "vad_calls": 157,
+            "repeated_yamnet_inputs": 0
+          }
+        },
+        "env11-10-stress": {
+          "route": "environment-vad",
+          "warm_ms": [
+            87.381,
+            107.383,
+            103.761,
+            107.188,
+            101.41,
+            108.189,
+            112.22,
+            100.882
+          ],
+          "median_ms": 105.475,
+          "rtf": 0.02109,
+          "calls": {
+            "df3_enc": 1,
+            "yamnet": 1,
+            "vad_calls": 157,
+            "repeated_yamnet_inputs": 0
+          }
+        },
+        "env11-30-extreme": {
+          "route": "environment-vad",
+          "warm_ms": [
+            87.56,
+            107.049,
+            103.826,
+            95.966,
+            101.224,
+            117.622,
+            107.912,
+            100.911
+          ],
+          "median_ms": 102.525,
+          "rtf": 0.02051,
+          "calls": {
+            "df3_enc": 1,
+            "yamnet": 1,
+            "vad_calls": 157,
+            "repeated_yamnet_inputs": 0
+          }
+        },
+        "env11-04-control": {
+          "route": "abstained",
+          "warm_ms": [
+            84.614,
+            101.923,
+            96.47,
+            91.404,
+            100.319,
+            114.106,
+            107.772,
+            96.359
+          ],
+          "median_ms": 98.394,
+          "rtf": 0.01968,
+          "calls": {
+            "df3_enc": 1,
+            "yamnet": 1,
+            "vad_calls": 157,
+            "repeated_yamnet_inputs": 0
+          }
+        },
+        "env11-08-control": {
+          "route": "abstained",
+          "warm_ms": [
+            88.069,
+            103.768,
+            101.21,
+            95.872,
+            102.061,
+            128.467,
+            119.531,
+            100.505
+          ],
+          "median_ms": 101.636,
+          "rtf": 0.02033,
+          "calls": {
+            "df3_enc": 1,
+            "yamnet": 1,
+            "vad_calls": 157,
+            "repeated_yamnet_inputs": 0
+          }
+        },
+        "R8002-65000": {
+          "route": "environment-vad",
+          "warm_ms": [
+            87.894,
+            106.891,
+            100.426,
+            95.75,
+            100.995,
+            128.496,
+            121.501,
+            100.501
+          ],
+          "median_ms": 100.748,
+          "rtf": 0.02015,
+          "calls": {
+            "df3_enc": 1,
+            "yamnet": 1,
+            "vad_calls": 157,
+            "repeated_yamnet_inputs": 0
+          }
+        }
+      },
+      "peak_rss_mib": 270.88
+    }
+  }
+}

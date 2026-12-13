@@ -1,0 +1,159 @@
+{
+  "all": {
+    "r11": {
+      "n": 30,
+      "passes": 29,
+      "degraded": 0,
+      "gain_median_db": 13.149685297109668,
+      "output_median_db": 13.965142424593207,
+      "below_zero_output": 0,
+      "failed": [
+        "music-10-speech"
+      ],
+      "tp": 30,
+      "fp": 0,
+      "negative_n": 30,
+      "accuracy": 1.0,
+      "f1": 1.0,
+      "paired_passes": 29,
+      "positive_routes": {
+        "music-htdemucs": 30
+      },
+      "negative_routes": {
+        "abstained": 30
+      }
+    },
+    "r12": {
+      "n": 30,
+      "passes": 29,
+      "degraded": 0,
+      "gain_median_db": 13.149685297109668,
+      "output_median_db": 13.965142424593207,
+      "below_zero_output": 0,
+      "failed": [
+        "music-10-speech"
+      ],
+      "tp": 30,
+      "fp": 2,
+      "negative_n": 30,
+      "accuracy": 0.9666666666666667,
+      "f1": 0.967741935483871,
+      "paired_passes": 27,
+      "positive_routes": {
+        "music-htdemucs": 30
+      },
+      "negative_routes": {
+        "abstained": 28,
+        "environment-vad": 2
+      }
+    },
+    "htdemucs": {
+      "n": 30,
+      "passes": 29,
+      "degraded": 0,
+      "gain_median_db": 13.149685297109668,
+      "output_median_db": 13.965142424593207,
+      "below_zero_output": 0,
+      "failed": [
+        "music-10-speech"
+      ]
+    },
+    "df3": {
+      "n": 30,
+      "passes": 27,
+      "degraded": 0,
+      "gain_median_db": 9.108933988536895,
+      "output_median_db": 9.638095805396507,
+      "below_zero_output": 1,
+      "failed": [
+        "music-20-speech",
+        "music-26-speech",
+        "music-27-speech"
+      ]
+    }
+  },
+  "winds": {
+    "r11": {
+      "n": 28,
+      "passes": 27,
+      "degraded": 0,
+      "gain_median_db": 13.165420490134332,
+      "output_median_db": 14.45931165695673,
+      "below_zero_output": 0,
+      "failed": [
+        "music-10-speech"
+      ],
+      "tp": 28,
+      "fp": 0,
+      "negative_n": 28,
+      "accuracy": 1.0,
+      "f1": 1.0,
+      "paired_passes": 27,
+      "positive_routes": {
+        "music-htdemucs": 28
+      },
+      "negative_routes": {
+        "abstained": 28
+      }
+    },
+    "r12": {
+      "n": 28,
+      "passes": 27,
+      "degraded": 0,
+      "gain_median_db": 13.165420490134332,
+      "output_median_db": 14.45931165695673,
+      "below_zero_output": 0,
+      "failed": [
+        "music-10-speech"
+      ],
+      "tp": 28,
+      "fp": 2,
+      "negative_n": 28,
+      "accuracy": 0.9642857142857143,
+      "f1": 0.9655172413793104,
+      "paired_passes": 25,
+      "positive_routes": {
+        "music-htdemucs": 28
+      },
+      "negative_routes": {
+        "abstained": 26,
+        "environment-vad": 2
+      }
+    },
+    "htdemucs": {
+      "n": 28,
+      "passes": 27,
+      "degraded": 0,
+      "gain_median_db": 13.165420490134332,
+      "output_median_db": 14.45931165695673,
+      "below_zero_output": 0,
+      "failed": [
+        "music-10-speech"
+      ]
+    },
+    "df3": {
+      "n": 28,
+      "passes": 25,
+      "degraded": 0,
+      "gain_median_db": 9.108933988536895,
+      "output_median_db": 9.638095805396507,
+      "below_zero_output": 0,
+      "failed": [
+        "music-20-speech",
+        "music-26-speech",
+        "music-27-speech"
+      ]
+    }
+  },
+  "evidence": {
+    "live": 60
+  },
+  "route_changes": [
+    "music-03-control",
+    "music-24-control"
+  ],
+  "live_stem_changes": [
+    "music-03-control",
+    "music-24-control"
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "main": {
+    "n": 120,
+    "shared_music": 88,
+    "reconstructions_checked": 15,
+    "max_abs_error": 5.960464477539063e-08,
+    "r9": {
+      "tp": 60,
+      "fn": 0,
+      "recall": 1.0,
+      "passed": 58,
+      "pass_rate": 0.9666666666666667,
+      "median_returned_db": 12.059335155438418,
+      "errors": [],
+      "fp": 0,
+      "tn": 60,
+      "f1": 1.0,
+      "accuracy": 1.0
+    },
+    "r10": {
+      "tp": 60,
+      "fn": 0,
+      "recall": 1.0,
+      "passed": 58,
+      "pass_rate": 0.9666666666666667,
+      "median_returned_db": 12.059335155438418,
+      "errors": [],
+      "fp": 0,
+      "tn": 60,
+      "f1": 1.0,
+      "accuracy": 1.0
+    },
+    "r10_only_pass": [],
+    "r9_only_pass": [],
+    "paired": {
+      "n": 60,
+      "improved": 0,
+      "worse": 0,
+      "median_db": 0.0
+    }
+  },
+  "stress": {
+    "n": 30,
+    "shared_music": 15,
+    "reconstructions_checked": 14,
+    "max_abs_error": 2.9802322387695312e-08,
+    "r9": {
+      "tp": 26,
+      "fn": 4,
+      "recall": 0.8666666666666667,
+      "passed": 26,
+      "pass_rate": 0.8666666666666667,
+      "median_returned_db": 21.073506329400125,
+      "errors": [
+        "noise-03-stress",
+        "noise-08-stress",
+        "noise-10-stress",
+        "noise-15-stress"
+      ]
+    },
+    "r10": {
+      "tp": 29,
+      "fn": 1,
+      "recall": 0.9666666666666667,
+      "passed": 29,
+      "pass_rate": 0.9666666666666667,
+      "median_returned_db": 19.866087235573886,
+      "errors": [
+        "noise-03-stress"
+      ]
+    },
+    "r10_only_pass": [
+      "noise-08-stress",
+      "noise-10-stress",
+      "noise-15-stress"
+    ],
+    "r9_only_pass": [],
+    "paired": {
+      "n": 26,
+      "improved": 0,
+      "worse": 0,
+      "median_db": 0.0
+    }
+  },
+  "regression": {
+    "n": 120,
+    "shared_music": 53,
+    "reconstructions_checked": 28,
+    "max_abs_error": 5.960464477539063e-08,
+    "r9": {
+      "tp": 60,
+      "fn": 0,
+      "recall": 1.0,
+      "passed": 52,
+      "pass_rate": 0.8666666666666667,
+      "median_returned_db": 10.251894253117186,
+      "errors": [],
+      "fp": 0,
+      "tn": 60,
+      "f1": 1.0,
+      "accuracy": 1.0
+    },
+    "r10": {
+      "tp": 60,
+      "fn": 0,
+      "recall": 1.0,
+      "passed": 52,
+      "pass_rate": 0.8666666666666667,
+      "median_returned_db": 10.251894253117186,
+      "errors": [],
+      "fp": 0,
+      "tn": 60,
+      "f1": 1.0,
+      "accuracy": 1.0
+    },
+    "r10_only_pass": [],
+    "r9_only_pass": [],
+    "paired": {
+      "n": 60,
+      "improved": 0,
+      "worse": 0,
+      "median_db": 0.0
+    }
+  }
+}

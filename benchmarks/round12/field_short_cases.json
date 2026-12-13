@@ -1,0 +1,102 @@
+{
+  "modes": {
+    "r11": "speech-evidence",
+    "r12_no_gain": "speech-vad",
+    "r12": "speech-vad"
+  },
+  "annotated": {
+    "0": {
+      "windows": 27,
+      "r11": {
+        "returned": 27,
+        "routes": {
+          "environment-deepfilter": 27
+        },
+        "median_stem_to_input_db": -3.068,
+        "below_minus_40_db": 0
+      },
+      "r12_no_gain": {
+        "returned": 27,
+        "routes": {
+          "environment-vad": 27
+        },
+        "median_stem_to_input_db": -3.068,
+        "below_minus_40_db": 0
+      },
+      "r12": {
+        "returned": 27,
+        "routes": {
+          "environment-vad": 27
+        },
+        "median_stem_to_input_db": -3.048,
+        "below_minus_40_db": 0
+      },
+      "new_returns": 0,
+      "lost_returns": 0,
+      "new_vs_no_gain": 0,
+      "lost_vs_no_gain": 0,
+      "both_returned": 27,
+      "identical_stems": 4
+    },
+    "-24": {
+      "windows": 27,
+      "r11": {
+        "returned": 4,
+        "routes": {
+          "environment-deepfilter": 4
+        },
+        "median_stem_to_input_db": -32.5925,
+        "below_minus_40_db": 0
+      },
+      "r12_no_gain": {
+        "returned": 0,
+        "routes": {},
+        "median_stem_to_input_db": null,
+        "below_minus_40_db": 0
+      },
+      "r12": {
+        "returned": 27,
+        "routes": {
+          "environment-vad": 27
+        },
+        "median_stem_to_input_db": -3.028,
+        "below_minus_40_db": 0
+      },
+      "new_returns": 23,
+      "lost_returns": 0,
+      "new_vs_no_gain": 27,
+      "lost_vs_no_gain": 0,
+      "both_returned": 4,
+      "identical_stems": 0
+    },
+    "r11_paired": {
+      "both": 4,
+      "nominal_only": 23,
+      "quiet_only": 0,
+      "neither": 0,
+      "median_abs_ratio_drift_db": 31.317,
+      "max_abs_ratio_drift_db": 33.828,
+      "ratio_drift_gt_3_db": 4
+    },
+    "r12_no_gain_paired": {
+      "both": 0,
+      "nominal_only": 27,
+      "quiet_only": 0,
+      "neither": 0,
+      "median_abs_ratio_drift_db": null,
+      "max_abs_ratio_drift_db": null,
+      "ratio_drift_gt_3_db": 0
+    },
+    "r12_paired": {
+      "both": 27,
+      "nominal_only": 0,
+      "quiet_only": 0,
+      "neither": 0,
+      "median_abs_ratio_drift_db": 0.0,
+      "max_abs_ratio_drift_db": 0.652,
+      "ratio_drift_gt_3_db": 0
+    }
+  },
+  "lock_sha256": "3e3380c19d69e2f30f840e66b37ebb4681321e41c0eb2733c813de6d9a4f5ff6",
+  "results_sha256": "8aad1e744852ac8fc3e71bae70499cf9283b891b2dbfbd3604f94a9fd8409d26"
+}

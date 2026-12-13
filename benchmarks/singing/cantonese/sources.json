@@ -1,0 +1,19 @@
+{
+  "collection": "ACV-001 v1.0 Cantonese, vocals by Jonathan Huang (黃奕晨)",
+  "repository": "https://github.com/Archivoice/ACV-001",
+  "credit": "ACV-001 © 2025 YiChen Huang / ArchiVoice",
+  "recording_license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "recording_notes": "16-bit 44.1 kHz. The author describes Cantonese as non-native and the audio as dereverberated, denoised and partly normalized.",
+  "archive_url": "https://github.com/Archivoice/ACV-001/releases/download/v1.0_full/ACV-001_full_length_ca.rar",
+  "sha256": "6f5ad51f94d4e9c071e6511eab608753fa0883dba2c6c91a26510075ee5b8f44",
+  "songs": [
+    {"member": "ca/wavs/ca_001.wav", "title": "李香蘭"},
+    {"member": "ca/wavs/ca_002.wav", "title": "喜歡你"},
+    {"member": "ca/wavs/ca_003.wav", "title": "情人"}
+  ],
+  "backgrounds": [
+    "Kevin_MacLeod_-_Vibe_Ace.ogg",
+    "sorohanro_-_solo-trumpet-06.ogg"
+  ]
+}

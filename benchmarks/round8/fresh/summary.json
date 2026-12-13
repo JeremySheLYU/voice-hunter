@@ -1,0 +1,591 @@
+{
+  "scores": {
+    "all": {
+      "r6": {
+        "positives": 60,
+        "passes": 44,
+        "pass_rate": 0.7333333333333333,
+        "median_gain_db": 6.488283037180347,
+        "degraded": 4,
+        "tp": 53,
+        "fn": 7,
+        "recall": 0.8833333333333333,
+        "tn": 60,
+        "fp": 0,
+        "accuracy": 0.9416666666666667,
+        "precision": 1.0,
+        "f1": 0.9380530973451328
+      },
+      "r7": {
+        "positives": 60,
+        "passes": 46,
+        "pass_rate": 0.7666666666666667,
+        "median_gain_db": 7.819289573478263,
+        "degraded": 2,
+        "tp": 53,
+        "fn": 7,
+        "recall": 0.8833333333333333,
+        "tn": 60,
+        "fp": 0,
+        "accuracy": 0.9416666666666667,
+        "precision": 1.0,
+        "f1": 0.9380530973451328
+      },
+      "r8": {
+        "positives": 60,
+        "passes": 50,
+        "pass_rate": 0.8333333333333334,
+        "median_gain_db": 10.056330756644272,
+        "degraded": 2,
+        "tp": 58,
+        "fn": 2,
+        "recall": 0.9666666666666667,
+        "tn": 58,
+        "fp": 2,
+        "accuracy": 0.9666666666666667,
+        "precision": 0.9666666666666667,
+        "f1": 0.9666666666666667
+      },
+      "df3": {
+        "positives": 60,
+        "passes": 50,
+        "pass_rate": 0.8333333333333334,
+        "median_gain_db": 8.007937549989812,
+        "degraded": 2
+      },
+      "htdemucs": {
+        "positives": 60,
+        "passes": 45,
+        "pass_rate": 0.75,
+        "median_gain_db": 9.212416069728997,
+        "degraded": 5
+      }
+    },
+    "scene/environment": {
+      "r6": {
+        "positives": 30,
+        "passes": 19,
+        "pass_rate": 0.6333333333333333,
+        "median_gain_db": 4.9446542990518685,
+        "degraded": 4,
+        "tp": 26,
+        "fn": 4,
+        "recall": 0.8666666666666667,
+        "tn": 30,
+        "fp": 0,
+        "accuracy": 0.9333333333333333,
+        "precision": 1.0,
+        "f1": 0.9285714285714286
+      },
+      "r7": {
+        "positives": 30,
+        "passes": 21,
+        "pass_rate": 0.7,
+        "median_gain_db": 7.660874346457511,
+        "degraded": 2,
+        "tp": 26,
+        "fn": 4,
+        "recall": 0.8666666666666667,
+        "tn": 30,
+        "fp": 0,
+        "accuracy": 0.9333333333333333,
+        "precision": 1.0,
+        "f1": 0.9285714285714286
+      },
+      "r8": {
+        "positives": 30,
+        "passes": 23,
+        "pass_rate": 0.7666666666666667,
+        "median_gain_db": 7.467325930863199,
+        "degraded": 2,
+        "tp": 30,
+        "fn": 0,
+        "recall": 1.0,
+        "tn": 30,
+        "fp": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "f1": 1.0
+      },
+      "df3": {
+        "positives": 30,
+        "passes": 23,
+        "pass_rate": 0.7666666666666667,
+        "median_gain_db": 7.546769914914262,
+        "degraded": 2
+      },
+      "htdemucs": {
+        "positives": 30,
+        "passes": 16,
+        "pass_rate": 0.5333333333333333,
+        "median_gain_db": 3.4365701637586383,
+        "degraded": 5
+      }
+    },
+    "scene/music": {
+      "r6": {
+        "positives": 30,
+        "passes": 25,
+        "pass_rate": 0.8333333333333334,
+        "median_gain_db": 8.041966595773957,
+        "degraded": 0,
+        "tp": 27,
+        "fn": 3,
+        "recall": 0.9,
+        "tn": 30,
+        "fp": 0,
+        "accuracy": 0.95,
+        "precision": 1.0,
+        "f1": 0.9473684210526315
+      },
+      "r7": {
+        "positives": 30,
+        "passes": 25,
+        "pass_rate": 0.8333333333333334,
+        "median_gain_db": 8.041966595773957,
+        "degraded": 0,
+        "tp": 27,
+        "fn": 3,
+        "recall": 0.9,
+        "tn": 30,
+        "fp": 0,
+        "accuracy": 0.95,
+        "precision": 1.0,
+        "f1": 0.9473684210526315
+      },
+      "r8": {
+        "positives": 30,
+        "passes": 27,
+        "pass_rate": 0.9,
+        "median_gain_db": 12.684854492839627,
+        "degraded": 0,
+        "tp": 28,
+        "fn": 2,
+        "recall": 0.9333333333333333,
+        "tn": 28,
+        "fp": 2,
+        "accuracy": 0.9333333333333333,
+        "precision": 0.9333333333333333,
+        "f1": 0.9333333333333333
+      },
+      "df3": {
+        "positives": 30,
+        "passes": 27,
+        "pass_rate": 0.9,
+        "median_gain_db": 9.108933988536895,
+        "degraded": 0
+      },
+      "htdemucs": {
+        "positives": 30,
+        "passes": 29,
+        "pass_rate": 0.9666666666666667,
+        "median_gain_db": 13.149685297109668,
+        "degraded": 0
+      }
+    },
+    "language/cantonese": {
+      "r6": {
+        "positives": 20,
+        "passes": 17,
+        "pass_rate": 0.85,
+        "median_gain_db": 8.3151439618637,
+        "degraded": 1,
+        "tp": 19,
+        "fn": 1,
+        "recall": 0.95
+      },
+      "r7": {
+        "positives": 20,
+        "passes": 18,
+        "pass_rate": 0.9,
+        "median_gain_db": 8.991946536098986,
+        "degraded": 0,
+        "tp": 19,
+        "fn": 1,
+        "recall": 0.95
+      },
+      "r8": {
+        "positives": 20,
+        "passes": 18,
+        "pass_rate": 0.9,
+        "median_gain_db": 10.770456148554631,
+        "degraded": 0,
+        "tp": 19,
+        "fn": 1,
+        "recall": 0.95
+      },
+      "df3": {
+        "positives": 20,
+        "passes": 19,
+        "pass_rate": 0.95,
+        "median_gain_db": 9.971993621865508,
+        "degraded": 0
+      },
+      "htdemucs": {
+        "positives": 20,
+        "passes": 15,
+        "pass_rate": 0.75,
+        "median_gain_db": 9.167579887447198,
+        "degraded": 1
+      }
+    },
+    "language/mandarin": {
+      "r6": {
+        "positives": 20,
+        "passes": 16,
+        "pass_rate": 0.8,
+        "median_gain_db": 6.0762379670750395,
+        "degraded": 1,
+        "tp": 19,
+        "fn": 1,
+        "recall": 0.95
+      },
+      "r7": {
+        "positives": 20,
+        "passes": 16,
+        "pass_rate": 0.8,
+        "median_gain_db": 7.432192742289637,
+        "degraded": 1,
+        "tp": 19,
+        "fn": 1,
+        "recall": 0.95
+      },
+      "r8": {
+        "positives": 20,
+        "passes": 17,
+        "pass_rate": 0.85,
+        "median_gain_db": 10.081437905266935,
+        "degraded": 1,
+        "tp": 20,
+        "fn": 0,
+        "recall": 1.0
+      },
+      "df3": {
+        "positives": 20,
+        "passes": 16,
+        "pass_rate": 0.8,
+        "median_gain_db": 7.546769914914262,
+        "degraded": 1
+      },
+      "htdemucs": {
+        "positives": 20,
+        "passes": 16,
+        "pass_rate": 0.8,
+        "median_gain_db": 9.848924434050524,
+        "degraded": 2
+      }
+    },
+    "language/english": {
+      "r6": {
+        "positives": 20,
+        "passes": 11,
+        "pass_rate": 0.55,
+        "median_gain_db": 5.20859137420803,
+        "degraded": 2,
+        "tp": 15,
+        "fn": 5,
+        "recall": 0.75
+      },
+      "r7": {
+        "positives": 20,
+        "passes": 12,
+        "pass_rate": 0.6,
+        "median_gain_db": 7.362361163752469,
+        "degraded": 1,
+        "tp": 15,
+        "fn": 5,
+        "recall": 0.75
+      },
+      "r8": {
+        "positives": 20,
+        "passes": 15,
+        "pass_rate": 0.75,
+        "median_gain_db": 8.929260764869614,
+        "degraded": 1,
+        "tp": 19,
+        "fn": 1,
+        "recall": 0.95
+      },
+      "df3": {
+        "positives": 20,
+        "passes": 15,
+        "pass_rate": 0.75,
+        "median_gain_db": 7.551019708177295,
+        "degraded": 1
+      },
+      "htdemucs": {
+        "positives": 20,
+        "passes": 14,
+        "pass_rate": 0.7,
+        "median_gain_db": 8.969468352539073,
+        "degraded": 2
+      }
+    },
+    "snr_db/-6": {
+      "r6": {
+        "positives": 20,
+        "passes": 13,
+        "pass_rate": 0.65,
+        "median_gain_db": 8.133502755909971,
+        "degraded": 1,
+        "tp": 15,
+        "fn": 5,
+        "recall": 0.75
+      },
+      "r7": {
+        "positives": 20,
+        "passes": 14,
+        "pass_rate": 0.7,
+        "median_gain_db": 9.837074315210126,
+        "degraded": 0,
+        "tp": 15,
+        "fn": 5,
+        "recall": 0.75
+      },
+      "r8": {
+        "positives": 20,
+        "passes": 16,
+        "pass_rate": 0.8,
+        "median_gain_db": 12.977515045032185,
+        "degraded": 0,
+        "tp": 18,
+        "fn": 2,
+        "recall": 0.9
+      },
+      "df3": {
+        "positives": 20,
+        "passes": 18,
+        "pass_rate": 0.9,
+        "median_gain_db": 11.73826642987179,
+        "degraded": 0
+      },
+      "htdemucs": {
+        "positives": 20,
+        "passes": 15,
+        "pass_rate": 0.75,
+        "median_gain_db": 10.571105770508197,
+        "degraded": 1
+      }
+    },
+    "snr_db/0": {
+      "r6": {
+        "positives": 20,
+        "passes": 16,
+        "pass_rate": 0.8,
+        "median_gain_db": 6.5690698713758495,
+        "degraded": 0,
+        "tp": 18,
+        "fn": 2,
+        "recall": 0.9
+      },
+      "r7": {
+        "positives": 20,
+        "passes": 17,
+        "pass_rate": 0.85,
+        "median_gain_db": 8.020852475191893,
+        "degraded": 0,
+        "tp": 18,
+        "fn": 2,
+        "recall": 0.9
+      },
+      "r8": {
+        "positives": 20,
+        "passes": 18,
+        "pass_rate": 0.9,
+        "median_gain_db": 8.994518948162915,
+        "degraded": 0,
+        "tp": 20,
+        "fn": 0,
+        "recall": 1.0
+      },
+      "df3": {
+        "positives": 20,
+        "passes": 18,
+        "pass_rate": 0.9,
+        "median_gain_db": 7.767717538974447,
+        "degraded": 0
+      },
+      "htdemucs": {
+        "positives": 20,
+        "passes": 15,
+        "pass_rate": 0.75,
+        "median_gain_db": 7.69836285675119,
+        "degraded": 0
+      }
+    },
+    "snr_db/6": {
+      "r6": {
+        "positives": 20,
+        "passes": 15,
+        "pass_rate": 0.75,
+        "median_gain_db": 3.9419916978478287,
+        "degraded": 3,
+        "tp": 20,
+        "fn": 0,
+        "recall": 1.0
+      },
+      "r7": {
+        "positives": 20,
+        "passes": 15,
+        "pass_rate": 0.75,
+        "median_gain_db": 6.6763396154984225,
+        "degraded": 2,
+        "tp": 20,
+        "fn": 0,
+        "recall": 1.0
+      },
+      "r8": {
+        "positives": 20,
+        "passes": 16,
+        "pass_rate": 0.8,
+        "median_gain_db": 9.526791691001876,
+        "degraded": 2,
+        "tp": 20,
+        "fn": 0,
+        "recall": 1.0
+      },
+      "df3": {
+        "positives": 20,
+        "passes": 14,
+        "pass_rate": 0.7,
+        "median_gain_db": 6.82148853698055,
+        "degraded": 2
+      },
+      "htdemucs": {
+        "positives": 20,
+        "passes": 15,
+        "pass_rate": 0.75,
+        "median_gain_db": 9.212416069728997,
+        "degraded": 4
+      }
+    }
+  },
+  "r8_paired": {
+    "all": {
+      "r6": {
+        "both_pass": 44,
+        "r8_only": 6,
+        "other_only": 0,
+        "neither_pass": 10,
+        "common_returns": 53,
+        "median_paired_db": 4.458871252763556,
+        "better_by_gt_0_0001": 44,
+        "worse_by_gt_0_0001": 3
+      },
+      "r7": {
+        "both_pass": 46,
+        "r8_only": 4,
+        "other_only": 0,
+        "neither_pass": 10,
+        "common_returns": 53,
+        "median_paired_db": 0.0,
+        "better_by_gt_0_0001": 23,
+        "worse_by_gt_0_0001": 0
+      },
+      "df3": {
+        "both_pass": 48,
+        "r8_only": 2,
+        "other_only": 2,
+        "neither_pass": 8,
+        "common_returns": 58,
+        "median_paired_db": 0.0,
+        "better_by_gt_0_0001": 25,
+        "worse_by_gt_0_0001": 5
+      },
+      "htdemucs": {
+        "both_pass": 41,
+        "r8_only": 9,
+        "other_only": 4,
+        "neither_pass": 6,
+        "common_returns": 58,
+        "median_paired_db": 0.0,
+        "better_by_gt_0_0001": 23,
+        "worse_by_gt_0_0001": 11
+      }
+    },
+    "environment": {
+      "r6": {
+        "both_pass": 19,
+        "r8_only": 4,
+        "other_only": 0,
+        "neither_pass": 7,
+        "common_returns": 26,
+        "median_paired_db": 2.4814748934085142,
+        "better_by_gt_0_0001": 21,
+        "worse_by_gt_0_0001": 3
+      },
+      "r7": {
+        "both_pass": 21,
+        "r8_only": 2,
+        "other_only": 0,
+        "neither_pass": 7,
+        "common_returns": 26,
+        "median_paired_db": 0.0,
+        "better_by_gt_0_0001": 0,
+        "worse_by_gt_0_0001": 0
+      },
+      "df3": {
+        "both_pass": 23,
+        "r8_only": 0,
+        "other_only": 0,
+        "neither_pass": 7,
+        "common_returns": 30,
+        "median_paired_db": 0.0,
+        "better_by_gt_0_0001": 1,
+        "worse_by_gt_0_0001": 1
+      },
+      "htdemucs": {
+        "both_pass": 15,
+        "r8_only": 8,
+        "other_only": 1,
+        "neither_pass": 6,
+        "common_returns": 30,
+        "median_paired_db": 2.1108916813393317,
+        "better_by_gt_0_0001": 22,
+        "worse_by_gt_0_0001": 8
+      }
+    },
+    "music": {
+      "r6": {
+        "both_pass": 25,
+        "r8_only": 2,
+        "other_only": 0,
+        "neither_pass": 3,
+        "common_returns": 27,
+        "median_paired_db": 5.634710984310466,
+        "better_by_gt_0_0001": 23,
+        "worse_by_gt_0_0001": 0
+      },
+      "r7": {
+        "both_pass": 25,
+        "r8_only": 2,
+        "other_only": 0,
+        "neither_pass": 3,
+        "common_returns": 27,
+        "median_paired_db": 5.634710984310466,
+        "better_by_gt_0_0001": 23,
+        "worse_by_gt_0_0001": 0
+      },
+      "df3": {
+        "both_pass": 25,
+        "r8_only": 2,
+        "other_only": 2,
+        "neither_pass": 1,
+        "common_returns": 28,
+        "median_paired_db": 4.375366356173208,
+        "better_by_gt_0_0001": 24,
+        "worse_by_gt_0_0001": 4
+      },
+      "htdemucs": {
+        "both_pass": 26,
+        "r8_only": 1,
+        "other_only": 3,
+        "neither_pass": 0,
+        "common_returns": 28,
+        "median_paired_db": 0.0,
+        "better_by_gt_0_0001": 1,
+        "worse_by_gt_0_0001": 3
+      }
+    }
+  }
+}

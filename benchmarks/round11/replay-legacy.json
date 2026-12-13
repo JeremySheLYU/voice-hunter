@@ -1,0 +1,149 @@
+{
+  "inputs": 270,
+  "inferred": 114,
+  "shared_music": 156,
+  "reconstructions": 60,
+  "max_abs_error": 5.960464477539063e-08,
+  "main": {
+    "r10": {
+      "positives": 60,
+      "passed": 58,
+      "pass_rate": 0.9666666666666667,
+      "negative_gains": 2,
+      "median_returned_db": 12.059335155438418,
+      "tp": 60,
+      "fn": 0,
+      "fp": 0,
+      "tn": 60,
+      "recall": 1.0,
+      "accuracy": 1.0,
+      "f1": 1.0,
+      "false_positives": [],
+      "false_negatives": []
+    },
+    "r11": {
+      "positives": 60,
+      "passed": 58,
+      "pass_rate": 0.9666666666666667,
+      "negative_gains": 2,
+      "median_returned_db": 12.059335155438418,
+      "tp": 60,
+      "fn": 0,
+      "fp": 0,
+      "tn": 60,
+      "recall": 1.0,
+      "accuracy": 1.0,
+      "f1": 1.0,
+      "false_positives": [],
+      "false_negatives": []
+    },
+    "new_false_positives": [],
+    "resolved_false_positives": [],
+    "new_false_negatives": [],
+    "resolved_false_negatives": [],
+    "new_pass": [],
+    "lost_pass": [],
+    "paired_gain": {
+      "n": 60,
+      "median_db": 0.0,
+      "improved": 0,
+      "worse": 0
+    }
+  },
+  "stress": {
+    "r10": {
+      "positives": 30,
+      "passed": 29,
+      "pass_rate": 0.9666666666666667,
+      "negative_gains": 0,
+      "median_returned_db": 19.866087235573886,
+      "tp": 29,
+      "fn": 1,
+      "recall": 0.9666666666666667,
+      "false_positives": [],
+      "false_negatives": [
+        "noise-03-stress"
+      ]
+    },
+    "r11": {
+      "positives": 30,
+      "passed": 29,
+      "pass_rate": 0.9666666666666667,
+      "negative_gains": 0,
+      "median_returned_db": 19.866087235573886,
+      "tp": 29,
+      "fn": 1,
+      "recall": 0.9666666666666667,
+      "false_positives": [],
+      "false_negatives": [
+        "noise-03-stress"
+      ]
+    },
+    "new_false_positives": [],
+    "resolved_false_positives": [],
+    "new_false_negatives": [],
+    "resolved_false_negatives": [],
+    "new_pass": [],
+    "lost_pass": [],
+    "paired_gain": {
+      "n": 29,
+      "median_db": 0.0,
+      "improved": 0,
+      "worse": 0
+    }
+  },
+  "regression": {
+    "r10": {
+      "positives": 60,
+      "passed": 52,
+      "pass_rate": 0.8666666666666667,
+      "negative_gains": 2,
+      "median_returned_db": 10.251894253117186,
+      "tp": 60,
+      "fn": 0,
+      "fp": 0,
+      "tn": 60,
+      "recall": 1.0,
+      "accuracy": 1.0,
+      "f1": 1.0,
+      "false_positives": [],
+      "false_negatives": []
+    },
+    "r11": {
+      "positives": 60,
+      "passed": 52,
+      "pass_rate": 0.8666666666666667,
+      "negative_gains": 2,
+      "median_returned_db": 10.251894253117186,
+      "tp": 60,
+      "fn": 0,
+      "fp": 3,
+      "tn": 57,
+      "recall": 1.0,
+      "accuracy": 0.975,
+      "f1": 0.975609756097561,
+      "false_positives": [
+        "environment-21-control",
+        "environment-24-control",
+        "environment-27-control"
+      ],
+      "false_negatives": []
+    },
+    "new_false_positives": [
+      "environment-21-control",
+      "environment-24-control",
+      "environment-27-control"
+    ],
+    "resolved_false_positives": [],
+    "new_false_negatives": [],
+    "resolved_false_negatives": [],
+    "new_pass": [],
+    "lost_pass": [],
+    "paired_gain": {
+      "n": 60,
+      "median_db": 0.0,
+      "improved": 0,
+      "worse": 0
+    }
+  }
+}

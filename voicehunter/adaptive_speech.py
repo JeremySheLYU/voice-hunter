@@ -27,13 +27,22 @@ def encoder():
 
 
 def features(audio):
+    return features_and_prior(audio)[0]
+
+
+def features_and_prior(audio):
+    """Return the transfer features and YAMNet's activity-weighted speech-family score."""
     guide = audio.mean(axis=1)
     energy = np.mean(audio.astype(np.float64)**2, axis=0)
     if np.mean(guide.astype(np.float64)**2) < 0.04 * max(energy):
         guide = audio[:, int(np.argmax(energy))]
     embedding, log_priors = encoder().encode(guide)
     # Representation and input scaling are the same during training and inference.
-    return np.concatenate((embedding, np.clip((log_priors + 9.21) / 9.21, 0, 1)))
+    values = np.concatenate((embedding, np.clip((log_priors + 9.21) / 9.21, 0, 1)))
+    # Encoder.encode returns log(prior + 1e-4), in CLASSES order.
+    from round3.transfer.candidate import CLASSES
+    prior = np.exp(log_priors[CLASSES.index("speech")]) - 1e-4
+    return values, float(np.clip(prior, 0, 1))
 
 
 @lru_cache(maxsize=1)

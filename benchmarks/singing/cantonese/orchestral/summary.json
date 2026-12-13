@@ -1,0 +1,13 @@
+{
+  "clips": 3,
+  "speech": {
+    "returned": 3,
+    "useful": 3,
+    "median_returned_db": 4.428996252565315
+  },
+  "singing": {
+    "returned": 3,
+    "useful": 3,
+    "median_returned_db": 18.70091746979847
+  }
+}

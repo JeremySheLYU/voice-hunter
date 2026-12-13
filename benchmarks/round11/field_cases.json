@@ -1,0 +1,83 @@
+{
+  "groups": {
+    "overlap": {
+      "count": 15,
+      "duration_s": 75.0,
+      "r10": {
+        "returned": 15,
+        "routes": {
+          "environment-deepfilter": 15
+        },
+        "median_stem_to_input_db": -3.63
+      },
+      "r11": {
+        "returned": 15,
+        "routes": {
+          "environment-deepfilter": 15
+        },
+        "median_stem_to_input_db": -3.63
+      },
+      "exact_stem_matches": 15
+    },
+    "real_t_replay": {
+      "count": 6,
+      "duration_s": 116.881,
+      "r10": {
+        "returned": 6,
+        "routes": {
+          "environment-deepfilter": 6
+        },
+        "median_stem_to_input_db": -3.67
+      },
+      "r11": {
+        "returned": 5,
+        "routes": {
+          "environment-deepfilter": 5
+        },
+        "median_stem_to_input_db": -3.372
+      },
+      "exact_stem_matches": 5
+    },
+    "solo": {
+      "count": 24,
+      "duration_s": 120.0,
+      "r10": {
+        "returned": 24,
+        "routes": {
+          "environment-deepfilter": 24
+        },
+        "median_stem_to_input_db": -5.259
+      },
+      "r11": {
+        "returned": 24,
+        "routes": {
+          "environment-deepfilter": 24
+        },
+        "median_stem_to_input_db": -5.259
+      },
+      "exact_stem_matches": 24
+    },
+    "unmarked": {
+      "count": 8,
+      "duration_s": 9.6,
+      "r10": {
+        "returned": 0,
+        "routes": {},
+        "median_stem_to_input_db": null
+      },
+      "r11": {
+        "returned": 0,
+        "routes": {},
+        "median_stem_to_input_db": null
+      },
+      "exact_stem_matches": 0
+    }
+  },
+  "modes": {
+    "r10": "speech-rescue",
+    "r11": "speech-evidence"
+  },
+  "max_error": 3.91155481338501e-08,
+  "lock_sha256": "98f726da705f43f3e052330839af3c16424466c5e45a2d7c3c7b804a40fab092",
+  "results_sha256": "b663dc95c086157c39c490c1ad5a32ad8e0163b88de37ca24065b5f59e69298f"
+}

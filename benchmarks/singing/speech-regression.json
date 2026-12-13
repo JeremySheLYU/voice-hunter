@@ -1,0 +1,11 @@
+{
+  "requests": 96,
+  "tp": 47,
+  "tn": 46,
+  "fp": 2,
+  "fn": 1,
+  "useful": 38,
+  "accuracy": 0.96875,
+  "f1": 0.9690721649484536,
+  "maximum_gain_difference_db": 0.0
+}

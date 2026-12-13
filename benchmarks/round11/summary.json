@@ -1,0 +1,502 @@
+{
+  "false_positives": {
+    "r10": [
+      [
+        "env11-02-control",
+        "insects"
+      ],
+      [
+        "env11-03-control",
+        "insects"
+      ],
+      [
+        "env11-39-control",
+        "insects"
+      ],
+      [
+        "env11-48-control",
+        "insects"
+      ],
+      [
+        "env11-52-control",
+        "insects"
+      ]
+    ],
+    "r11": [
+      [
+        "env11-02-control",
+        "insects"
+      ],
+      [
+        "env11-08-control",
+        "airplane"
+      ],
+      [
+        "env11-23-control",
+        "hand_saw"
+      ],
+      [
+        "env11-34-control",
+        "hand_saw"
+      ],
+      [
+        "env11-39-control",
+        "insects"
+      ],
+      [
+        "env11-40-control",
+        "airplane"
+      ],
+      [
+        "env11-48-control",
+        "insects"
+      ],
+      [
+        "env11-52-control",
+        "insects"
+      ]
+    ]
+  },
+  "main": {
+    "r10": {
+      "positives": 60,
+      "passed": 51,
+      "pass_rate": 0.85,
+      "negative_gains": 3,
+      "median_returned_db": 7.957580379432018,
+      "tp": 60,
+      "fn": 0,
+      "fp": 5,
+      "tn": 55,
+      "recall": 1.0,
+      "accuracy": 0.9583333333333334,
+      "f1": 0.96
+    },
+    "r11": {
+      "positives": 60,
+      "passed": 51,
+      "pass_rate": 0.85,
+      "negative_gains": 3,
+      "median_returned_db": 7.957580379432018,
+      "tp": 60,
+      "fn": 0,
+      "fp": 8,
+      "tn": 52,
+      "recall": 1.0,
+      "accuracy": 0.9333333333333333,
+      "f1": 0.9375
+    },
+    "df3": {
+      "positives": 60,
+      "passed": 52,
+      "pass_rate": 0.8666666666666667,
+      "negative_gains": 3,
+      "median_returned_db": 8.057284638672282
+    },
+    "added_passes": [],
+    "added_outputs": [],
+    "lost_passes": [],
+    "lost_outputs": [],
+    "r11_declined_df3_pass": [],
+    "both_returned": {
+      "n": 60,
+      "better": 0,
+      "worse": 0,
+      "median_change_db": 0.0
+    },
+    "category": {
+      "airplane": {
+        "n": 4,
+        "r10": 4,
+        "r11": 4,
+        "df3": 4
+      },
+      "crickets": {
+        "n": 5,
+        "r10": 5,
+        "r11": 5,
+        "df3": 5
+      },
+      "engine": {
+        "n": 7,
+        "r10": 7,
+        "r11": 7,
+        "df3": 7
+      },
+      "hand_saw": {
+        "n": 5,
+        "r10": 4,
+        "r11": 4,
+        "df3": 4
+      },
+      "insects": {
+        "n": 10,
+        "r10": 6,
+        "r11": 6,
+        "df3": 7
+      },
+      "keyboard_typing": {
+        "n": 4,
+        "r10": 3,
+        "r11": 3,
+        "df3": 3
+      },
+      "thunderstorm": {
+        "n": 3,
+        "r10": 3,
+        "r11": 3,
+        "df3": 3
+      },
+      "vacuum_cleaner": {
+        "n": 8,
+        "r10": 8,
+        "r11": 8,
+        "df3": 7
+      },
+      "washing_machine": {
+        "n": 10,
+        "r10": 8,
+        "r11": 8,
+        "df3": 9
+      },
+      "water_drops": {
+        "n": 4,
+        "r10": 3,
+        "r11": 3,
+        "df3": 3
+      }
+    },
+    "language": {
+      "cantonese": {
+        "n": 20,
+        "r10": 20,
+        "r11": 20,
+        "df3": 20
+      },
+      "english": {
+        "n": 20,
+        "r10": 16,
+        "r11": 16,
+        "df3": 17
+      },
+      "mandarin": {
+        "n": 20,
+        "r10": 15,
+        "r11": 15,
+        "df3": 15
+      }
+    }
+  },
+  "stress": {
+    "r10": {
+      "positives": 60,
+      "passed": 44,
+      "pass_rate": 0.7333333333333333,
+      "negative_gains": 2,
+      "median_returned_db": 11.532153948426185,
+      "tp": 48,
+      "fn": 12,
+      "fp": 5,
+      "tn": 55,
+      "recall": 0.8,
+      "accuracy": 0.8583333333333333,
+      "f1": 0.8495575221238938
+    },
+    "r11": {
+      "positives": 60,
+      "passed": 46,
+      "pass_rate": 0.7666666666666667,
+      "negative_gains": 2,
+      "median_returned_db": 11.310376619903913,
+      "tp": 51,
+      "fn": 9,
+      "fp": 8,
+      "tn": 52,
+      "recall": 0.85,
+      "accuracy": 0.8583333333333333,
+      "f1": 0.8571428571428571
+    },
+    "df3": {
+      "positives": 60,
+      "passed": 50,
+      "pass_rate": 0.8333333333333334,
+      "negative_gains": 3,
+      "median_returned_db": 11.07322628309288
+    },
+    "added_passes": [
+      "env11-10-stress",
+      "env11-34-stress",
+      "env11-35-stress"
+    ],
+    "added_outputs": [
+      "env11-10-stress",
+      "env11-34-stress",
+      "env11-35-stress",
+      "env11-45-stress"
+    ],
+    "lost_passes": [
+      "env11-30-stress"
+    ],
+    "lost_outputs": [
+      "env11-30-stress"
+    ],
+    "r11_declined_df3_pass": [
+      "env11-09-stress",
+      "env11-20-stress",
+      "env11-28-stress",
+      "env11-30-stress",
+      "env11-36-stress"
+    ],
+    "both_returned": {
+      "n": 47,
+      "better": 0,
+      "worse": 0,
+      "median_change_db": 0.0
+    },
+    "category": {
+      "airplane": {
+        "n": 4,
+        "r10": 4,
+        "r11": 4,
+        "df3": 4
+      },
+      "crickets": {
+        "n": 5,
+        "r10": 4,
+        "r11": 4,
+        "df3": 4
+      },
+      "engine": {
+        "n": 7,
+        "r10": 5,
+        "r11": 5,
+        "df3": 6
+      },
+      "hand_saw": {
+        "n": 5,
+        "r10": 3,
+        "r11": 5,
+        "df3": 4
+      },
+      "insects": {
+        "n": 10,
+        "r10": 5,
+        "r11": 4,
+        "df3": 7
+      },
+      "keyboard_typing": {
+        "n": 4,
+        "r10": 3,
+        "r11": 3,
+        "df3": 3
+      },
+      "thunderstorm": {
+        "n": 3,
+        "r10": 3,
+        "r11": 3,
+        "df3": 3
+      },
+      "vacuum_cleaner": {
+        "n": 8,
+        "r10": 6,
+        "r11": 7,
+        "df3": 7
+      },
+      "washing_machine": {
+        "n": 10,
+        "r10": 7,
+        "r11": 7,
+        "df3": 8
+      },
+      "water_drops": {
+        "n": 4,
+        "r10": 4,
+        "r11": 4,
+        "df3": 4
+      }
+    },
+    "language": {
+      "cantonese": {
+        "n": 20,
+        "r10": 16,
+        "r11": 18,
+        "df3": 19
+      },
+      "english": {
+        "n": 20,
+        "r10": 11,
+        "r11": 10,
+        "df3": 13
+      },
+      "mandarin": {
+        "n": 20,
+        "r10": 17,
+        "r11": 18,
+        "df3": 18
+      }
+    }
+  },
+  "extreme": {
+    "r10": {
+      "positives": 60,
+      "passed": 20,
+      "pass_rate": 0.3333333333333333,
+      "negative_gains": 6,
+      "median_returned_db": 10.598320602264472,
+      "tp": 29,
+      "fn": 31,
+      "fp": 5,
+      "tn": 55,
+      "recall": 0.48333333333333334,
+      "accuracy": 0.7,
+      "f1": 0.6170212765957447
+    },
+    "r11": {
+      "positives": 60,
+      "passed": 25,
+      "pass_rate": 0.4166666666666667,
+      "negative_gains": 6,
+      "median_returned_db": 9.520988829111166,
+      "tp": 35,
+      "fn": 25,
+      "fp": 8,
+      "tn": 52,
+      "recall": 0.5833333333333334,
+      "accuracy": 0.725,
+      "f1": 0.6796116504854369
+    },
+    "df3": {
+      "positives": 60,
+      "passed": 33,
+      "pass_rate": 0.55,
+      "negative_gains": 22,
+      "median_returned_db": 5.118495294870317
+    },
+    "added_passes": [
+      "env11-07-extreme",
+      "env11-19-extreme",
+      "env11-40-extreme",
+      "env11-49-extreme",
+      "env11-55-extreme",
+      "env11-58-extreme"
+    ],
+    "added_outputs": [
+      "env11-07-extreme",
+      "env11-08-extreme",
+      "env11-19-extreme",
+      "env11-27-extreme",
+      "env11-38-extreme",
+      "env11-40-extreme",
+      "env11-49-extreme",
+      "env11-55-extreme",
+      "env11-58-extreme"
+    ],
+    "lost_passes": [
+      "env11-30-extreme"
+    ],
+    "lost_outputs": [
+      "env11-03-extreme",
+      "env11-30-extreme",
+      "env11-31-extreme"
+    ],
+    "r11_declined_df3_pass": [
+      "env11-20-extreme",
+      "env11-22-extreme",
+      "env11-30-extreme",
+      "env11-32-extreme",
+      "env11-35-extreme",
+      "env11-36-extreme",
+      "env11-43-extreme",
+      "env11-44-extreme",
+      "env11-50-extreme"
+    ],
+    "both_returned": {
+      "n": 26,
+      "better": 0,
+      "worse": 0,
+      "median_change_db": 0.0
+    },
+    "category": {
+      "airplane": {
+        "n": 4,
+        "r10": 0,
+        "r11": 2,
+        "df3": 1
+      },
+      "crickets": {
+        "n": 5,
+        "r10": 3,
+        "r11": 4,
+        "df3": 4
+      },
+      "engine": {
+        "n": 7,
+        "r10": 2,
+        "r11": 2,
+        "df3": 3
+      },
+      "hand_saw": {
+        "n": 5,
+        "r10": 3,
+        "r11": 3,
+        "df3": 4
+      },
+      "insects": {
+        "n": 10,
+        "r10": 3,
+        "r11": 2,
+        "df3": 4
+      },
+      "keyboard_typing": {
+        "n": 4,
+        "r10": 1,
+        "r11": 1,
+        "df3": 1
+      },
+      "thunderstorm": {
+        "n": 3,
+        "r10": 3,
+        "r11": 3,
+        "df3": 3
+      },
+      "vacuum_cleaner": {
+        "n": 8,
+        "r10": 1,
+        "r11": 2,
+        "df3": 5
+      },
+      "washing_machine": {
+        "n": 10,
+        "r10": 1,
+        "r11": 3,
+        "df3": 5
+      },
+      "water_drops": {
+        "n": 4,
+        "r10": 3,
+        "r11": 3,
+        "df3": 3
+      }
+    },
+    "language": {
+      "cantonese": {
+        "n": 20,
+        "r10": 8,
+        "r11": 14,
+        "df3": 15
+      },
+      "english": {
+        "n": 20,
+        "r10": 5,
+        "r11": 4,
+        "df3": 6
+      },
+      "mandarin": {
+        "n": 20,
+        "r10": 7,
+        "r11": 7,
+        "df3": 12
+      }
+    }
+  }
+}

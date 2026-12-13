@@ -1,0 +1,87 @@
+{
+  "r11": {
+    "positives": 60,
+    "passed": 13,
+    "pass_rate": 0.21666666666666667,
+    "negative_gains": 10,
+    "median_returned_db": 2.5461757476730806,
+    "tp": 33,
+    "fn": 27,
+    "fp": 0,
+    "tn": 60,
+    "recall": 0.55,
+    "accuracy": 0.775,
+    "f1": 0.7096774193548387,
+    "median_absolute_db": 5.492411841254349,
+    "passed_also_nonnegative": 13,
+    "false_positives": [],
+    "pass_and_control_rejected": 13
+  },
+  "gain_only": {
+    "positives": 60,
+    "passed": 54,
+    "pass_rate": 0.9,
+    "negative_gains": 3,
+    "median_returned_db": 9.158161547655778,
+    "tp": 59,
+    "fn": 1,
+    "fp": 1,
+    "tn": 59,
+    "recall": 0.9833333333333333,
+    "accuracy": 0.9833333333333333,
+    "f1": 0.9833333333333333,
+    "median_absolute_db": 9.053724284137429,
+    "passed_also_nonnegative": 54,
+    "false_positives": [
+      "env12-29-control"
+    ],
+    "pass_and_control_rejected": 53
+  },
+  "vad_only": {
+    "positives": 60,
+    "passed": 13,
+    "pass_rate": 0.21666666666666667,
+    "negative_gains": 8,
+    "median_returned_db": 2.6220346791264673,
+    "tp": 31,
+    "fn": 29,
+    "fp": 0,
+    "tn": 60,
+    "recall": 0.5166666666666667,
+    "accuracy": 0.7583333333333333,
+    "f1": 0.6813186813186813,
+    "median_absolute_db": 7.254639659142082,
+    "passed_also_nonnegative": 13,
+    "false_positives": [],
+    "pass_and_control_rejected": 13
+  },
+  "r12": {
+    "positives": 60,
+    "passed": 53,
+    "pass_rate": 0.8833333333333333,
+    "negative_gains": 3,
+    "median_returned_db": 9.202431256304244,
+    "tp": 58,
+    "fn": 2,
+    "fp": 1,
+    "tn": 59,
+    "recall": 0.9666666666666667,
+    "accuracy": 0.975,
+    "f1": 0.9747899159663865,
+    "median_absolute_db": 9.168084643523692,
+    "passed_also_nonnegative": 53,
+    "false_positives": [
+      "env12-09-control"
+    ],
+    "pass_and_control_rejected": 52
+  },
+  "df3": {
+    "positives": 60,
+    "passed": 11,
+    "pass_rate": 0.18333333333333332,
+    "negative_gains": 39,
+    "median_returned_db": -9.201139645462433,
+    "median_absolute_db": -11.81246353382638,
+    "passed_also_nonnegative": 11
+  }
+}

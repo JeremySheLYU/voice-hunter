@@ -1,0 +1,882 @@
+{
+  "mode": "speech-vad",
+  "inferred": 480,
+  "reconstructions": 299,
+  "max_abs_error": 5.960464477539063e-08,
+  "round10": {
+    "false_positives": {
+      "r10": [
+        "env-17-control",
+        "env-25-control",
+        "env-36-control",
+        "env-43-control",
+        "env-54-control",
+        "env-55-control",
+        "env-56-control"
+      ],
+      "r11": [
+        "env-09-control"
+      ],
+      "r12": [
+        "env-17-control",
+        "env-25-control"
+      ]
+    },
+    "r12_control_stem_to_input_db": {
+      "env-17-control": -17.778980918652778,
+      "env-25-control": -11.660057457532776
+    },
+    "added_fp": [
+      "env-17-control",
+      "env-25-control"
+    ],
+    "resolved_fp": [
+      "env-09-control"
+    ],
+    "main": {
+      "r10": {
+        "positives": 60,
+        "passed": 51,
+        "pass_rate": 0.85,
+        "negative_gains": 1,
+        "median_returned_db": 7.339421345797707,
+        "tp": 60,
+        "fn": 0,
+        "fp": 7,
+        "tn": 53,
+        "recall": 1.0,
+        "accuracy": 0.9416666666666667,
+        "f1": 0.9448818897637795,
+        "passed_nonnegative_sisdr": 50,
+        "median_passed_sisdr_db": 9.78244982197445,
+        "paired_pass": 47,
+        "false_negatives": []
+      },
+      "r11": {
+        "positives": 60,
+        "passed": 51,
+        "pass_rate": 0.85,
+        "negative_gains": 1,
+        "median_returned_db": 7.339421345797707,
+        "tp": 60,
+        "fn": 0,
+        "fp": 1,
+        "tn": 59,
+        "recall": 1.0,
+        "accuracy": 0.9916666666666667,
+        "f1": 0.9917355371900827,
+        "passed_nonnegative_sisdr": 50,
+        "median_passed_sisdr_db": 9.78244982197445,
+        "paired_pass": 50,
+        "false_negatives": []
+      },
+      "r12": {
+        "positives": 60,
+        "passed": 51,
+        "pass_rate": 0.85,
+        "negative_gains": 1,
+        "median_returned_db": 7.339421345797707,
+        "tp": 60,
+        "fn": 0,
+        "fp": 2,
+        "tn": 58,
+        "recall": 1.0,
+        "accuracy": 0.9833333333333333,
+        "f1": 0.9836065573770492,
+        "passed_nonnegative_sisdr": 50,
+        "median_passed_sisdr_db": 9.78244982197445,
+        "paired_pass": 51,
+        "false_negatives": []
+      },
+      "df3": {
+        "positives": 60,
+        "passed": 50,
+        "pass_rate": 0.8333333333333334,
+        "negative_gains": 1,
+        "median_returned_db": 7.255587925885742,
+        "passed_nonnegative_sisdr": 49,
+        "median_passed_sisdr_db": 9.65930033794073
+      },
+      "added_passes": [],
+      "added_outputs": [],
+      "lost_passes": [],
+      "lost_outputs": [],
+      "r11_rejected_df3_pass": {
+        "recovered_pass": [],
+        "recovered_below_threshold": [],
+        "still_rejected": []
+      },
+      "both_returned": {
+        "n": 60,
+        "better": 0,
+        "worse": 0,
+        "median_change_db": 0.0
+      }
+    },
+    "stress": {
+      "r10": {
+        "positives": 60,
+        "passed": 49,
+        "pass_rate": 0.8166666666666667,
+        "negative_gains": 4,
+        "median_returned_db": 10.759742209039079,
+        "tp": 54,
+        "fn": 6,
+        "fp": 7,
+        "tn": 53,
+        "recall": 0.9,
+        "accuracy": 0.8916666666666667,
+        "f1": 0.8925619834710744,
+        "passed_nonnegative_sisdr": 21,
+        "median_passed_sisdr_db": -0.9343285347834343,
+        "paired_pass": 47,
+        "false_negatives": [
+          "env-04-stress",
+          "env-16-stress",
+          "env-24-stress",
+          "env-47-stress",
+          "env-50-stress",
+          "env-60-stress"
+        ]
+      },
+      "r11": {
+        "positives": 60,
+        "passed": 54,
+        "pass_rate": 0.9,
+        "negative_gains": 2,
+        "median_returned_db": 10.767844595545332,
+        "tp": 57,
+        "fn": 3,
+        "fp": 1,
+        "tn": 59,
+        "recall": 0.95,
+        "accuracy": 0.9666666666666667,
+        "f1": 0.9661016949152542,
+        "passed_nonnegative_sisdr": 21,
+        "median_passed_sisdr_db": -1.027260390551234,
+        "paired_pass": 53,
+        "false_negatives": [
+          "env-24-stress",
+          "env-36-stress",
+          "env-54-stress"
+        ]
+      },
+      "r12": {
+        "positives": 60,
+        "passed": 49,
+        "pass_rate": 0.8166666666666667,
+        "negative_gains": 2,
+        "median_returned_db": 10.769607527599973,
+        "tp": 54,
+        "fn": 6,
+        "fp": 2,
+        "tn": 58,
+        "recall": 0.9,
+        "accuracy": 0.9333333333333333,
+        "f1": 0.9310344827586207,
+        "passed_nonnegative_sisdr": 22,
+        "median_passed_sisdr_db": -0.5793342484320103,
+        "paired_pass": 49,
+        "false_negatives": [
+          "env-16-stress",
+          "env-24-stress",
+          "env-36-stress",
+          "env-47-stress",
+          "env-49-stress",
+          "env-54-stress"
+        ]
+      },
+      "df3": {
+        "positives": 60,
+        "passed": 53,
+        "pass_rate": 0.8833333333333333,
+        "negative_gains": 3,
+        "median_returned_db": 10.769607527599973,
+        "passed_nonnegative_sisdr": 24,
+        "median_passed_sisdr_db": -0.5793342484320103
+      },
+      "added_passes": [],
+      "added_outputs": [],
+      "lost_passes": [
+        "env-10-stress",
+        "env-16-stress",
+        "env-45-stress",
+        "env-47-stress",
+        "env-49-stress"
+      ],
+      "lost_outputs": [
+        "env-16-stress",
+        "env-47-stress",
+        "env-49-stress"
+      ],
+      "r11_rejected_df3_pass": {
+        "recovered_pass": [],
+        "recovered_below_threshold": [],
+        "still_rejected": []
+      },
+      "both_returned": {
+        "n": 54,
+        "better": 6,
+        "worse": 5,
+        "median_change_db": 0.0
+      }
+    },
+    "extreme": {
+      "r10": {
+        "positives": 60,
+        "passed": 22,
+        "pass_rate": 0.36666666666666664,
+        "negative_gains": 5,
+        "median_returned_db": 10.86249382547469,
+        "tp": 28,
+        "fn": 32,
+        "fp": 7,
+        "tn": 53,
+        "recall": 0.4666666666666667,
+        "accuracy": 0.675,
+        "f1": 0.5894736842105263,
+        "passed_nonnegative_sisdr": 9,
+        "median_passed_sisdr_db": -3.1549284685333863,
+        "paired_pass": 21,
+        "false_negatives": [
+          "env-01-extreme",
+          "env-02-extreme",
+          "env-03-extreme",
+          "env-04-extreme",
+          "env-05-extreme",
+          "env-08-extreme",
+          "env-10-extreme",
+          "env-11-extreme",
+          "env-15-extreme",
+          "env-16-extreme",
+          "env-17-extreme",
+          "env-19-extreme",
+          "env-22-extreme",
+          "env-24-extreme",
+          "env-26-extreme",
+          "env-28-extreme",
+          "env-29-extreme",
+          "env-30-extreme",
+          "env-32-extreme",
+          "env-33-extreme",
+          "env-40-extreme",
+          "env-41-extreme",
+          "env-43-extreme",
+          "env-44-extreme",
+          "env-45-extreme",
+          "env-47-extreme",
+          "env-49-extreme",
+          "env-50-extreme",
+          "env-52-extreme",
+          "env-53-extreme",
+          "env-58-extreme",
+          "env-60-extreme"
+        ]
+      },
+      "r11": {
+        "positives": 60,
+        "passed": 32,
+        "pass_rate": 0.5333333333333333,
+        "negative_gains": 3,
+        "median_returned_db": 11.724594341972743,
+        "tp": 36,
+        "fn": 24,
+        "fp": 1,
+        "tn": 59,
+        "recall": 0.6,
+        "accuracy": 0.7916666666666666,
+        "f1": 0.7422680412371134,
+        "passed_nonnegative_sisdr": 10,
+        "median_passed_sisdr_db": -5.379903412951832,
+        "paired_pass": 31,
+        "false_negatives": [
+          "env-03-extreme",
+          "env-04-extreme",
+          "env-05-extreme",
+          "env-10-extreme",
+          "env-15-extreme",
+          "env-16-extreme",
+          "env-17-extreme",
+          "env-19-extreme",
+          "env-22-extreme",
+          "env-24-extreme",
+          "env-26-extreme",
+          "env-28-extreme",
+          "env-30-extreme",
+          "env-32-extreme",
+          "env-33-extreme",
+          "env-36-extreme",
+          "env-43-extreme",
+          "env-47-extreme",
+          "env-50-extreme",
+          "env-52-extreme",
+          "env-53-extreme",
+          "env-54-extreme",
+          "env-56-extreme",
+          "env-60-extreme"
+        ]
+      },
+      "r12": {
+        "positives": 60,
+        "passed": 31,
+        "pass_rate": 0.5166666666666667,
+        "negative_gains": 2,
+        "median_returned_db": 10.938429283731395,
+        "tp": 36,
+        "fn": 24,
+        "fp": 2,
+        "tn": 58,
+        "recall": 0.6,
+        "accuracy": 0.7833333333333333,
+        "f1": 0.7346938775510204,
+        "passed_nonnegative_sisdr": 9,
+        "median_passed_sisdr_db": -5.56222534059998,
+        "paired_pass": 30,
+        "false_negatives": [
+          "env-04-extreme",
+          "env-05-extreme",
+          "env-10-extreme",
+          "env-14-extreme",
+          "env-16-extreme",
+          "env-22-extreme",
+          "env-24-extreme",
+          "env-26-extreme",
+          "env-27-extreme",
+          "env-28-extreme",
+          "env-30-extreme",
+          "env-32-extreme",
+          "env-33-extreme",
+          "env-42-extreme",
+          "env-43-extreme",
+          "env-45-extreme",
+          "env-47-extreme",
+          "env-49-extreme",
+          "env-52-extreme",
+          "env-53-extreme",
+          "env-54-extreme",
+          "env-56-extreme",
+          "env-58-extreme",
+          "env-60-extreme"
+        ]
+      },
+      "df3": {
+        "positives": 60,
+        "passed": 42,
+        "pass_rate": 0.7,
+        "negative_gains": 12,
+        "median_returned_db": 6.857481236558602,
+        "passed_nonnegative_sisdr": 10,
+        "median_passed_sisdr_db": -7.912780932625505
+      },
+      "added_passes": [
+        "env-03-extreme",
+        "env-19-extreme",
+        "env-50-extreme"
+      ],
+      "added_outputs": [
+        "env-03-extreme",
+        "env-15-extreme",
+        "env-17-extreme",
+        "env-19-extreme",
+        "env-36-extreme",
+        "env-50-extreme"
+      ],
+      "lost_passes": [
+        "env-27-extreme",
+        "env-42-extreme",
+        "env-49-extreme",
+        "env-58-extreme"
+      ],
+      "lost_outputs": [
+        "env-14-extreme",
+        "env-27-extreme",
+        "env-42-extreme",
+        "env-45-extreme",
+        "env-49-extreme",
+        "env-58-extreme"
+      ],
+      "r11_rejected_df3_pass": {
+        "recovered_pass": [
+          "env-03-extreme",
+          "env-19-extreme",
+          "env-50-extreme"
+        ],
+        "recovered_below_threshold": [],
+        "still_rejected": [
+          "env-04-extreme",
+          "env-05-extreme",
+          "env-16-extreme",
+          "env-22-extreme",
+          "env-28-extreme",
+          "env-52-extreme",
+          "env-53-extreme"
+        ]
+      },
+      "both_returned": {
+        "n": 30,
+        "better": 3,
+        "worse": 12,
+        "median_change_db": 0.0
+      }
+    }
+  },
+  "round11": {
+    "false_positives": {
+      "r10": [
+        "env11-02-control",
+        "env11-03-control",
+        "env11-39-control",
+        "env11-48-control",
+        "env11-52-control"
+      ],
+      "r11": [
+        "env11-02-control",
+        "env11-08-control",
+        "env11-23-control",
+        "env11-34-control",
+        "env11-39-control",
+        "env11-40-control",
+        "env11-48-control",
+        "env11-52-control"
+      ],
+      "r12": [
+        "env11-10-control",
+        "env11-34-control",
+        "env11-48-control"
+      ]
+    },
+    "r12_control_stem_to_input_db": {
+      "env11-10-control": -36.89784640640882,
+      "env11-34-control": -29.822526425294246,
+      "env11-48-control": -11.586810936255048
+    },
+    "added_fp": [
+      "env11-10-control"
+    ],
+    "resolved_fp": [
+      "env11-02-control",
+      "env11-08-control",
+      "env11-23-control",
+      "env11-39-control",
+      "env11-40-control",
+      "env11-52-control"
+    ],
+    "main": {
+      "r10": {
+        "positives": 60,
+        "passed": 51,
+        "pass_rate": 0.85,
+        "negative_gains": 3,
+        "median_returned_db": 7.957580379432018,
+        "tp": 60,
+        "fn": 0,
+        "fp": 5,
+        "tn": 55,
+        "recall": 1.0,
+        "accuracy": 0.9583333333333334,
+        "f1": 0.96,
+        "passed_nonnegative_sisdr": 49,
+        "median_passed_sisdr_db": 7.402105836052385,
+        "paired_pass": 48,
+        "false_negatives": []
+      },
+      "r11": {
+        "positives": 60,
+        "passed": 51,
+        "pass_rate": 0.85,
+        "negative_gains": 3,
+        "median_returned_db": 7.957580379432018,
+        "tp": 60,
+        "fn": 0,
+        "fp": 8,
+        "tn": 52,
+        "recall": 1.0,
+        "accuracy": 0.9333333333333333,
+        "f1": 0.9375,
+        "passed_nonnegative_sisdr": 49,
+        "median_passed_sisdr_db": 7.402105836052385,
+        "paired_pass": 45,
+        "false_negatives": []
+      },
+      "r12": {
+        "positives": 60,
+        "passed": 50,
+        "pass_rate": 0.8333333333333334,
+        "negative_gains": 3,
+        "median_returned_db": 7.957580379432018,
+        "tp": 60,
+        "fn": 0,
+        "fp": 3,
+        "tn": 57,
+        "recall": 1.0,
+        "accuracy": 0.975,
+        "f1": 0.975609756097561,
+        "passed_nonnegative_sisdr": 49,
+        "median_passed_sisdr_db": 7.487753664220904,
+        "paired_pass": 47,
+        "false_negatives": []
+      },
+      "df3": {
+        "positives": 60,
+        "passed": 52,
+        "pass_rate": 0.8666666666666667,
+        "negative_gains": 3,
+        "median_returned_db": 8.057284638672282,
+        "passed_nonnegative_sisdr": 51,
+        "median_passed_sisdr_db": 8.14931375309369
+      },
+      "added_passes": [],
+      "added_outputs": [],
+      "lost_passes": [
+        "env11-06-main"
+      ],
+      "lost_outputs": [],
+      "r11_rejected_df3_pass": {
+        "recovered_pass": [],
+        "recovered_below_threshold": [],
+        "still_rejected": []
+      },
+      "both_returned": {
+        "n": 60,
+        "better": 2,
+        "worse": 1,
+        "median_change_db": 0.0
+      }
+    },
+    "stress": {
+      "r10": {
+        "positives": 60,
+        "passed": 44,
+        "pass_rate": 0.7333333333333333,
+        "negative_gains": 2,
+        "median_returned_db": 11.532153948426185,
+        "tp": 48,
+        "fn": 12,
+        "fp": 5,
+        "tn": 55,
+        "recall": 0.8,
+        "accuracy": 0.8583333333333333,
+        "f1": 0.8495575221238938,
+        "passed_nonnegative_sisdr": 21,
+        "median_passed_sisdr_db": -0.31315688845662937,
+        "paired_pass": 42,
+        "false_negatives": [
+          "env11-06-stress",
+          "env11-09-stress",
+          "env11-10-stress",
+          "env11-15-stress",
+          "env11-18-stress",
+          "env11-20-stress",
+          "env11-28-stress",
+          "env11-34-stress",
+          "env11-35-stress",
+          "env11-36-stress",
+          "env11-37-stress",
+          "env11-45-stress"
+        ]
+      },
+      "r11": {
+        "positives": 60,
+        "passed": 46,
+        "pass_rate": 0.7666666666666667,
+        "negative_gains": 2,
+        "median_returned_db": 11.310376619903913,
+        "tp": 51,
+        "fn": 9,
+        "fp": 8,
+        "tn": 52,
+        "recall": 0.85,
+        "accuracy": 0.8583333333333333,
+        "f1": 0.8571428571428571,
+        "passed_nonnegative_sisdr": 21,
+        "median_passed_sisdr_db": -0.49709804241567834,
+        "paired_pass": 40,
+        "false_negatives": [
+          "env11-06-stress",
+          "env11-09-stress",
+          "env11-15-stress",
+          "env11-18-stress",
+          "env11-20-stress",
+          "env11-28-stress",
+          "env11-30-stress",
+          "env11-36-stress",
+          "env11-37-stress"
+        ]
+      },
+      "r12": {
+        "positives": 60,
+        "passed": 46,
+        "pass_rate": 0.7666666666666667,
+        "negative_gains": 1,
+        "median_returned_db": 11.310376619903913,
+        "tp": 51,
+        "fn": 9,
+        "fp": 3,
+        "tn": 57,
+        "recall": 0.85,
+        "accuracy": 0.9,
+        "f1": 0.8947368421052632,
+        "passed_nonnegative_sisdr": 21,
+        "median_passed_sisdr_db": -0.49709804241567834,
+        "paired_pass": 44,
+        "false_negatives": [
+          "env11-06-stress",
+          "env11-09-stress",
+          "env11-15-stress",
+          "env11-18-stress",
+          "env11-20-stress",
+          "env11-27-stress",
+          "env11-36-stress",
+          "env11-44-stress",
+          "env11-45-stress"
+        ]
+      },
+      "df3": {
+        "positives": 60,
+        "passed": 50,
+        "pass_rate": 0.8333333333333334,
+        "negative_gains": 3,
+        "median_returned_db": 11.07322628309288,
+        "passed_nonnegative_sisdr": 23,
+        "median_passed_sisdr_db": -0.49709804241567834
+      },
+      "added_passes": [
+        "env11-28-stress",
+        "env11-30-stress"
+      ],
+      "added_outputs": [
+        "env11-28-stress",
+        "env11-30-stress",
+        "env11-37-stress"
+      ],
+      "lost_passes": [
+        "env11-23-stress",
+        "env11-44-stress"
+      ],
+      "lost_outputs": [
+        "env11-27-stress",
+        "env11-44-stress",
+        "env11-45-stress"
+      ],
+      "r11_rejected_df3_pass": {
+        "recovered_pass": [
+          "env11-28-stress",
+          "env11-30-stress"
+        ],
+        "recovered_below_threshold": [],
+        "still_rejected": [
+          "env11-09-stress",
+          "env11-20-stress",
+          "env11-36-stress"
+        ]
+      },
+      "both_returned": {
+        "n": 48,
+        "better": 6,
+        "worse": 8,
+        "median_change_db": 0.0
+      }
+    },
+    "extreme": {
+      "r10": {
+        "positives": 60,
+        "passed": 20,
+        "pass_rate": 0.3333333333333333,
+        "negative_gains": 6,
+        "median_returned_db": 10.598320602264472,
+        "tp": 29,
+        "fn": 31,
+        "fp": 5,
+        "tn": 55,
+        "recall": 0.48333333333333334,
+        "accuracy": 0.7,
+        "f1": 0.6170212765957447,
+        "passed_nonnegative_sisdr": 7,
+        "median_passed_sisdr_db": -4.166564663105517,
+        "paired_pass": 19,
+        "false_negatives": [
+          "env11-06-extreme",
+          "env11-07-extreme",
+          "env11-08-extreme",
+          "env11-09-extreme",
+          "env11-10-extreme",
+          "env11-11-extreme",
+          "env11-15-extreme",
+          "env11-18-extreme",
+          "env11-19-extreme",
+          "env11-20-extreme",
+          "env11-21-extreme",
+          "env11-22-extreme",
+          "env11-27-extreme",
+          "env11-28-extreme",
+          "env11-29-extreme",
+          "env11-32-extreme",
+          "env11-33-extreme",
+          "env11-35-extreme",
+          "env11-36-extreme",
+          "env11-37-extreme",
+          "env11-38-extreme",
+          "env11-40-extreme",
+          "env11-42-extreme",
+          "env11-43-extreme",
+          "env11-44-extreme",
+          "env11-45-extreme",
+          "env11-49-extreme",
+          "env11-50-extreme",
+          "env11-51-extreme",
+          "env11-55-extreme",
+          "env11-58-extreme"
+        ]
+      },
+      "r11": {
+        "positives": 60,
+        "passed": 25,
+        "pass_rate": 0.4166666666666667,
+        "negative_gains": 6,
+        "median_returned_db": 9.520988829111166,
+        "tp": 35,
+        "fn": 25,
+        "fp": 8,
+        "tn": 52,
+        "recall": 0.5833333333333334,
+        "accuracy": 0.725,
+        "f1": 0.6796116504854369,
+        "passed_nonnegative_sisdr": 8,
+        "median_passed_sisdr_db": -4.323799462179231,
+        "paired_pass": 22,
+        "false_negatives": [
+          "env11-03-extreme",
+          "env11-06-extreme",
+          "env11-09-extreme",
+          "env11-10-extreme",
+          "env11-11-extreme",
+          "env11-15-extreme",
+          "env11-18-extreme",
+          "env11-20-extreme",
+          "env11-21-extreme",
+          "env11-22-extreme",
+          "env11-28-extreme",
+          "env11-29-extreme",
+          "env11-30-extreme",
+          "env11-31-extreme",
+          "env11-32-extreme",
+          "env11-33-extreme",
+          "env11-35-extreme",
+          "env11-36-extreme",
+          "env11-37-extreme",
+          "env11-42-extreme",
+          "env11-43-extreme",
+          "env11-44-extreme",
+          "env11-45-extreme",
+          "env11-50-extreme",
+          "env11-51-extreme"
+        ]
+      },
+      "r12": {
+        "positives": 60,
+        "passed": 29,
+        "pass_rate": 0.48333333333333334,
+        "negative_gains": 3,
+        "median_returned_db": 11.285743221288005,
+        "tp": 33,
+        "fn": 27,
+        "fp": 3,
+        "tn": 57,
+        "recall": 0.55,
+        "accuracy": 0.75,
+        "f1": 0.6875,
+        "passed_nonnegative_sisdr": 8,
+        "median_passed_sisdr_db": -5.406331511902128,
+        "paired_pass": 28,
+        "false_negatives": [
+          "env11-02-extreme",
+          "env11-06-extreme",
+          "env11-08-extreme",
+          "env11-09-extreme",
+          "env11-10-extreme",
+          "env11-11-extreme",
+          "env11-15-extreme",
+          "env11-18-extreme",
+          "env11-20-extreme",
+          "env11-21-extreme",
+          "env11-23-extreme",
+          "env11-24-extreme",
+          "env11-27-extreme",
+          "env11-28-extreme",
+          "env11-29-extreme",
+          "env11-31-extreme",
+          "env11-33-extreme",
+          "env11-35-extreme",
+          "env11-36-extreme",
+          "env11-37-extreme",
+          "env11-38-extreme",
+          "env11-39-extreme",
+          "env11-42-extreme",
+          "env11-43-extreme",
+          "env11-45-extreme",
+          "env11-51-extreme",
+          "env11-59-extreme"
+        ]
+      },
+      "df3": {
+        "positives": 60,
+        "passed": 33,
+        "pass_rate": 0.55,
+        "negative_gains": 22,
+        "median_returned_db": 5.118495294870317,
+        "passed_nonnegative_sisdr": 7,
+        "median_passed_sisdr_db": -5.778682644401812
+      },
+      "added_passes": [
+        "env11-22-extreme",
+        "env11-30-extreme",
+        "env11-32-extreme",
+        "env11-44-extreme",
+        "env11-50-extreme"
+      ],
+      "added_outputs": [
+        "env11-03-extreme",
+        "env11-22-extreme",
+        "env11-30-extreme",
+        "env11-32-extreme",
+        "env11-44-extreme",
+        "env11-50-extreme"
+      ],
+      "lost_passes": [
+        "env11-19-extreme"
+      ],
+      "lost_outputs": [
+        "env11-02-extreme",
+        "env11-08-extreme",
+        "env11-23-extreme",
+        "env11-24-extreme",
+        "env11-27-extreme",
+        "env11-38-extreme",
+        "env11-39-extreme",
+        "env11-59-extreme"
+      ],
+      "r11_rejected_df3_pass": {
+        "recovered_pass": [
+          "env11-22-extreme",
+          "env11-30-extreme",
+          "env11-32-extreme",
+          "env11-44-extreme",
+          "env11-50-extreme"
+        ],
+        "recovered_below_threshold": [],
+        "still_rejected": [
+          "env11-20-extreme",
+          "env11-35-extreme",
+          "env11-36-extreme",
+          "env11-43-extreme"
+        ]
+      },
+      "both_returned": {
+        "n": 27,
+        "better": 9,
+        "worse": 10,
+        "median_change_db": 0.0
+      }
+    }
+  }
+}

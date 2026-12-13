@@ -1,0 +1,53 @@
+{
+  "artist": "Owen Earl / Cowboy Collective",
+  "album": "Songs of the Cowboy (Vol. 01) – Remix Stems",
+  "repository": "https://github.com/CowboyCollective/CowboySongs-01",
+  "revision": "fa9b14da6efa9f64702a3d5f7ffab1eaa9733996",
+  "rights": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "credits_url": "https://cowboycollective.bandcamp.com/album/songs-of-the-cowboy-vol-01-remix-stems",
+  "files": [
+    {
+      "role": "instrumental",
+      "path": "Stems/01 Cowboy Man/01 Instrumental.wav",
+      "git_blob": "ee9108befa895b0829ea6f84fac157dd96849727",
+      "bytes": 16454732,
+      "sha256": "a7e68c34e30e7ee014b0b35860da0314ed2f6753a43f0d0940ac6a49265e6358"
+    },
+    {
+      "role": "vocals",
+      "path": "Stems/01 Cowboy Man/03 Main Vocals (with effects).wav",
+      "git_blob": "ff20dca05cce61268f73c5e4889d10e891aaf0e8",
+      "bytes": 16454732,
+      "sha256": "36584b1347cffadeefbcfb8db5c6779260df17c7300b6f9a0bbfc0f15e0aa42c"
+    },
+    {
+      "role": "instrumental",
+      "path": "Stems/02 I'm a Cowboy/01 Instrumental.wav",
+      "git_blob": "907eedeac66ff9a839fe50c2a35757ffaaabb65d",
+      "bytes": 18791756,
+      "sha256": "dce854bc7f170a147d614c52ed18b7d034d8b2025ba2325beea7cbfb40038736"
+    },
+    {
+      "role": "vocals",
+      "path": "Stems/02 I'm a Cowboy/03 Main Vocals (with effects).wav",
+      "git_blob": "1b39e6261fc8d2f8271fa7a6ce1ee9ff036bda47",
+      "bytes": 18791756,
+      "sha256": "97c0a84a0e3c8205bff3777bf41cf202ccbf12748a530783298f4528ed5d1bad"
+    },
+    {
+      "role": "instrumental",
+      "path": "Stems/03 Cowboy Jail/01 Instrumental.wav",
+      "git_blob": "5318e36a12aba82eebd6b62efbcd4d2837d193a5",
+      "bytes": 16506452,
+      "sha256": "e1e957b07f1451ceaef1c80c1f23bf13ab23972fe5ecfec9e494ccbddf0c3192"
+    },
+    {
+      "role": "vocals",
+      "path": "Stems/03 Cowboy Jail/03 Main Vocals (with effects).wav",
+      "git_blob": "c67d6689419452826014cae185a174e795812716",
+      "bytes": 16506452,
+      "sha256": "90e09313bd6ed77853b820223e2f34d1e34e52f1386b2378d107c7753bde7792"
+    }
+  ]
+}

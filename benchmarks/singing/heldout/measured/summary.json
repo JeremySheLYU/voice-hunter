@@ -1,0 +1,56 @@
+{
+  "all": {
+    "clips": 9,
+    "speech": {
+      "returned": 8,
+      "useful": 2,
+      "median_returned_db": 1.3899051618359612
+    },
+    "singing": {
+      "returned": 9,
+      "useful": 6,
+      "median_returned_db": 8.916723732454647
+    }
+  },
+  "by_song": {
+    "01 Cowboy Man": {
+      "clips": 3,
+      "speech": {
+        "returned": 2,
+        "useful": 1,
+        "median_returned_db": 2.1030419274740346
+      },
+      "singing": {
+        "returned": 3,
+        "useful": 3,
+        "median_returned_db": 10.01512718862915
+      }
+    },
+    "02 I'm a Cowboy": {
+      "clips": 3,
+      "speech": {
+        "returned": 3,
+        "useful": 1,
+        "median_returned_db": 1.3619365594771953
+      },
+      "singing": {
+        "returned": 3,
+        "useful": 3,
+        "median_returned_db": 9.34509593326409
+      }
+    },
+    "03 Cowboy Jail": {
+      "clips": 3,
+      "speech": {
+        "returned": 3,
+        "useful": 0,
+        "median_returned_db": 1.4178737641947274
+      },
+      "singing": {
+        "returned": 3,
+        "useful": 0,
+        "median_returned_db": 1.9683912886754171
+      }
+    }
+  }
+}

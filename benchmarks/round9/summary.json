@@ -1,0 +1,1132 @@
+{
+  "regression": {
+    "all": {
+      "r8": {
+        "n": 60,
+        "passes": 50,
+        "pass_rate": 0.8333333333333334,
+        "median_returned_db": 10.056330756644272,
+        "worse": 2,
+        "tp": 58,
+        "fn": 2,
+        "recall": 0.9666666666666667,
+        "fp": 2,
+        "tn": 58,
+        "f1": 0.9666666666666667,
+        "accuracy": 0.9666666666666667
+      },
+      "r9": {
+        "n": 60,
+        "passes": 52,
+        "pass_rate": 0.8666666666666667,
+        "median_returned_db": 10.251894253117186,
+        "worse": 2,
+        "tp": 60,
+        "fn": 0,
+        "recall": 1.0,
+        "fp": 0,
+        "tn": 60,
+        "f1": 1.0,
+        "accuracy": 1.0
+      }
+    },
+    "scene/environment": {
+      "r8": {
+        "n": 30,
+        "passes": 23,
+        "pass_rate": 0.7666666666666667,
+        "median_returned_db": 7.467325930863199,
+        "worse": 2,
+        "tp": 30,
+        "fn": 0,
+        "recall": 1.0,
+        "fp": 0,
+        "tn": 30,
+        "f1": 1.0,
+        "accuracy": 1.0
+      },
+      "r9": {
+        "n": 30,
+        "passes": 23,
+        "pass_rate": 0.7666666666666667,
+        "median_returned_db": 7.546769914914262,
+        "worse": 2,
+        "tp": 30,
+        "fn": 0,
+        "recall": 1.0,
+        "fp": 0,
+        "tn": 30,
+        "f1": 1.0,
+        "accuracy": 1.0
+      }
+    },
+    "scene/music": {
+      "r8": {
+        "n": 30,
+        "passes": 27,
+        "pass_rate": 0.9,
+        "median_returned_db": 12.684854492839627,
+        "worse": 0,
+        "tp": 28,
+        "fn": 2,
+        "recall": 0.9333333333333333,
+        "fp": 2,
+        "tn": 28,
+        "f1": 0.9333333333333333,
+        "accuracy": 0.9333333333333333
+      },
+      "r9": {
+        "n": 30,
+        "passes": 29,
+        "pass_rate": 0.9666666666666667,
+        "median_returned_db": 13.149685297109668,
+        "worse": 0,
+        "tp": 30,
+        "fn": 0,
+        "recall": 1.0,
+        "fp": 0,
+        "tn": 30,
+        "f1": 1.0,
+        "accuracy": 1.0
+      }
+    },
+    "language/cantonese": {
+      "r8": {
+        "n": 20,
+        "passes": 18,
+        "pass_rate": 0.9,
+        "median_returned_db": 10.770456148554631,
+        "worse": 0,
+        "tp": 19,
+        "fn": 1,
+        "recall": 0.95
+      },
+      "r9": {
+        "n": 20,
+        "passes": 18,
+        "pass_rate": 0.9,
+        "median_returned_db": 12.724096852755192,
+        "worse": 0,
+        "tp": 20,
+        "fn": 0,
+        "recall": 1.0
+      }
+    },
+    "language/english": {
+      "r8": {
+        "n": 20,
+        "passes": 15,
+        "pass_rate": 0.75,
+        "median_returned_db": 8.929260764869614,
+        "worse": 1,
+        "tp": 19,
+        "fn": 1,
+        "recall": 0.95
+      },
+      "r9": {
+        "n": 20,
+        "passes": 16,
+        "pass_rate": 0.8,
+        "median_returned_db": 9.580869568237937,
+        "worse": 1,
+        "tp": 20,
+        "fn": 0,
+        "recall": 1.0
+      }
+    },
+    "language/mandarin": {
+      "r8": {
+        "n": 20,
+        "passes": 17,
+        "pass_rate": 0.85,
+        "median_returned_db": 10.081437905266935,
+        "worse": 1,
+        "tp": 20,
+        "fn": 0,
+        "recall": 1.0
+      },
+      "r9": {
+        "n": 20,
+        "passes": 18,
+        "pass_rate": 0.9,
+        "median_returned_db": 10.081437905266935,
+        "worse": 1,
+        "tp": 20,
+        "fn": 0,
+        "recall": 1.0
+      }
+    },
+    "snr_db/-6": {
+      "r8": {
+        "n": 20,
+        "passes": 16,
+        "pass_rate": 0.8,
+        "median_returned_db": 12.977515045032185,
+        "worse": 0,
+        "tp": 18,
+        "fn": 2,
+        "recall": 0.9
+      },
+      "r9": {
+        "n": 20,
+        "passes": 18,
+        "pass_rate": 0.9,
+        "median_returned_db": 13.605020388663842,
+        "worse": 0,
+        "tp": 20,
+        "fn": 0,
+        "recall": 1.0
+      }
+    },
+    "snr_db/0": {
+      "r8": {
+        "n": 20,
+        "passes": 18,
+        "pass_rate": 0.9,
+        "median_returned_db": 8.994518948162915,
+        "worse": 0,
+        "tp": 20,
+        "fn": 0,
+        "recall": 1.0
+      },
+      "r9": {
+        "n": 20,
+        "passes": 18,
+        "pass_rate": 0.9,
+        "median_returned_db": 8.994518948162915,
+        "worse": 0,
+        "tp": 20,
+        "fn": 0,
+        "recall": 1.0
+      }
+    },
+    "snr_db/6": {
+      "r8": {
+        "n": 20,
+        "passes": 16,
+        "pass_rate": 0.8,
+        "median_returned_db": 9.526791691001876,
+        "worse": 2,
+        "tp": 20,
+        "fn": 0,
+        "recall": 1.0
+      },
+      "r9": {
+        "n": 20,
+        "passes": 16,
+        "pass_rate": 0.8,
+        "median_returned_db": 9.526791691001876,
+        "worse": 2,
+        "tp": 20,
+        "fn": 0,
+        "recall": 1.0
+      }
+    },
+    "paired": {
+      "r9_only": [
+        "music-03-speech",
+        "music-25-speech",
+        "music-26-speech"
+      ],
+      "r8_only": [
+        "music-10-speech"
+      ]
+    },
+    "detection_errors": {
+      "r8": [
+        "music-03-speech",
+        "music-06-control",
+        "music-10-control",
+        "music-25-speech"
+      ],
+      "r9": []
+    }
+  },
+  "main": {
+    "all": {
+      "r8": {
+        "n": 60,
+        "passes": 56,
+        "pass_rate": 0.9333333333333333,
+        "median_returned_db": 11.28342691254527,
+        "worse": 2,
+        "tp": 59,
+        "fn": 1,
+        "recall": 0.9833333333333333,
+        "fp": 0,
+        "tn": 60,
+        "f1": 0.9915966386554622,
+        "accuracy": 0.9916666666666667
+      },
+      "r9": {
+        "n": 60,
+        "passes": 58,
+        "pass_rate": 0.9666666666666667,
+        "median_returned_db": 12.059335155438418,
+        "worse": 2,
+        "tp": 60,
+        "fn": 0,
+        "recall": 1.0,
+        "fp": 0,
+        "tn": 60,
+        "f1": 1.0,
+        "accuracy": 1.0
+      },
+      "df3": {
+        "n": 60,
+        "passes": 47,
+        "pass_rate": 0.7833333333333333,
+        "median_returned_db": 8.155478430733076,
+        "worse": 5
+      },
+      "htdemucs": {
+        "n": 60,
+        "passes": 53,
+        "pass_rate": 0.8833333333333333,
+        "median_returned_db": 11.912369744022767,
+        "worse": 3
+      }
+    },
+    "scene/music": {
+      "r8": {
+        "n": 30,
+        "passes": 28,
+        "pass_rate": 0.9333333333333333,
+        "median_returned_db": 12.179241367351265,
+        "worse": 0,
+        "tp": 29,
+        "fn": 1,
+        "recall": 0.9666666666666667,
+        "fp": 0,
+        "tn": 30,
+        "f1": 0.9830508474576272,
+        "accuracy": 0.9833333333333333
+      },
+      "r9": {
+        "n": 30,
+        "passes": 30,
+        "pass_rate": 1.0,
+        "median_returned_db": 12.172210624029926,
+        "worse": 0,
+        "tp": 30,
+        "fn": 0,
+        "recall": 1.0,
+        "fp": 0,
+        "tn": 30,
+        "f1": 1.0,
+        "accuracy": 1.0
+      },
+      "df3": {
+        "n": 30,
+        "passes": 21,
+        "pass_rate": 0.7,
+        "median_returned_db": 7.070469139860034,
+        "worse": 2
+      },
+      "htdemucs": {
+        "n": 30,
+        "passes": 30,
+        "pass_rate": 1.0,
+        "median_returned_db": 12.172210624029926,
+        "worse": 0
+      }
+    },
+    "scene/noise": {
+      "r8": {
+        "n": 15,
+        "passes": 13,
+        "pass_rate": 0.8666666666666667,
+        "median_returned_db": 9.466081554217647,
+        "worse": 2,
+        "tp": 15,
+        "fn": 0,
+        "recall": 1.0,
+        "fp": 0,
+        "tn": 15,
+        "f1": 1.0,
+        "accuracy": 1.0
+      },
+      "r9": {
+        "n": 15,
+        "passes": 13,
+        "pass_rate": 0.8666666666666667,
+        "median_returned_db": 9.466081554217647,
+        "worse": 2,
+        "tp": 15,
+        "fn": 0,
+        "recall": 1.0,
+        "fp": 0,
+        "tn": 15,
+        "f1": 1.0,
+        "accuracy": 1.0
+      },
+      "df3": {
+        "n": 15,
+        "passes": 13,
+        "pass_rate": 0.8666666666666667,
+        "median_returned_db": 9.466081554217647,
+        "worse": 2
+      },
+      "htdemucs": {
+        "n": 15,
+        "passes": 8,
+        "pass_rate": 0.5333333333333333,
+        "median_returned_db": 3.144544165818969,
+        "worse": 3
+      }
+    },
+    "scene/wind": {
+      "r8": {
+        "n": 15,
+        "passes": 15,
+        "pass_rate": 1.0,
+        "median_returned_db": 13.518140919541738,
+        "worse": 0,
+        "tp": 15,
+        "fn": 0,
+        "recall": 1.0,
+        "fp": 0,
+        "tn": 15,
+        "f1": 1.0,
+        "accuracy": 1.0
+      },
+      "r9": {
+        "n": 15,
+        "passes": 15,
+        "pass_rate": 1.0,
+        "median_returned_db": 14.068776480354671,
+        "worse": 0,
+        "tp": 15,
+        "fn": 0,
+        "recall": 1.0,
+        "fp": 0,
+        "tn": 15,
+        "f1": 1.0,
+        "accuracy": 1.0
+      },
+      "df3": {
+        "n": 15,
+        "passes": 13,
+        "pass_rate": 0.8666666666666667,
+        "median_returned_db": 9.657451643707631,
+        "worse": 1
+      },
+      "htdemucs": {
+        "n": 15,
+        "passes": 15,
+        "pass_rate": 1.0,
+        "median_returned_db": 14.068776480354671,
+        "worse": 0
+      }
+    },
+    "language/cantonese": {
+      "r8": {
+        "n": 20,
+        "passes": 19,
+        "pass_rate": 0.95,
+        "median_returned_db": 11.001911651314519,
+        "worse": 0,
+        "tp": 20,
+        "fn": 0,
+        "recall": 1.0
+      },
+      "r9": {
+        "n": 20,
+        "passes": 20,
+        "pass_rate": 1.0,
+        "median_returned_db": 11.001911651314519,
+        "worse": 0,
+        "tp": 20,
+        "fn": 0,
+        "recall": 1.0
+      },
+      "df3": {
+        "n": 20,
+        "passes": 18,
+        "pass_rate": 0.9,
+        "median_returned_db": 7.9840345000639275,
+        "worse": 1
+      },
+      "htdemucs": {
+        "n": 20,
+        "passes": 18,
+        "pass_rate": 0.9,
+        "median_returned_db": 11.001911651314519,
+        "worse": 1
+      }
+    },
+    "language/english": {
+      "r8": {
+        "n": 20,
+        "passes": 17,
+        "pass_rate": 0.85,
+        "median_returned_db": 12.179241367351265,
+        "worse": 2,
+        "tp": 19,
+        "fn": 1,
+        "recall": 0.95
+      },
+      "r9": {
+        "n": 20,
+        "passes": 18,
+        "pass_rate": 0.9,
+        "median_returned_db": 12.848691143446501,
+        "worse": 2,
+        "tp": 20,
+        "fn": 0,
+        "recall": 1.0
+      },
+      "df3": {
+        "n": 20,
+        "passes": 13,
+        "pass_rate": 0.65,
+        "median_returned_db": 7.007699571491334,
+        "worse": 3
+      },
+      "htdemucs": {
+        "n": 20,
+        "passes": 17,
+        "pass_rate": 0.85,
+        "median_returned_db": 12.172210624029926,
+        "worse": 1
+      }
+    },
+    "language/mandarin": {
+      "r8": {
+        "n": 20,
+        "passes": 20,
+        "pass_rate": 1.0,
+        "median_returned_db": 12.732087845065049,
+        "worse": 0,
+        "tp": 20,
+        "fn": 0,
+        "recall": 1.0
+      },
+      "r9": {
+        "n": 20,
+        "passes": 20,
+        "pass_rate": 1.0,
+        "median_returned_db": 12.732087845065049,
+        "worse": 0,
+        "tp": 20,
+        "fn": 0,
+        "recall": 1.0
+      },
+      "df3": {
+        "n": 20,
+        "passes": 16,
+        "pass_rate": 0.8,
+        "median_returned_db": 9.561766598962638,
+        "worse": 1
+      },
+      "htdemucs": {
+        "n": 20,
+        "passes": 18,
+        "pass_rate": 0.9,
+        "median_returned_db": 12.732087845065049,
+        "worse": 1
+      }
+    },
+    "snr_db/-6": {
+      "r8": {
+        "n": 20,
+        "passes": 20,
+        "pass_rate": 1.0,
+        "median_returned_db": 16.334859538748333,
+        "worse": 0,
+        "tp": 20,
+        "fn": 0,
+        "recall": 1.0
+      },
+      "r9": {
+        "n": 20,
+        "passes": 20,
+        "pass_rate": 1.0,
+        "median_returned_db": 16.334859538748333,
+        "worse": 0,
+        "tp": 20,
+        "fn": 0,
+        "recall": 1.0
+      },
+      "df3": {
+        "n": 20,
+        "passes": 19,
+        "pass_rate": 0.95,
+        "median_returned_db": 11.111885048481302,
+        "worse": 0
+      },
+      "htdemucs": {
+        "n": 20,
+        "passes": 18,
+        "pass_rate": 0.9,
+        "median_returned_db": 15.574739238505149,
+        "worse": 1
+      }
+    },
+    "snr_db/0": {
+      "r8": {
+        "n": 20,
+        "passes": 19,
+        "pass_rate": 0.95,
+        "median_returned_db": 11.28342691254527,
+        "worse": 0,
+        "tp": 19,
+        "fn": 1,
+        "recall": 0.95
+      },
+      "r9": {
+        "n": 20,
+        "passes": 20,
+        "pass_rate": 1.0,
+        "median_returned_db": 12.436251711396089,
+        "worse": 0,
+        "tp": 20,
+        "fn": 0,
+        "recall": 1.0
+      },
+      "df3": {
+        "n": 20,
+        "passes": 17,
+        "pass_rate": 0.85,
+        "median_returned_db": 7.9840345000639275,
+        "worse": 1
+      },
+      "htdemucs": {
+        "n": 20,
+        "passes": 19,
+        "pass_rate": 0.95,
+        "median_returned_db": 12.436251711396089,
+        "worse": 1
+      }
+    },
+    "snr_db/6": {
+      "r8": {
+        "n": 20,
+        "passes": 17,
+        "pass_rate": 0.85,
+        "median_returned_db": 8.327953032001764,
+        "worse": 2,
+        "tp": 20,
+        "fn": 0,
+        "recall": 1.0
+      },
+      "r9": {
+        "n": 20,
+        "passes": 18,
+        "pass_rate": 0.9,
+        "median_returned_db": 8.327953032001764,
+        "worse": 2,
+        "tp": 20,
+        "fn": 0,
+        "recall": 1.0
+      },
+      "df3": {
+        "n": 20,
+        "passes": 11,
+        "pass_rate": 0.55,
+        "median_returned_db": 3.9029151885782545,
+        "worse": 4
+      },
+      "htdemucs": {
+        "n": 20,
+        "passes": 16,
+        "pass_rate": 0.8,
+        "median_returned_db": 7.55647765692026,
+        "worse": 1
+      }
+    },
+    "paired": {
+      "r9_only": [
+        "music-01-speech",
+        "music-12-speech"
+      ],
+      "r8_only": []
+    },
+    "detection_errors": {
+      "r8": [
+        "music-12-speech"
+      ],
+      "r9": []
+    }
+  },
+  "stress": {
+    "all": {
+      "r8": {
+        "n": 30,
+        "passes": 24,
+        "pass_rate": 0.8,
+        "median_returned_db": 19.030140443785335,
+        "worse": 0,
+        "tp": 24,
+        "fn": 6,
+        "recall": 0.8
+      },
+      "r9": {
+        "n": 30,
+        "passes": 26,
+        "pass_rate": 0.8666666666666667,
+        "median_returned_db": 21.073506329400125,
+        "worse": 0,
+        "tp": 26,
+        "fn": 4,
+        "recall": 0.8666666666666667
+      },
+      "df3": {
+        "n": 30,
+        "passes": 27,
+        "pass_rate": 0.9,
+        "median_returned_db": 16.235423017063045,
+        "worse": 3
+      },
+      "htdemucs": {
+        "n": 30,
+        "passes": 22,
+        "pass_rate": 0.7333333333333333,
+        "median_returned_db": 16.614579453982664,
+        "worse": 4
+      }
+    },
+    "scene/noise": {
+      "r8": {
+        "n": 15,
+        "passes": 11,
+        "pass_rate": 0.7333333333333333,
+        "median_returned_db": 19.615464490464518,
+        "worse": 0,
+        "tp": 11,
+        "fn": 4,
+        "recall": 0.7333333333333333
+      },
+      "r9": {
+        "n": 15,
+        "passes": 11,
+        "pass_rate": 0.7333333333333333,
+        "median_returned_db": 19.615464490464518,
+        "worse": 0,
+        "tp": 11,
+        "fn": 4,
+        "recall": 0.7333333333333333
+      },
+      "df3": {
+        "n": 15,
+        "passes": 14,
+        "pass_rate": 0.9333333333333333,
+        "median_returned_db": 15.210006537538677,
+        "worse": 1
+      },
+      "htdemucs": {
+        "n": 15,
+        "passes": 7,
+        "pass_rate": 0.4666666666666667,
+        "median_returned_db": 0.40826376658785435,
+        "worse": 4
+      }
+    },
+    "scene/wind": {
+      "r8": {
+        "n": 15,
+        "passes": 13,
+        "pass_rate": 0.8666666666666667,
+        "median_returned_db": 18.41648375487559,
+        "worse": 0,
+        "tp": 13,
+        "fn": 2,
+        "recall": 0.8666666666666667
+      },
+      "r9": {
+        "n": 15,
+        "passes": 15,
+        "pass_rate": 1.0,
+        "median_returned_db": 22.616471508813525,
+        "worse": 0,
+        "tp": 15,
+        "fn": 0,
+        "recall": 1.0
+      },
+      "df3": {
+        "n": 15,
+        "passes": 13,
+        "pass_rate": 0.8666666666666667,
+        "median_returned_db": 16.84813915263742,
+        "worse": 2
+      },
+      "htdemucs": {
+        "n": 15,
+        "passes": 15,
+        "pass_rate": 1.0,
+        "median_returned_db": 22.616471508813525,
+        "worse": 0
+      }
+    },
+    "language/cantonese": {
+      "r8": {
+        "n": 10,
+        "passes": 8,
+        "pass_rate": 0.8,
+        "median_returned_db": 18.413522057517866,
+        "worse": 0,
+        "tp": 8,
+        "fn": 2,
+        "recall": 0.8
+      },
+      "r9": {
+        "n": 10,
+        "passes": 9,
+        "pass_rate": 0.9,
+        "median_returned_db": 22.032962551289284,
+        "worse": 0,
+        "tp": 9,
+        "fn": 1,
+        "recall": 0.9
+      },
+      "df3": {
+        "n": 10,
+        "passes": 10,
+        "pass_rate": 1.0,
+        "median_returned_db": 15.949871689871765,
+        "worse": 0
+      },
+      "htdemucs": {
+        "n": 10,
+        "passes": 8,
+        "pass_rate": 0.8,
+        "median_returned_db": 17.063664994360437,
+        "worse": 1
+      }
+    },
+    "language/english": {
+      "r8": {
+        "n": 10,
+        "passes": 7,
+        "pass_rate": 0.7,
+        "median_returned_db": 19.866087235573886,
+        "worse": 0,
+        "tp": 7,
+        "fn": 3,
+        "recall": 0.7
+      },
+      "r9": {
+        "n": 10,
+        "passes": 8,
+        "pass_rate": 0.8,
+        "median_returned_db": 21.201398125985428,
+        "worse": 0,
+        "tp": 8,
+        "fn": 2,
+        "recall": 0.8
+      },
+      "df3": {
+        "n": 10,
+        "passes": 8,
+        "pass_rate": 0.8,
+        "median_returned_db": 16.02907284508805,
+        "worse": 2
+      },
+      "htdemucs": {
+        "n": 10,
+        "passes": 6,
+        "pass_rate": 0.6,
+        "median_returned_db": 16.314180944909026,
+        "worse": 2
+      }
+    },
+    "language/mandarin": {
+      "r8": {
+        "n": 10,
+        "passes": 9,
+        "pass_rate": 0.9,
+        "median_returned_db": 18.44481639710615,
+        "worse": 0,
+        "tp": 9,
+        "fn": 1,
+        "recall": 0.9
+      },
+      "r9": {
+        "n": 10,
+        "passes": 9,
+        "pass_rate": 0.9,
+        "median_returned_db": 19.615464490464518,
+        "worse": 0,
+        "tp": 9,
+        "fn": 1,
+        "recall": 0.9
+      },
+      "df3": {
+        "n": 10,
+        "passes": 9,
+        "pass_rate": 0.9,
+        "median_returned_db": 16.519415201908437,
+        "worse": 1
+      },
+      "htdemucs": {
+        "n": 10,
+        "passes": 8,
+        "pass_rate": 0.8,
+        "median_returned_db": 16.4158423023399,
+        "worse": 1
+      }
+    },
+    "snr_db/-12": {
+      "r8": {
+        "n": 30,
+        "passes": 24,
+        "pass_rate": 0.8,
+        "median_returned_db": 19.030140443785335,
+        "worse": 0,
+        "tp": 24,
+        "fn": 6,
+        "recall": 0.8
+      },
+      "r9": {
+        "n": 30,
+        "passes": 26,
+        "pass_rate": 0.8666666666666667,
+        "median_returned_db": 21.073506329400125,
+        "worse": 0,
+        "tp": 26,
+        "fn": 4,
+        "recall": 0.8666666666666667
+      },
+      "df3": {
+        "n": 30,
+        "passes": 27,
+        "pass_rate": 0.9,
+        "median_returned_db": 16.235423017063045,
+        "worse": 3
+      },
+      "htdemucs": {
+        "n": 30,
+        "passes": 22,
+        "pass_rate": 0.7333333333333333,
+        "median_returned_db": 16.614579453982664,
+        "worse": 4
+      }
+    },
+    "paired": {
+      "r9_only": [
+        "wind-12-stress",
+        "wind-13-stress"
+      ],
+      "r8_only": []
+    },
+    "detection_errors": {
+      "r8": [
+        "noise-03-stress",
+        "noise-08-stress",
+        "noise-10-stress",
+        "noise-15-stress",
+        "wind-12-stress",
+        "wind-13-stress"
+      ],
+      "r9": [
+        "noise-03-stress",
+        "noise-08-stress",
+        "noise-10-stress",
+        "noise-15-stress"
+      ]
+    }
+  },
+  "musdb-test": {
+    "all": {
+      "n": 50,
+      "passes": 47,
+      "pass_rate": 0.94,
+      "median_returned_db": 12.650777756430191,
+      "worse": 3
+    },
+    "categories": {
+      "Electronic": {
+        "n": 4,
+        "passes": 2,
+        "pass_rate": 0.5,
+        "median_returned_db": 3.525243062838096,
+        "worse": 2
+      },
+      "Heavy Metal": {
+        "n": 4,
+        "passes": 4,
+        "pass_rate": 1.0,
+        "median_returned_db": 13.837869046379739,
+        "worse": 0
+      },
+      "Pop/Rock": {
+        "n": 36,
+        "passes": 35,
+        "pass_rate": 0.9722222222222222,
+        "median_returned_db": 12.286569870091535,
+        "worse": 1
+      },
+      "Rap": {
+        "n": 3,
+        "passes": 3,
+        "pass_rate": 1.0,
+        "median_returned_db": 14.10191899806803,
+        "worse": 0
+      },
+      "Reggae": {
+        "n": 2,
+        "passes": 2,
+        "pass_rate": 1.0,
+        "median_returned_db": 16.81113020328131,
+        "worse": 0
+      },
+      "Rock": {
+        "n": 1,
+        "passes": 1,
+        "pass_rate": 1.0,
+        "median_returned_db": 12.890939845738606,
+        "worse": 0
+      }
+    },
+    "failures": [
+      "musdb-test-25",
+      "musdb-test-28",
+      "musdb-test-37"
+    ]
+  },
+  "musdb-train": {
+    "all": {
+      "n": 10,
+      "passes": 10,
+      "pass_rate": 1.0,
+      "median_returned_db": 12.21159360118424,
+      "worse": 0
+    },
+    "categories": {
+      "Country": {
+        "n": 2,
+        "passes": 2,
+        "pass_rate": 1.0,
+        "median_returned_db": 14.732874637489786,
+        "worse": 0
+      },
+      "Jazz": {
+        "n": 2,
+        "passes": 2,
+        "pass_rate": 1.0,
+        "median_returned_db": 12.798577541197275,
+        "worse": 0
+      },
+      "Pop": {
+        "n": 3,
+        "passes": 3,
+        "pass_rate": 1.0,
+        "median_returned_db": 8.944064678513033,
+        "worse": 0
+      },
+      "Singer/Songwriter": {
+        "n": 3,
+        "passes": 3,
+        "pass_rate": 1.0,
+        "median_returned_db": 12.767564717602802,
+        "worse": 0
+      }
+    },
+    "failures": []
+  },
+  "vocalset": {
+    "all": {
+      "n": 60,
+      "passes": 60,
+      "pass_rate": 1.0,
+      "median_returned_db": 16.45569440612799,
+      "worse": 0
+    },
+    "categories": {
+      "belt": {
+        "n": 5,
+        "passes": 5,
+        "pass_rate": 1.0,
+        "median_returned_db": 18.515391343023115,
+        "worse": 0
+      },
+      "breathy": {
+        "n": 5,
+        "passes": 5,
+        "pass_rate": 1.0,
+        "median_returned_db": 16.24572655881117,
+        "worse": 0
+      },
+      "forte": {
+        "n": 5,
+        "passes": 5,
+        "pass_rate": 1.0,
+        "median_returned_db": 23.115908847014992,
+        "worse": 0
+      },
+      "inhaled": {
+        "n": 5,
+        "passes": 5,
+        "pass_rate": 1.0,
+        "median_returned_db": 13.430413931708504,
+        "worse": 0
+      },
+      "lip_trill": {
+        "n": 5,
+        "passes": 5,
+        "pass_rate": 1.0,
+        "median_returned_db": 13.21443545185813,
+        "worse": 0
+      },
+      "messa": {
+        "n": 5,
+        "passes": 5,
+        "pass_rate": 1.0,
+        "median_returned_db": 16.578760911206,
+        "worse": 0
+      },
+      "pp": {
+        "n": 5,
+        "passes": 5,
+        "pass_rate": 1.0,
+        "median_returned_db": 16.355197572974813,
+        "worse": 0
+      },
+      "slow_piano": {
+        "n": 5,
+        "passes": 5,
+        "pass_rate": 1.0,
+        "median_returned_db": 19.740798215907848,
+        "worse": 0
+      },
+      "straight": {
+        "n": 5,
+        "passes": 5,
+        "pass_rate": 1.0,
+        "median_returned_db": 20.714340959019495,
+        "worse": 0
+      },
+      "trill": {
+        "n": 5,
+        "passes": 5,
+        "pass_rate": 1.0,
+        "median_returned_db": 15.524388234180355,
+        "worse": 0
+      },
+      "vibrato": {
+        "n": 5,
+        "passes": 5,
+        "pass_rate": 1.0,
+        "median_returned_db": 20.024252347890894,
+        "worse": 0
+      },
+      "vocal_fry": {
+        "n": 5,
+        "passes": 5,
+        "pass_rate": 1.0,
+        "median_returned_db": 14.410363917854603,
+        "worse": 0
+      }
+    },
+    "failures": []
+  },
+  "librivox": {
+    "n": 42,
+    "languages": {
+      "en": 38,
+      "la": 3,
+      "es": 1
+    },
+    "max_abs_error": 5.960464477539063e-08
+  }
+}

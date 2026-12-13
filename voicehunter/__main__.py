@@ -6,7 +6,7 @@ import sys
 import tempfile
 
 from .engine import mix_stems
-from .processing import modes, separate_clip
+from .extraction import GUARDED_MODE, REFINED_MODE, SINGING_MODE, modes, separate_clip
 from .media import SAMPLE_RATE, load_media, write_wav, mux_video
 
 
@@ -20,8 +20,9 @@ def main():
     work=sub.add_parser("process",help="export two aligned stems, a stereo mix, and settings")
     work.add_argument("input",type=Path)
     work.add_argument("--out",type=Path,required=True,help="new or empty output directory")
-    work.add_argument("--mode",default="example")
-    work.add_argument("--target",default=None)
+    work.add_argument("--mode",default="example",
+                      help="separation mode, e.g. speech-vad (R12), speech-evidence or singing-guarded (R11), speech-rescue or singing-refined (R10)")
+    work.add_argument("--target",default=None,help="source to extract (singing modes default to vocals)")
     work.add_argument("--span",type=float,nargs=2,metavar=("START","END"))
     work.add_argument("--background",type=float,nargs=2,metavar=("START","END"))
     work.add_argument("--gain",type=float,default=0,help="foreground gain (dB, -12..12)")
@@ -43,7 +44,11 @@ def main():
             x,info=load_media(args.input)
             if args.video and not info["has_video"]:
                 raise ValueError("This file has no video stream.")
-            t,b,meta=separate_clip(x,args.mode,args.target or ("voice" if args.mode=="rnnoise" else "speech"),args.span,args.background)
+            default = "voice" if args.mode == "rnnoise" else "speech"
+            if args.mode in (SINGING_MODE, REFINED_MODE, GUARDED_MODE):
+                default = "vocals"
+            target = args.target or default
+            t,b,meta=separate_clip(x,args.mode,target,args.span,args.background)
             y=mix_stems(t,b,args.gain,args.pan,args.width,output_mode=args.output_mode,azimuth_deg=args.azimuth)
             args.out.parent.mkdir(parents=True, exist_ok=True)
             with tempfile.TemporaryDirectory(prefix=".voicehunter-", dir=args.out.parent) as temp:

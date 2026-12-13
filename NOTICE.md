@@ -16,5 +16,6 @@ Third-party code, pretrained weights, recordings, datasets and other third-party
 | Round 6 speech enhancement and evaluation | [DeepFilterNet3 upstream notice](voicehunter/models/COPYING.deepfilternet.txt) · [Instrumental performance credits](benchmarks/round6/data/) · [Chinese recording provenance](benchmarks/round6/evaluation/) |
 | Singing, speech, music and listening examples | [Source manifest](benchmarks/separation/sources.json) · [Listening examples and credits](benchmarks/separation/listen/README.md) |
 | OnAir studio multitracks | [OnAir credits and license](benchmarks/multitrack-eval/README.md) |
+| Vocal-separation evaluation and comparison audio | [Owen Earl / Cowboy Collective recordings](benchmarks/singing/heldout/) · [ArchiVoice Cantonese recordings](benchmarks/singing/cantonese/) · [ArchiVoice Mandarin recordings](benchmarks/singing/mandarin/) · [Ronin comparison audio and credits](benchmarks/singing/listening/) |
 
 Earlier research directories include notices for their own data and models. Follow the notice accompanying the material you use.

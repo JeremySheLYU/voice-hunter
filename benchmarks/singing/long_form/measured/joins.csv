@@ -1,0 +1,16 @@
+song,overlap_start,midpoint,overlap_end,active_bins,drops_20db,worst_level_change_db,lag_samples,peak_correlation,start_step_spike,end_step_spike
+Ronin,278400,326400,374400,25,0,-1.199,0,0.99946,False,False
+Ronin,556800,604800,652800,25,0,-0.583,0,0.99629,False,False
+Ronin,835200,883200,931200,25,0,-0.381,0,0.99966,False,False
+Ronin,1113600,1161600,1209600,25,0,-5.25,0,0.99948,False,False
+Ronin,1392000,1440000,1488000,25,0,-6.815,0,0.98599,False,False
+Ronin,1670400,1718400,1766400,25,0,-2.318,0,0.99259,False,False
+Ronin,1948800,1996800,2044800,25,0,-2.947,0,0.99811,False,False
+Ronin,2227200,2275200,2323200,25,0,-0.137,0,0.998,False,False
+Ronin,2505600,2553600,2601600,25,0,-3.575,0,0.98301,False,False
+Set Me Free,259200,316800,374400,25,0,-0.244,0,0.99932,False,False
+Set Me Free,518400,576000,633600,25,0,-0.023,0,0.99884,False,False
+Set Me Free,777600,835200,892800,25,0,-0.847,0,0.99695,False,False
+Under My Skin,259200,316800,374400,0,0,,0,0.57382,False,False
+Under My Skin,518400,576000,633600,25,0,-0.852,0,0.99631,False,False
+Under My Skin,777600,835200,892800,25,0,-0.139,0,0.99908,False,False

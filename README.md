@@ -31,7 +31,13 @@ Open `target.wav`, `remaining.wav`, and `remix.wav` in the output folder. The in
 | Extract a sound by example, follow two speakers, or export several named stems | [Separation modes and CLI examples](docs/usage.md#choose-a-separation-mode) |
 | Extract spoken words when both sources are near the same stereo position | [Opt-in adaptive speech mode and held-out results](benchmarks/round4/README.md) |
 | Extract speech over instruments or in rooms, and hear Cantonese and Mandarin examples | [Experimental room-aware speech mode](benchmarks/round5/README.md) |
+| Extract quiet speech in near-mono recordings | [R12 speech mode](docs/usage.md#r12-offline-speech) · [New audio, field tests and independent reviews](benchmarks/round12/README.md) |
+| Recheck speech in very loud noise or suppress leakage between vocal phrases | [R11 modes](docs/usage.md#r11-offline-modes) · [New recordings and meeting tests](benchmarks/round11/README.md) · [33-second listening reel](benchmarks/round11/Voice-Hunter-R11-demo.mp3) |
+| Rescue speech masked by noise or check faint sung vocals | [R10 modes](docs/usage.md#r10-offline-modes) · [Matched tests](benchmarks/round10/README.md) · [50-second listening reel](benchmarks/round10/Voice-Hunter-R10-demo.mp3) |
+| Check quiet speech under wind instruments or compare it with sung vocals | [R9 setup](docs/usage.md#extract-speech-in-noise-or-over-music) · [R9 tests, song excerpts and listening guide](benchmarks/round9/) |
+| Recover quiet speech in environmental noise or over music | [R7 and R8 setup](docs/usage.md#extract-speech-in-noise-or-over-music) · [Matched scores and failure cases](benchmarks/round8/) |
 | Reduce instrumental accompaniment in a spoken-voice track | [Music-aware speech mode and bilingual listening comparison](benchmarks/round6/) |
+| Separate singing from accompaniment on your Mac | [Enable local HTDemucs vocals](docs/usage.md#extract-singing) · [Comparison with the speech mode](benchmarks/singing/) |
 | Render a target at a headphone angle or decode an AmbiX recording | [Spatial rendering and AmbiX](docs/usage.md#spatial-rendering-and-ambix) |
 | Compare separation methods on the same inputs | [Separation benchmark](benchmarks/separation/README.md) |
 | Hear the mixture, reference vocal and both separators in sequence | [Matched listening examples](benchmarks/separation/listen/README.md) |
@@ -40,6 +46,8 @@ Open `target.wav`, `remaining.wav`, and `remix.wav` in the output folder. The in
 | Interpret the five-class scores, find per-request results, or rerun the earlier studies | [Research results and protocols](docs/evaluation.md) |
 
 ## Separation results
+
+Selecting `singing-vocals` in place of the speech mode raised the number of useful stems from **0/18 to 16/18** on sustained vowels over accompaniment. On three songs by a new evaluation artist, six of nine singing outputs met the same 3 dB improvement threshold, compared with two speech outputs. An orchestral instrumental control still left 35.5% of its input energy in the vocal estimate. [Results, held-out recordings and listening comparison](benchmarks/singing/)
 
 The opt-in `speech-music-aware` mode recovered more spoken voice over guitar. On a new test with 24 genuine guitar performances mixed with previously unused Cantonese and Mandarin readings, the number of stems gaining at least 3 dB over the input rose from **1/48 to 38/48**. Speech detection stayed at 47/48. One of the 24 unique guitar-only controls triggered a speech stem under both versions. On the historical 60-case English GuitarSet test, useful stems increased from **2/60 to 55/60**. [Results and one-time model setup](benchmarks/round6/) · [Cantonese and Mandarin A/B listening samples](benchmarks/round6/listening/)
 

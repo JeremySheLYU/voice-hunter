@@ -1,0 +1,40 @@
+{
+  "singing_in_music": {
+    "requests": 18,
+    "speech": {
+      "returned": 6,
+      "useful": 0,
+      "median_returned_gain_db": -0.40747054298628105
+    },
+    "singing": {
+      "returned": 18,
+      "useful": 16,
+      "median_returned_gain_db": 18.884799319280177
+    },
+    "standalone_htdemucs": {
+      "returned": 18,
+      "useful": 16,
+      "median_returned_gain_db": 18.884799319280177
+    },
+    "max_abs_singing_minus_standalone_db": 0.0
+  },
+  "onair": {
+    "requests": 9,
+    "speech": {
+      "returned": 3,
+      "useful": 3,
+      "median_returned_gain_db": 9.058411393352149
+    },
+    "singing": {
+      "returned": 9,
+      "useful": 4,
+      "median_returned_gain_db": 2.1536453184312094
+    },
+    "standalone_htdemucs": {
+      "returned": 9,
+      "useful": 4,
+      "median_returned_gain_db": 2.1536453184312094
+    },
+    "max_abs_singing_minus_standalone_db": 0.0
+  }
+}

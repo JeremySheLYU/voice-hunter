@@ -1,0 +1,590 @@
+{
+  "false_positives": {
+    "r11": [
+      [
+        "env12-29-control",
+        "airplane"
+      ]
+    ],
+    "r12": [
+      [
+        "env12-09-control",
+        "insects"
+      ],
+      [
+        "env12-40-control",
+        "hand_saw"
+      ],
+      [
+        "env12-56-control",
+        "airplane"
+      ]
+    ]
+  },
+  "main": {
+    "r11": {
+      "positives": 60,
+      "passed": 54,
+      "pass_rate": 0.9,
+      "negative_gains": 3,
+      "median_returned_db": 9.524457556511546,
+      "tp": 59,
+      "fn": 1,
+      "fp": 1,
+      "tn": 59,
+      "recall": 0.9833333333333333,
+      "accuracy": 0.9833333333333333,
+      "f1": 0.9833333333333333,
+      "passes_also_nonnegative": 54,
+      "median_pass_output_db": 10.144783107698226,
+      "pass_and_control_rejected": 53
+    },
+    "r12": {
+      "positives": 60,
+      "passed": 53,
+      "pass_rate": 0.8833333333333333,
+      "negative_gains": 3,
+      "median_returned_db": 9.562735306287532,
+      "tp": 58,
+      "fn": 2,
+      "fp": 3,
+      "tn": 57,
+      "recall": 0.9666666666666667,
+      "accuracy": 0.9583333333333334,
+      "f1": 0.9586776859504132,
+      "passes_also_nonnegative": 53,
+      "median_pass_output_db": 10.45587712594676,
+      "pass_and_control_rejected": 50
+    },
+    "df3": {
+      "positives": 60,
+      "passed": 54,
+      "pass_rate": 0.9,
+      "negative_gains": 3,
+      "median_returned_db": 9.228612009907694,
+      "passes_also_nonnegative": 54,
+      "median_pass_output_db": 10.144783107698226
+    },
+    "added_passes": [],
+    "added_outputs": [],
+    "lost_passes": [
+      "env12-36-main"
+    ],
+    "lost_outputs": [
+      "env12-36-main"
+    ],
+    "r12_declined_df3_pass": [
+      "env12-36-main"
+    ],
+    "both_returned": {
+      "n": 58,
+      "better": 2,
+      "worse": 1,
+      "median_change_db": 0.0
+    },
+    "same_stem": 55,
+    "category": {
+      "airplane": {
+        "n": 8,
+        "r11": 7,
+        "r12": 7,
+        "df3": 7
+      },
+      "crickets": {
+        "n": 9,
+        "r11": 9,
+        "r12": 9,
+        "df3": 9
+      },
+      "engine": {
+        "n": 5,
+        "r11": 4,
+        "r12": 4,
+        "df3": 4
+      },
+      "hand_saw": {
+        "n": 8,
+        "r11": 8,
+        "r12": 8,
+        "df3": 8
+      },
+      "insects": {
+        "n": 5,
+        "r11": 4,
+        "r12": 3,
+        "df3": 4
+      },
+      "keyboard_typing": {
+        "n": 4,
+        "r11": 4,
+        "r12": 4,
+        "df3": 4
+      },
+      "siren": {
+        "n": 4,
+        "r11": 4,
+        "r12": 4,
+        "df3": 4
+      },
+      "thunderstorm": {
+        "n": 4,
+        "r11": 2,
+        "r12": 2,
+        "df3": 2
+      },
+      "vacuum_cleaner": {
+        "n": 6,
+        "r11": 5,
+        "r12": 5,
+        "df3": 5
+      },
+      "washing_machine": {
+        "n": 2,
+        "r11": 2,
+        "r12": 2,
+        "df3": 2
+      },
+      "water_drops": {
+        "n": 5,
+        "r11": 5,
+        "r12": 5,
+        "df3": 5
+      }
+    },
+    "language": {
+      "cantonese": {
+        "n": 20,
+        "r11": 19,
+        "r12": 19,
+        "df3": 19
+      },
+      "english": {
+        "n": 20,
+        "r11": 18,
+        "r12": 17,
+        "df3": 18
+      },
+      "mandarin": {
+        "n": 20,
+        "r11": 17,
+        "r12": 17,
+        "df3": 17
+      }
+    },
+    "gender": {
+      "female": {
+        "n": 30,
+        "r11": 26,
+        "r12": 26,
+        "df3": 26
+      },
+      "male": {
+        "n": 30,
+        "r11": 28,
+        "r12": 27,
+        "df3": 28
+      }
+    },
+    "snr_db": {
+      "-6": {
+        "n": 20,
+        "r11": 19,
+        "r12": 19,
+        "df3": 19
+      },
+      "0": {
+        "n": 20,
+        "r11": 20,
+        "r12": 19,
+        "df3": 20
+      },
+      "6": {
+        "n": 20,
+        "r11": 15,
+        "r12": 15,
+        "df3": 15
+      }
+    }
+  },
+  "stress": {
+    "r11": {
+      "positives": 60,
+      "passed": 54,
+      "pass_rate": 0.9,
+      "negative_gains": 1,
+      "median_returned_db": 13.424332588066545,
+      "tp": 55,
+      "fn": 5,
+      "fp": 1,
+      "tn": 59,
+      "recall": 0.9166666666666666,
+      "accuracy": 0.95,
+      "f1": 0.9482758620689655,
+      "passes_also_nonnegative": 33,
+      "median_pass_output_db": 1.481201285854124,
+      "pass_and_control_rejected": 53
+    },
+    "r12": {
+      "positives": 60,
+      "passed": 55,
+      "pass_rate": 0.9166666666666666,
+      "negative_gains": 0,
+      "median_returned_db": 13.77882525371682,
+      "tp": 55,
+      "fn": 5,
+      "fp": 3,
+      "tn": 57,
+      "recall": 0.9166666666666666,
+      "accuracy": 0.9333333333333333,
+      "f1": 0.9322033898305084,
+      "passes_also_nonnegative": 35,
+      "median_pass_output_db": 1.5998266010463151,
+      "pass_and_control_rejected": 52
+    },
+    "df3": {
+      "positives": 60,
+      "passed": 57,
+      "pass_rate": 0.95,
+      "negative_gains": 3,
+      "median_returned_db": 13.721026673148543,
+      "passes_also_nonnegative": 36,
+      "median_pass_output_db": 1.6809481474608639
+    },
+    "added_passes": [
+      "env12-18-stress",
+      "env12-28-stress"
+    ],
+    "added_outputs": [
+      "env12-18-stress",
+      "env12-28-stress"
+    ],
+    "lost_passes": [
+      "env12-30-stress"
+    ],
+    "lost_outputs": [
+      "env12-30-stress",
+      "env12-45-stress"
+    ],
+    "r12_declined_df3_pass": [
+      "env12-30-stress",
+      "env12-36-stress"
+    ],
+    "both_returned": {
+      "n": 53,
+      "better": 5,
+      "worse": 5,
+      "median_change_db": 0.0
+    },
+    "same_stem": 43,
+    "category": {
+      "airplane": {
+        "n": 8,
+        "r11": 7,
+        "r12": 7,
+        "df3": 7
+      },
+      "crickets": {
+        "n": 9,
+        "r11": 8,
+        "r12": 9,
+        "df3": 9
+      },
+      "engine": {
+        "n": 5,
+        "r11": 5,
+        "r12": 5,
+        "df3": 5
+      },
+      "hand_saw": {
+        "n": 8,
+        "r11": 7,
+        "r12": 8,
+        "df3": 8
+      },
+      "insects": {
+        "n": 5,
+        "r11": 3,
+        "r12": 3,
+        "df3": 4
+      },
+      "keyboard_typing": {
+        "n": 4,
+        "r11": 4,
+        "r12": 4,
+        "df3": 4
+      },
+      "siren": {
+        "n": 4,
+        "r11": 4,
+        "r12": 4,
+        "df3": 4
+      },
+      "thunderstorm": {
+        "n": 4,
+        "r11": 4,
+        "r12": 4,
+        "df3": 4
+      },
+      "vacuum_cleaner": {
+        "n": 6,
+        "r11": 6,
+        "r12": 5,
+        "df3": 6
+      },
+      "washing_machine": {
+        "n": 2,
+        "r11": 2,
+        "r12": 2,
+        "df3": 2
+      },
+      "water_drops": {
+        "n": 5,
+        "r11": 4,
+        "r12": 4,
+        "df3": 4
+      }
+    },
+    "language": {
+      "cantonese": {
+        "n": 20,
+        "r11": 18,
+        "r12": 19,
+        "df3": 19
+      },
+      "english": {
+        "n": 20,
+        "r11": 16,
+        "r12": 16,
+        "df3": 18
+      },
+      "mandarin": {
+        "n": 20,
+        "r11": 20,
+        "r12": 20,
+        "df3": 20
+      }
+    },
+    "gender": {
+      "female": {
+        "n": 30,
+        "r11": 29,
+        "r12": 29,
+        "df3": 29
+      },
+      "male": {
+        "n": 30,
+        "r11": 25,
+        "r12": 26,
+        "df3": 28
+      }
+    },
+    "snr_db": {
+      "-12": {
+        "n": 60,
+        "r11": 54,
+        "r12": 55,
+        "df3": 57
+      }
+    }
+  },
+  "extreme": {
+    "r11": {
+      "positives": 60,
+      "passed": 36,
+      "pass_rate": 0.6,
+      "negative_gains": 1,
+      "median_returned_db": 14.576777350917546,
+      "tp": 39,
+      "fn": 21,
+      "fp": 1,
+      "tn": 59,
+      "recall": 0.65,
+      "accuracy": 0.8166666666666667,
+      "f1": 0.78,
+      "passes_also_nonnegative": 12,
+      "median_pass_output_db": -3.4043042090214906,
+      "pass_and_control_rejected": 36
+    },
+    "r12": {
+      "positives": 60,
+      "passed": 39,
+      "pass_rate": 0.65,
+      "negative_gains": 0,
+      "median_returned_db": 13.441295235012934,
+      "tp": 41,
+      "fn": 19,
+      "fp": 3,
+      "tn": 57,
+      "recall": 0.6833333333333333,
+      "accuracy": 0.8166666666666667,
+      "f1": 0.7884615384615384,
+      "passes_also_nonnegative": 12,
+      "median_pass_output_db": -3.8962545882117254,
+      "pass_and_control_rejected": 38
+    },
+    "df3": {
+      "positives": 60,
+      "passed": 48,
+      "pass_rate": 0.8,
+      "negative_gains": 9,
+      "median_returned_db": 10.829270565980067,
+      "passes_also_nonnegative": 14,
+      "median_pass_output_db": -5.421384405519795
+    },
+    "added_passes": [
+      "env12-14-extreme",
+      "env12-18-extreme",
+      "env12-33-extreme",
+      "env12-51-extreme",
+      "env12-55-extreme",
+      "env12-56-extreme"
+    ],
+    "added_outputs": [
+      "env12-14-extreme",
+      "env12-18-extreme",
+      "env12-33-extreme",
+      "env12-51-extreme",
+      "env12-55-extreme",
+      "env12-56-extreme"
+    ],
+    "lost_passes": [
+      "env12-04-extreme",
+      "env12-07-extreme",
+      "env12-12-extreme"
+    ],
+    "lost_outputs": [
+      "env12-07-extreme",
+      "env12-12-extreme",
+      "env12-29-extreme",
+      "env12-45-extreme"
+    ],
+    "r12_declined_df3_pass": [
+      "env12-07-extreme",
+      "env12-11-extreme",
+      "env12-12-extreme",
+      "env12-19-extreme",
+      "env12-27-extreme",
+      "env12-30-extreme",
+      "env12-41-extreme",
+      "env12-48-extreme",
+      "env12-50-extreme"
+    ],
+    "both_returned": {
+      "n": 35,
+      "better": 4,
+      "worse": 14,
+      "median_change_db": 0.0
+    },
+    "same_stem": 17,
+    "category": {
+      "airplane": {
+        "n": 8,
+        "r11": 5,
+        "r12": 5,
+        "df3": 5
+      },
+      "crickets": {
+        "n": 9,
+        "r11": 7,
+        "r12": 8,
+        "df3": 9
+      },
+      "engine": {
+        "n": 5,
+        "r11": 3,
+        "r12": 4,
+        "df3": 4
+      },
+      "hand_saw": {
+        "n": 8,
+        "r11": 5,
+        "r12": 4,
+        "df3": 6
+      },
+      "insects": {
+        "n": 5,
+        "r11": 3,
+        "r12": 3,
+        "df3": 3
+      },
+      "keyboard_typing": {
+        "n": 4,
+        "r11": 3,
+        "r12": 4,
+        "df3": 4
+      },
+      "siren": {
+        "n": 4,
+        "r11": 2,
+        "r12": 2,
+        "df3": 4
+      },
+      "thunderstorm": {
+        "n": 4,
+        "r11": 4,
+        "r12": 4,
+        "df3": 4
+      },
+      "vacuum_cleaner": {
+        "n": 6,
+        "r11": 0,
+        "r12": 0,
+        "df3": 3
+      },
+      "washing_machine": {
+        "n": 2,
+        "r11": 0,
+        "r12": 1,
+        "df3": 2
+      },
+      "water_drops": {
+        "n": 5,
+        "r11": 4,
+        "r12": 4,
+        "df3": 4
+      }
+    },
+    "language": {
+      "cantonese": {
+        "n": 20,
+        "r11": 13,
+        "r12": 12,
+        "df3": 14
+      },
+      "english": {
+        "n": 20,
+        "r11": 11,
+        "r12": 13,
+        "df3": 17
+      },
+      "mandarin": {
+        "n": 20,
+        "r11": 12,
+        "r12": 14,
+        "df3": 17
+      }
+    },
+    "gender": {
+      "female": {
+        "n": 30,
+        "r11": 18,
+        "r12": 20,
+        "df3": 25
+      },
+      "male": {
+        "n": 30,
+        "r11": 18,
+        "r12": 19,
+        "df3": 23
+      }
+    },
+    "snr_db": {
+      "-18": {
+        "n": 60,
+        "r11": 36,
+        "r12": 39,
+        "df3": 48
+      }
+    }
+  }
+}

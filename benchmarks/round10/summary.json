@@ -1,0 +1,466 @@
+{
+  "test": {
+    "false_positives": {
+      "r9": [
+        "env-17-control",
+        "env-25-control",
+        "env-36-control",
+        "env-54-control",
+        "env-56-control"
+      ],
+      "r10": [
+        "env-17-control",
+        "env-25-control",
+        "env-36-control",
+        "env-43-control",
+        "env-54-control",
+        "env-55-control",
+        "env-56-control"
+      ]
+    },
+    "main": {
+      "r9": {
+        "positives": 60,
+        "passed": 51,
+        "pass_rate": 0.85,
+        "negative_gains": 1,
+        "median_returned_db": 7.339421345797707,
+        "tp": 60,
+        "fn": 0,
+        "fp": 5,
+        "tn": 55,
+        "recall": 1.0,
+        "accuracy": 0.9583333333333334,
+        "f1": 0.96
+      },
+      "r10": {
+        "positives": 60,
+        "passed": 51,
+        "pass_rate": 0.85,
+        "negative_gains": 1,
+        "median_returned_db": 7.339421345797707,
+        "tp": 60,
+        "fn": 0,
+        "fp": 7,
+        "tn": 53,
+        "recall": 1.0,
+        "accuracy": 0.9416666666666667,
+        "f1": 0.9448818897637795
+      },
+      "df3": {
+        "positives": 60,
+        "passed": 50,
+        "pass_rate": 0.8333333333333334,
+        "negative_gains": 1,
+        "median_returned_db": 7.255587925885742
+      },
+      "extra_outputs": [],
+      "extra_passed": 0,
+      "rejected_but_df3_pass": [],
+      "by_language": {
+        "cantonese": {
+          "r9": 19,
+          "r10": 19,
+          "df3": 19
+        },
+        "mandarin": {
+          "r9": 15,
+          "r10": 15,
+          "df3": 15
+        },
+        "english": {
+          "r9": 17,
+          "r10": 17,
+          "df3": 16
+        }
+      }
+    },
+    "stress": {
+      "r9": {
+        "positives": 60,
+        "passed": 42,
+        "pass_rate": 0.7,
+        "negative_gains": 4,
+        "median_returned_db": 11.259972403006591,
+        "tp": 47,
+        "fn": 13,
+        "fp": 5,
+        "tn": 55,
+        "recall": 0.7833333333333333,
+        "accuracy": 0.85,
+        "f1": 0.8392857142857143
+      },
+      "r10": {
+        "positives": 60,
+        "passed": 49,
+        "pass_rate": 0.8166666666666667,
+        "negative_gains": 4,
+        "median_returned_db": 10.759742209039079,
+        "tp": 54,
+        "fn": 6,
+        "fp": 7,
+        "tn": 53,
+        "recall": 0.9,
+        "accuracy": 0.8916666666666667,
+        "f1": 0.8925619834710744
+      },
+      "df3": {
+        "positives": 60,
+        "passed": 53,
+        "pass_rate": 0.8833333333333333,
+        "negative_gains": 3,
+        "median_returned_db": 10.769607527599973
+      },
+      "extra_outputs": [
+        "env-05-stress",
+        "env-10-stress",
+        "env-32-stress",
+        "env-33-stress",
+        "env-42-stress",
+        "env-45-stress",
+        "env-53-stress"
+      ],
+      "extra_passed": 7,
+      "rejected_but_df3_pass": [
+        "env-04-stress",
+        "env-16-stress",
+        "env-47-stress",
+        "env-50-stress",
+        "env-60-stress"
+      ],
+      "by_language": {
+        "cantonese": {
+          "r9": 15,
+          "r10": 16,
+          "df3": 18
+        },
+        "mandarin": {
+          "r9": 14,
+          "r10": 17,
+          "df3": 19
+        },
+        "english": {
+          "r9": 13,
+          "r10": 16,
+          "df3": 16
+        }
+      }
+    },
+    "extreme": {
+      "r9": {
+        "positives": 60,
+        "passed": 14,
+        "pass_rate": 0.23333333333333334,
+        "negative_gains": 4,
+        "median_returned_db": 7.0237738175771245,
+        "tp": 19,
+        "fn": 41,
+        "fp": 5,
+        "tn": 55,
+        "recall": 0.31666666666666665,
+        "accuracy": 0.6166666666666667,
+        "f1": 0.4523809523809524
+      },
+      "r10": {
+        "positives": 60,
+        "passed": 22,
+        "pass_rate": 0.36666666666666664,
+        "negative_gains": 5,
+        "median_returned_db": 10.86249382547469,
+        "tp": 28,
+        "fn": 32,
+        "fp": 7,
+        "tn": 53,
+        "recall": 0.4666666666666667,
+        "accuracy": 0.675,
+        "f1": 0.5894736842105263
+      },
+      "df3": {
+        "positives": 60,
+        "passed": 42,
+        "pass_rate": 0.7,
+        "negative_gains": 12,
+        "median_returned_db": 6.857481236558602
+      },
+      "extra_outputs": [
+        "env-07-extreme",
+        "env-12-extreme",
+        "env-18-extreme",
+        "env-23-extreme",
+        "env-27-extreme",
+        "env-31-extreme",
+        "env-42-extreme",
+        "env-46-extreme",
+        "env-57-extreme"
+      ],
+      "extra_passed": 8,
+      "rejected_but_df3_pass": [
+        "env-01-extreme",
+        "env-02-extreme",
+        "env-03-extreme",
+        "env-04-extreme",
+        "env-05-extreme",
+        "env-08-extreme",
+        "env-11-extreme",
+        "env-16-extreme",
+        "env-19-extreme",
+        "env-22-extreme",
+        "env-28-extreme",
+        "env-29-extreme",
+        "env-40-extreme",
+        "env-41-extreme",
+        "env-44-extreme",
+        "env-49-extreme",
+        "env-50-extreme",
+        "env-52-extreme",
+        "env-53-extreme",
+        "env-58-extreme"
+      ],
+      "by_language": {
+        "cantonese": {
+          "r9": 4,
+          "r10": 7,
+          "df3": 17
+        },
+        "mandarin": {
+          "r9": 4,
+          "r10": 5,
+          "df3": 14
+        },
+        "english": {
+          "r9": 6,
+          "r10": 10,
+          "df3": 11
+        }
+      }
+    }
+  },
+  "development": {
+    "false_positives": {
+      "r9": [],
+      "r10": []
+    },
+    "main": {
+      "r9": {
+        "positives": 12,
+        "passed": 9,
+        "pass_rate": 0.75,
+        "negative_gains": 1,
+        "median_returned_db": 6.193508032180748,
+        "tp": 12,
+        "fn": 0,
+        "fp": 0,
+        "tn": 12,
+        "recall": 1.0,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "r10": {
+        "positives": 12,
+        "passed": 9,
+        "pass_rate": 0.75,
+        "negative_gains": 1,
+        "median_returned_db": 6.193508032180748,
+        "tp": 12,
+        "fn": 0,
+        "fp": 0,
+        "tn": 12,
+        "recall": 1.0,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "df3": {
+        "positives": 12,
+        "passed": 9,
+        "pass_rate": 0.75,
+        "negative_gains": 1,
+        "median_returned_db": 6.193508032180748
+      },
+      "extra_outputs": [],
+      "extra_passed": 0,
+      "rejected_but_df3_pass": [],
+      "by_language": {
+        "cantonese": {
+          "r9": 3,
+          "r10": 3,
+          "df3": 3
+        },
+        "mandarin": {
+          "r9": 2,
+          "r10": 2,
+          "df3": 2
+        },
+        "english": {
+          "r9": 4,
+          "r10": 4,
+          "df3": 4
+        }
+      }
+    },
+    "stress": {
+      "r9": {
+        "positives": 12,
+        "passed": 8,
+        "pass_rate": 0.6666666666666666,
+        "negative_gains": 0,
+        "median_returned_db": 13.103270577245793,
+        "tp": 9,
+        "fn": 3,
+        "fp": 0,
+        "tn": 12,
+        "recall": 0.75,
+        "accuracy": 0.875,
+        "f1": 0.8571428571428571
+      },
+      "r10": {
+        "positives": 12,
+        "passed": 10,
+        "pass_rate": 0.8333333333333334,
+        "negative_gains": 0,
+        "median_returned_db": 11.74106402609122,
+        "tp": 11,
+        "fn": 1,
+        "fp": 0,
+        "tn": 12,
+        "recall": 0.9166666666666666,
+        "accuracy": 0.9583333333333334,
+        "f1": 0.9565217391304348
+      },
+      "df3": {
+        "positives": 12,
+        "passed": 11,
+        "pass_rate": 0.9166666666666666,
+        "negative_gains": 0,
+        "median_returned_db": 10.87639570287556
+      },
+      "extra_outputs": [
+        "devenv-05-stress",
+        "devenv-09-stress"
+      ],
+      "extra_passed": 2,
+      "rejected_but_df3_pass": [
+        "devenv-08-stress"
+      ],
+      "by_language": {
+        "cantonese": {
+          "r9": 4,
+          "r10": 4,
+          "df3": 4
+        },
+        "mandarin": {
+          "r9": 1,
+          "r10": 2,
+          "df3": 3
+        },
+        "english": {
+          "r9": 3,
+          "r10": 4,
+          "df3": 4
+        }
+      }
+    },
+    "extreme": {
+      "r9": {
+        "positives": 12,
+        "passed": 2,
+        "pass_rate": 0.16666666666666666,
+        "negative_gains": 0,
+        "median_returned_db": 13.71931656069522,
+        "tp": 2,
+        "fn": 10,
+        "fp": 0,
+        "tn": 12,
+        "recall": 0.16666666666666666,
+        "accuracy": 0.5833333333333334,
+        "f1": 0.2857142857142857
+      },
+      "r10": {
+        "positives": 12,
+        "passed": 3,
+        "pass_rate": 0.25,
+        "negative_gains": 2,
+        "median_returned_db": 6.990890959901221,
+        "tp": 6,
+        "fn": 6,
+        "fp": 0,
+        "tn": 12,
+        "recall": 0.5,
+        "accuracy": 0.75,
+        "f1": 0.6666666666666666
+      },
+      "df3": {
+        "positives": 12,
+        "passed": 8,
+        "pass_rate": 0.6666666666666666,
+        "negative_gains": 3,
+        "median_returned_db": 7.5586239057776226
+      },
+      "extra_outputs": [
+        "devenv-02-extreme",
+        "devenv-07-extreme",
+        "devenv-11-extreme",
+        "devenv-12-extreme"
+      ],
+      "extra_passed": 1,
+      "rejected_but_df3_pass": [
+        "devenv-03-extreme",
+        "devenv-05-extreme",
+        "devenv-06-extreme",
+        "devenv-08-extreme",
+        "devenv-09-extreme"
+      ],
+      "by_language": {
+        "cantonese": {
+          "r9": 2,
+          "r10": 2,
+          "df3": 3
+        },
+        "mandarin": {
+          "r9": 0,
+          "r10": 0,
+          "df3": 3
+        },
+        "english": {
+          "r9": 0,
+          "r10": 1,
+          "df3": 2
+        }
+      }
+    }
+  },
+  "vocalset": {
+    "-6": {
+      "n": 12,
+      "r9_pass": 12,
+      "r10_pass": 12,
+      "r9_median": 18.821526617072962,
+      "r10_median": 18.853338721665125,
+      "median_delta": 0.07781324071053852,
+      "improved": 9,
+      "worse": 3,
+      "other_enabled": 0
+    },
+    "-12": {
+      "n": 12,
+      "r9_pass": 12,
+      "r10_pass": 12,
+      "r9_median": 19.804150033694107,
+      "r10_median": 19.886662344982966,
+      "median_delta": 0.05308558053266488,
+      "improved": 11,
+      "worse": 1,
+      "other_enabled": 0
+    },
+    "all": {
+      "n": 24,
+      "r9_pass": 24,
+      "r10_pass": 24,
+      "r9_median": 19.219473907938976,
+      "r10_median": 19.26659388754832,
+      "median_delta": 0.05586824240158528,
+      "improved": 20,
+      "worse": 4,
+      "other_enabled": 0
+    }
+  }
+}
